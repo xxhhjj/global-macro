@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:01:06.128Z",
+  "regime": "neutral",
+  "chips": [
+    {
+      "label": "净流动性",
+      "labelEn": "Net Liquidity",
+      "value": "$5.77T",
+      "id": "net-liquidity"
+    },
+    {
+      "label": "10Y 收益率",
+      "labelEn": "10Y Yield",
+      "value": "4.94%",
+      "id": "us10y"
+    },
+    {
+      "label": "VIX",
+      "labelEn": "VIX",
+      "value": "20.73",
+      "id": "vix"
+    },
+    {
+      "label": "恐惧贪婪",
+      "labelEn": "Fear & Greed",
+      "value": "29",
+      "id": "fear-greed"
+    }
+  ],
+  "zh": {
+    "title": "每日宏观简报 · 2026-12-10",
+    "headline": "宏观信号分化，仓位宜均衡而非追逐风险",
+    "summary": "宏观信号分化，仓位宜均衡而非追逐风险。净流动性 $5.77T，10Y 4.94%，VIX 20.73，恐惧贪婪 29。",
+    "executiveSummary": "宏观信号缺乏一致性，建议均衡配置、控制单一因子暴露，等待广度与流动性给出方向。 当前净流动性 边际收紧，长端利率 小幅回落，波动率处于 中位 区间。信号分化，纪律优先于方向判断。",
+    "observations": [
+      "美联储净流动性约 $5.77T，边际收紧（-0.06T）。10Y 名义收益率 4.94%（-7bp），2s10s 曲线 +0.16pp。",
+      "VIX 报 20.73，波动率回落；CNN 恐惧贪婪指数 29。信用利差 4bp，融资环境未出现压力。",
+      "标普 500 成分股中 56% 站上 200 日均线，广度走弱；RSP/SPY 等权比值 0.301，等权相对占优，行情扩散。",
+      "跨资产：DXY 104.65，WTI 原油 $82.0，黄金 $3802，BTC $50015，风险资产与美元同步性偏低，资金仍偏向风险资产。"
+    ],
+    "catalysts": "未来两周的关键窗口：2026-12-18 月度期权到期、2026-12-31 月末再平衡，以及大型科技股财报与美联储官员讲话。若 10Y 快速上行或信用利差走阔，优先降低高估值成长敞口；反之若广度继续改善，可回补周期与中小盘。",
+    "riskNote": "本简报由公开数据自动生成，仅用于研究与教育，不构成投资建议。"
+  },
+  "en": {
+    "title": "Daily Macro Briefing · 2026-12-10",
+    "headline": "Mixed macro signals argue for balance over risk-chasing",
+    "summary": "Mixed macro signals argue for balance over risk-chasing. Net liquidity $5.77T, 10Y 4.94%, VIX 20.73, Fear & Greed 29.",
+    "executiveSummary": "Macro signals are inconsistent. Stay balanced, cap single-factor exposure and wait for breadth and liquidity to resolve direction. Net liquidity is edging lower, the long end eased, and volatility sits in the mid range. Signals are split, so process beats prediction.",
+    "observations": [
+      "Fed net liquidity stands near $5.77T and is edging lower (-0.06T). The 10Y yields 4.94% (-7bp) with the 2s10s curve at +0.16pp.",
+      "VIX prints 20.73 — volatility easing — while CNN Fear & Greed reads 29. High-yield OAS at 4bp suggests no funding stress.",
+      "56% of S&P 500 constituents trade above their 200-day average, breadth deteriorating; the RSP/SPY ratio at 0.301 signals broadening participation.",
+      "Cross-asset: DXY 104.65, WTI $82.0, gold $3802, BTC $50015. Correlation between risk assets and the dollar is subdued, and flows remain pro-risk."
+    ],
+    "catalysts": "Key windows over the next two weeks: monthly options expiry on 2026-12-18, month-end rebalancing on 2026-12-31, plus mega-cap tech earnings and Fed commentary. If the 10Y breaks higher or credit spreads widen, cut expensive growth first; if breadth keeps improving, add cyclicals and small caps.",
+    "riskNote": "Auto-generated from public data for research and education only. Not investment advice."
+  }
+}

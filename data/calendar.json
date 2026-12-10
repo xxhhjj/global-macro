@@ -1,0 +1,186 @@
+{
+  "lastUpdated": "2026-12-10T02:01:08.304Z",
+  "from": "2026-12-10",
+  "to": "2027-04-09",
+  "events": [
+    {
+      "id": "earn-COST-2026-12-10",
+      "date": "2026-12-10",
+      "time": "after-hours",
+      "type": "earnings",
+      "importance": "high",
+      "symbol": "COST",
+      "title": "Costco Earnings",
+      "titleZh": "好市多 财报",
+      "detail": "Consensus EPS 4.9.",
+      "detailZh": "市场一致预期 EPS 4.9。"
+    },
+    {
+      "id": "earn-ORCL-2026-12-14",
+      "date": "2026-12-14",
+      "time": "after-hours",
+      "type": "earnings",
+      "importance": "high",
+      "symbol": "ORCL",
+      "title": "Oracle Earnings",
+      "titleZh": "甲骨文 财报",
+      "detail": "Consensus EPS 1.56.",
+      "detailZh": "市场一致预期 EPS 1.56。"
+    },
+    {
+      "id": "earn-MU-2026-12-17",
+      "date": "2026-12-17",
+      "time": "after-hours",
+      "type": "earnings",
+      "importance": "high",
+      "symbol": "MU",
+      "title": "Micron Technology Earnings",
+      "titleZh": "美光科技 财报",
+      "detail": "Consensus EPS 37.95.",
+      "detailZh": "市场一致预期 EPS 37.95。"
+    },
+    {
+      "id": "opex-2026-12-18",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Monthly Options Expiration",
+      "titleZh": "月度期权到期日",
+      "detail": "Monthly equity and index options expire. Pin risk and gamma unwind often amplify late-session moves.",
+      "detailZh": "月度股票与指数期权集中到期，做市商对冲与 gamma 释放常放大尾盘波动。"
+    },
+    {
+      "id": "quad-2026-12-18",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Quarterly Quad Witching",
+      "titleZh": "季度四巫日",
+      "detail": "Index futures, index options, stock options and single-stock futures expire together — the heaviest liquidity event of the quarter.",
+      "detailZh": "股指期货、股指期权、股票期权与个股期货同日到期，是当季流动性冲击最大的事件。"
+    },
+    {
+      "id": "eom-2026-12-31",
+      "date": "2026-12-31",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Quarter-End Rebalancing",
+      "titleZh": "季末再平衡",
+      "detail": "Pension and target-vol funds rebalance exposures. Window dressing can distort the close.",
+      "detailZh": "养老金与目标波动率基金调整敞口，窗口粉饰效应可能扭曲收盘价。"
+    },
+    {
+      "id": "opex-2027-01-15",
+      "date": "2027-01-15",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Monthly Options Expiration",
+      "titleZh": "月度期权到期日",
+      "detail": "Monthly equity and index options expire. Pin risk and gamma unwind often amplify late-session moves.",
+      "detailZh": "月度股票与指数期权集中到期，做市商对冲与 gamma 释放常放大尾盘波动。"
+    },
+    {
+      "id": "fomc-2027-01-25",
+      "date": "2027-01-25",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-01-25",
+      "date": "2027-01-25",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-01-26",
+      "date": "2027-01-26",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-01-26",
+      "date": "2027-01-26",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "eom-2027-01-29",
+      "date": "2027-01-29",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "low",
+      "title": "Month-End Rebalancing",
+      "titleZh": "月末再平衡",
+      "detail": "Pension and target-vol funds rebalance exposures. Window dressing can distort the close.",
+      "detailZh": "养老金与目标波动率基金调整敞口，窗口粉饰效应可能扭曲收盘价。"
+    },
+    {
+      "id": "opex-2027-02-19",
+      "date": "2027-02-19",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Monthly Options Expiration",
+      "titleZh": "月度期权到期日",
+      "detail": "Monthly equity and index options expire. Pin risk and gamma unwind often amplify late-session moves.",
+      "detailZh": "月度股票与指数期权集中到期，做市商对冲与 gamma 释放常放大尾盘波动。"
+    },
+    {
+      "id": "eom-2027-02-26",
+      "date": "2027-02-26",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "low",
+      "title": "Month-End Rebalancing",
+      "titleZh": "月末再平衡",
+      "detail": "Pension and target-vol funds rebalance exposures. Window dressing can distort the close.",
+      "detailZh": "养老金与目标波动率基金调整敞口，窗口粉饰效应可能扭曲收盘价。"
+    },
+    {
+      "id": "fomc-2027-03-16",
+      "date": "2027-03-16",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-03-16",
+      "date": "2027-03-16",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    }
+  ]
+}
