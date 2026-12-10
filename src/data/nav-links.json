@@ -1,0 +1,43 @@
+[
+  {
+    "group": "Official data feeds",
+    "groupZh": "官方数据源",
+    "items": [
+      { "label": "FRED", "labelZh": "圣路易斯联储 FRED", "href": "https://fred.stlouisfed.org/", "desc": "800,000+ economic time series, the backbone of macro research.", "descZh": "80 万+ 经济时间序列，宏观研究的基础设施。" },
+      { "label": "US Treasury", "labelZh": "美国财政部", "href": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates", "desc": "Daily par yield curves, real yields and auction data.", "descZh": "每日国债收益率曲线、实际利率与拍卖数据。" },
+      { "label": "CBOE", "labelZh": "芝加哥期权交易所", "href": "https://www.cboe.com/us/indices/dashboard/", "desc": "VIX complex, SKEW and put/call ratios.", "descZh": "VIX 系列、SKEW 与看跌/看涨比。" },
+      { "label": "CNN Fear & Greed", "labelZh": "CNN 恐惧贪婪指数", "href": "https://www.cnn.com/markets/fear-and-greed", "desc": "Seven-component sentiment gauge for US equities.", "descZh": "七大分项合成的美股情绪指标。" },
+      { "label": "Atlanta Fed GDPNow", "labelZh": "亚特兰大联储 GDPNow", "href": "https://www.atlantafed.org/cqer/research/gdpnow", "desc": "Real-time GDP nowcast updated after each data release.", "descZh": "随每次数据发布实时更新的 GDP 即时预测。" },
+      { "label": "Federal Reserve FOMC", "labelZh": "美联储 FOMC 日历", "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "desc": "Official meeting dates and statements.", "descZh": "官方议息会议日期与声明。" }
+    ]
+  },
+  {
+    "group": "Market structure",
+    "groupZh": "市场结构",
+    "items": [
+      { "label": "Nasdaq Earnings Calendar", "labelZh": "纳斯达克财报日历", "href": "https://www.nasdaq.com/market-activity/earnings", "desc": "Daily earnings releases with consensus EPS.", "descZh": "每日财报发布与一致预期 EPS。" },
+      { "label": "SEC EDGAR", "labelZh": "SEC EDGAR 披露", "href": "https://www.sec.gov/edgar/search/", "desc": "Primary-source filings: 10-K, 10-Q, 8-K, 13F.", "descZh": "一手披露文件：10-K、10-Q、8-K、13F。" },
+      { "label": "CBOE Options Data", "labelZh": "CBOE 期权数据", "href": "https://www.cboe.com/us/options/market_statistics/", "desc": "Volume, open interest and put/call statistics.", "descZh": "成交量、持仓量与看跌看涨统计。" },
+      { "label": "Finviz Heatmap", "labelZh": "Finviz 热力图", "href": "https://finviz.com/map.ashx", "desc": "S&P 500 treemap by sector and market cap.", "descZh": "按行业与市值划分的标普 500 热力图。" }
+    ]
+  },
+  {
+    "group": "Macro & valuation",
+    "groupZh": "宏观与估值",
+    "items": [
+      { "label": "multpl", "labelZh": "multpl 估值序列", "href": "https://www.multpl.com/", "desc": "Long-run S&P 500 P/E, CAPE and earnings history.", "descZh": "标普 500 长期市盈率、CAPE 与盈利历史。" },
+      { "label": "BLS", "labelZh": "美国劳工统计局", "href": "https://www.bls.gov/", "desc": "CPI, PPI, payrolls and unemployment — the primary prints.", "descZh": "CPI、PPI、非农与失业率的一手发布。" },
+      { "label": "BEA", "labelZh": "美国经济分析局", "href": "https://www.bea.gov/", "desc": "GDP, PCE inflation and personal income.", "descZh": "GDP、PCE 通胀与个人收入。" },
+      { "label": "World Bank Open Data", "labelZh": "世界银行开放数据", "href": "https://data.worldbank.org/", "desc": "Cross-country macro and development series.", "descZh": "跨国宏观与发展指标。" }
+    ]
+  },
+  {
+    "group": "Charting & research",
+    "groupZh": "图表与研究",
+    "items": [
+      { "label": "TradingView", "labelZh": "TradingView", "href": "https://www.tradingview.com/", "desc": "Multi-asset charting and community ideas.", "descZh": "多资产图表与社区观点。" },
+      { "label": "StockCharts", "labelZh": "StockCharts", "href": "https://stockcharts.com/", "desc": "Classic technical charting and market breadth tools.", "descZh": "经典技术图表与市场广度工具。" },
+      { "label": "Alpha Vantage", "labelZh": "Alpha Vantage", "href": "https://www.alphavantage.co/", "desc": "Free market data API for prototyping.", "descZh": "免费的行情数据 API，适合原型开发。" }
+    ]
+  }
+]

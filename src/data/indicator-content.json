@@ -1,0 +1,3492 @@
+{
+  "us10y": {
+    "zh": {
+      "title": "10 年期美债收益率 (10Y Yield) ( ^TNX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "10 年期美债收益率被视为全球金融市场中最核心的无风险利率基准，广泛应用于现金流折现 (DCF) 估值模型。",
+      "formula": "10Y Nominal Yield = 10Y TIPS Real Rate + 10Y Breakeven Inflation Rate",
+      "spec": {
+        "name": "10 年期美债收益率 (10Y Yield)",
+        "code": "^TNX",
+        "range": "3.80% - 4.50%",
+        "unit": "Percentage (%)",
+        "source": "Cboe / Yahoo Finance (^TNX)",
+        "updated": "2026-12-10"
+      },
+      "citation": "10年期美债收益率快速上行会提高企业融资成本与折现率，降低未来企业盈利的当前价值，尤其是对高估值科技成长股造成估值压制。",
+      "impact": [
+        "收益率快速飙升突破 4.50% 会剧烈压缩标普 500 估值倍数；收益率有序回落至 3.80% 附近则为美股提供上涨动力。",
+        "2023 年 10 月，10 年期美债收益率一度冲高至 5.02%，导致标普 500 出现 10% 的回调，随后随着收益率回落开启大幅反弹。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么 10 年期美债收益率对美股如此重要？",
+          "a": "10年期美债收益率是全球资产定价锚与无风险折现率。收益率上行会降低股票折现价值，对高科技成长股影响尤其显著。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TYX",
+          "label": "30 年期美债收益率 (30Y Yield)",
+          "text": "^TYX 30 年期美债收益率 (30Y Yield)",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "text": "T10Y2Y 10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "text": "WALCL - WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "range": "$5.80T - $6.50T"
+        }
+      ]
+    },
+    "en": {
+      "title": "10-Year Treasury Yield ( ^TNX ) Live Data, Formula & Analysis",
+      "definition": "The 10-Year US Treasury yield serves as the global benchmark risk-free rate used in discounted cash flow (DCF) models across financial markets.",
+      "formula": "10Y Nominal Yield = 10Y TIPS Real Rate + 10Y Breakeven Inflation Rate",
+      "spec": {
+        "name": "10-Year Treasury Yield",
+        "code": "^TNX",
+        "range": "3.80% - 4.50%",
+        "unit": "Percentage (%)",
+        "source": "Cboe / Yahoo Finance (^TNX)",
+        "updated": "2026-12-10"
+      },
+      "citation": "Rising 10Y yields increase corporate borrowing costs and discount rates, lowering the present value of future corporate earnings—especially impacting high-growth tech stocks.",
+      "impact": [
+        "Rapid spikes above 4.50% compress S&P 500 valuation multiples. Orderly declines toward 3.80% provide a tailwind for equity prices.",
+        "In October 2023, 10Y yields surged to 5.02%, causing an 10% pullback in SPX before staging a massive rally as yields moderated."
+      ],
+      "faqs": [
+        {
+          "q": "Why is the 10-Year Treasury Yield important for stock markets?",
+          "a": "The 10Y yield acts as the benchmark risk-free discount rate. Higher yields lower present value valuations for stocks, particularly high-growth tech equities."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TYX",
+          "label": "30-Year Treasury Yield",
+          "text": "^TYX 30-Year Treasury Yield",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y Yield Curve Spread",
+          "text": "T10Y2Y 10Y-2Y Yield Curve Spread",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW Fed Net Liquidity",
+          "text": "WALCL - WTREGEN - RPTCW Fed Net Liquidity",
+          "range": "$5.80T - $6.50T"
+        }
+      ]
+    }
+  },
+  "us30y": {
+    "zh": {
+      "title": "30 年期美债收益率 (30Y Yield) ( ^TYX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "30 年期美债收益率代表美国超长端基准无风险利率，是衡量长期通胀预期、财政偿债压力与超长久期资产定价的核心锚。",
+      "formula": "30Y Nominal Yield = 30Y TIPS Real Rate + 30Y Breakeven Inflation Rate + Term Premium",
+      "spec": {
+        "name": "30 年期美债收益率 (30Y Yield)",
+        "code": "^TYX",
+        "range": "4.10% - 4.80%",
+        "unit": "Percentage (%)",
+        "source": "Cboe / Yahoo Finance (^TYX) / FRED (DGS30)",
+        "updated": "2026-12-10"
+      },
+      "citation": "30年期美债收益率快速上行会推升企业长端发债成本与30年期房贷利率，并反映市场对美国联邦财政赤字、债务供给过剩或期限溢价走高的担忧。",
+      "impact": [
+        "30年期美债收益率上行会抬升超长久期资产（如高成长科技股、长久期固定收益资产）的折现成本，并对房地产市场与整体信贷形成压力。",
+        "2023年10月，受美债天量供给拍卖影响，30年期美债收益率突破 5.10%，引发全球跨资产市场的剧烈震荡。"
+      ],
+      "faqs": [
+        {
+          "q": "30 年期美债收益率 (^TYX) 实时行情反映了哪些宏观经济信号？",
+          "a": "30年期美债收益率是全球超长久期无风险利率定价锚。它不仅直接传导至美国 30 年期固定住房按揭贷款利率，还反映了国际资本对美国长期经济增长潜能、财政赤字发债压力以及期限溢价（Term Premium）的定价需求。"
+        },
+        {
+          "q": "30 年期美债与 10 年期美债利差（期限溢价）对美股有何影响？",
+          "a": "通常 30 年期收益率应高于 10 年期（正期限溢价）。当长端发债供给过剩导致 30 年期收益率非理性飙升（熊市陡峭化）时，会推升全社会长久期折现率，对高成长科技股及房地产板块形成显著估值杀伤。"
+        },
+        {
+          "q": "30 年期美债收益率对美股和房地产市场有什么影响？",
+          "a": "30年美债直接影响超长端资金成本与美国30年固定房贷利率。收益率走高会抑制住房交易，提高实体经济长期信贷成本。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "text": "T10Y2Y 10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "MORTGAGE30US",
+          "label": "美国 30 年期固定抵押贷款利率",
+          "text": "MORTGAGE30US 美国 30 年期固定抵押贷款利率",
+          "range": "6.00% - 7.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "30-Year Treasury Yield ( ^TYX ) Live Data, Formula & Analysis",
+      "definition": "The 30-Year US Treasury bond yield represents the benchmark long-term risk-free interest rate for ultra-long duration debt and capital investment.",
+      "formula": "30Y Nominal Yield = 30Y TIPS Real Rate + 30Y Breakeven Inflation Rate + Term Premium",
+      "spec": {
+        "name": "30-Year Treasury Yield",
+        "code": "^TYX",
+        "range": "4.10% - 4.80%",
+        "unit": "Percentage (%)",
+        "source": "Cboe / Yahoo Finance (^TYX) / FRED (DGS30)",
+        "updated": "2026-12-10"
+      },
+      "citation": "Rising 30Y yields elevate corporate long-term borrowing costs, increase 30-year fixed mortgage rates, and reflect investor demands for term premium amid federal debt issuance.",
+      "impact": [
+        "Rapid surges in 30Y yields steepen the yield curve and pressure ultra-long duration growth assets. Stabilizing yields support housing and credit markets.",
+        "In October 2023, 30Y yields breached 5.10% due to heavy Treasury issuance, triggering cross-asset volatility before stabilizing as auction demand returned."
+      ],
+      "faqs": [
+        {
+          "q": "What is the 30-Year Treasury Yield (^TYX) and where is it trading today?",
+          "a": "The 30-Year Treasury Yield (^TYX) tracks the yield on US government bonds maturing in 30 years. It serves as the primary benchmark for long-term borrowing costs and fixed mortgage rates nationwide."
+        },
+        {
+          "q": "Why does the 30-Year Treasury Yield matter for equity and real estate markets?",
+          "a": "The 30Y yield acts as the benchmark for ultra-long discount rates and 30-year mortgage rates. Higher yields raise the cost of long-term capital and mortgage financing."
+        },
+        {
+          "q": "What is the relationship between 10Y and 30Y Treasury yields?",
+          "a": "The 30Y yield typically trades at a spread above the 10Y yield (term premium) to compensate investors for the extra duration and inflation uncertainty of a 30-year horizon."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y Yield Curve Spread",
+          "text": "T10Y2Y 10Y-2Y Yield Curve Spread",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "MORTGAGE30US",
+          "label": "30-Year Fixed Mortgage Rate",
+          "text": "MORTGAGE30US 30-Year Fixed Mortgage Rate",
+          "range": "6.00% - 7.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        }
+      ]
+    }
+  },
+  "move": {
+    "zh": {
+      "title": "ICE BofA MOVE 美债波动率指数 ( ^MOVE ) 实时行情、衍生公式与美股影响分析",
+      "definition": "MOVE 指数衡量美国国债市场的隐含波动率，常被称为债券市场的 VIX 恐慌指数。",
+      "formula": "Yield-weighted 1-month implied volatility of OTC options on 2Y, 5Y, 10Y, and 30Y Treasury futures",
+      "spec": {
+        "name": "ICE BofA MOVE 美债波动率指数",
+        "code": "^MOVE",
+        "range": "85.0 - 125.0",
+        "unit": "Index Points",
+        "source": "ICE / BofA Global Research",
+        "updated": "2026-12-10"
+      },
+      "citation": "美债市场是全球流动性的基石。当 MOVE 指数飙升至 110-120 以上时，表明国债做市商缺乏承接力，流动性溢价骤升，极易外溢至美股市场。",
+      "impact": [
+        "MOVE 指数是美股领先指标。当债券市场出现动荡时，美股往往随后出现流动性抛售；MOVE 平稳运行于 90 以下则为美股营造健康牛市环境。",
+        "2023 年 3 月硅谷银行 (SVB) 危机期间，MOVE 指数单周飙升至 198 的极值，引发全球股债双杀。"
+      ],
+      "faqs": [
+        {
+          "q": "什么是 MOVE 指数？为什么被称为美债恐慌指数？",
+          "a": "ICE BofA MOVE 指数衡量美国国债现券场外期权的 1 个月隐含波动率，由美银美林编制并由洲际交易所（ICE）发布。正如 VIX 反映美股期权恐慌一样，MOVE 指数反映了全球最重要的无风险资产——美国国债市场的剧烈波动与流动性紧张程度。"
+        },
+        {
+          "q": "MOVE 指数处于什么区间代表美债流动性正常或陷入危机？",
+          "a": "MOVE 指数在 80-95 之间运行代表债市流动性充裕、环境平静；突破 110-120 提示做市商深度不足；一旦飙升至 130 以上甚至接近 180-200（如 2023 年硅谷银行暴雷期间），说明国债市场陷入流动性休克，往往迅速引爆美股流动性危机。"
+        },
+        {
+          "q": "美债 MOVE 指数与美股 VIX 指数有何领先传导关联？",
+          "a": "美国国债是全球抵押品的基础。历史走势表明，MOVE 指数通常领先于 VIX 指数见顶或见底数天至两周。当 MOVE 率先快速回落时，通常预示跨资产流动性压力缓解，美股迎来低吸修复窗口。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "^TYX",
+          "label": "30 年期美债收益率 (30Y Yield)",
+          "text": "^TYX 30 年期美债收益率 (30Y Yield)",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "HYG/LQD",
+          "label": "高收益企业债信用利差 (HY OAS 违约溢价)",
+          "text": "HYG/LQD 高收益企业债信用利差 (HY OAS 违约溢价)",
+          "range": "3.00% - 4.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "ICE BofA MOVE Bond Volatility ( ^MOVE ) Live Data, Formula & Analysis",
+      "definition": "The MOVE Index is the bond market equivalent of the VIX, tracking 1-month implied volatility across US Treasury bond yields.",
+      "formula": "Yield-weighted 1-month implied volatility of OTC options on 2Y, 5Y, 10Y, and 30Y Treasury futures",
+      "spec": {
+        "name": "ICE BofA MOVE Bond Volatility",
+        "code": "^MOVE",
+        "range": "85.0 - 125.0",
+        "unit": "Index Points",
+        "source": "ICE / BofA Global Research",
+        "updated": "2026-12-10"
+      },
+      "citation": "High MOVE values (>130) reflect acute Treasury illiquidity and bond market turmoil, which spills over into equity selloffs.",
+      "impact": [
+        "Orderly decline in MOVE (<90) creates a stable backdrop for both corporate credit and stock market rallies.",
+        "Spiked to 198 during March 2023 SVB banking crisis as Treasury yields experienced historic daily swings."
+      ],
+      "faqs": [
+        {
+          "q": "What is the ICE BofA MOVE Index and why is it called the bond market VIX?",
+          "a": "The ICE BofA MOVE Index measures implied volatility in the US Treasury bond market derived from 1-month OTC options on 2Y, 5Y, 10Y, and 30Y Treasuries. Just as the VIX measures stock market fear, the MOVE index gauges bond market stress and liquidity risk."
+        },
+        {
+          "q": "What MOVE index levels indicate extreme bond market panic vs stability?",
+          "a": "MOVE values below 90 indicate low volatility and tranquil bond liquidity. Readings between 90 and 115 reflect normal market fluctuations. Spikes above 120-130 signal acute fixed-income distress and bond market illiquidity."
+        },
+        {
+          "q": "How does a surge in the MOVE Index affect US stocks and liquidity?",
+          "a": "Because US Treasuries serve as global risk-free collateral, high bond volatility forces financial institutions and market makers to reduce leverage. Spikes in the MOVE index historically lead to equity market pullbacks and VIX spikes within days."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "^TYX",
+          "label": "30-Year Treasury Yield",
+          "text": "^TYX 30-Year Treasury Yield",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "HYG/LQD",
+          "label": "High Yield Credit Spread",
+          "text": "HYG/LQD High Yield Credit Spread",
+          "range": "3.00% - 4.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        }
+      ]
+    }
+  },
+  "us2y10y": {
+    "zh": {
+      "title": "10Y-2Y 美债利差 (曲线倒挂/解倒挂) ( T10Y2Y ) 实时行情、衍生公式与美股影响分析",
+      "definition": "10Y-2Y 利差指 10 年期美债收益率减去 2 年期美债收益率的利差，是预测美国经济周期与衰退拐点的皇冠级指标。",
+      "formula": "10-Year Treasury Constant Maturity Yield minus 2-Year Treasury Constant Maturity Yield (T10Y2Y)",
+      "spec": {
+        "name": "10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+        "code": "T10Y2Y",
+        "range": "-0.50% - +0.80%",
+        "unit": "Percentage Spread (%)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "利差小于 0 称为收益率曲线倒挂，预示经济可能在未来 12-18 个月步入下行期；而当利差由负转正（解倒挂）时，往往是衰退真正迫近的窗口期。",
+      "impact": [
+        "利差快速转正通常伴随美联储预防性或紧急降息。牛市陡峭化（短端快速下行）通常在初期引发波动，随后利好风险资产。",
+        "2000 年、2007 年以及 2019 年在收益率曲线由倒挂转为正向后的数月内，美股均迎来了周期的重大拐点。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么收益率曲线倒挂后的解倒挂更值得关注？",
+          "a": "历史数据显示，衰退通常不是在倒挂期间发生，而是在曲线迅速解倒挂（短端因降息预期暴跌或长端反弹）时真正进入实质衰退或剧烈洗盘。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "^TYX",
+          "label": "30 年期美债收益率 (30Y Yield)",
+          "text": "^TYX 30 年期美债收益率 (30Y Yield)",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "美国初请失业金人数 (ICSA 高频劳动力)",
+          "text": "ICSA 美国初请失业金人数 (ICSA 高频劳动力)",
+          "range": "200K - 250K"
+        }
+      ]
+    },
+    "en": {
+      "title": "10Y-2Y Yield Curve Spread ( T10Y2Y ) Live Data, Formula & Analysis",
+      "definition": "The 10Y-2Y yield curve spread (2s10s spread / FRED series T10Y2Y) measures the difference between 10-year and 2-year US Treasury bond yields.",
+      "formula": "10-Year Treasury Constant Maturity Yield minus 2-Year Treasury Constant Maturity Yield (T10Y2Y)",
+      "spec": {
+        "name": "10Y-2Y Yield Curve Spread",
+        "code": "T10Y2Y",
+        "range": "-0.50% - +0.80%",
+        "unit": "Percentage Spread (%)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "A negative spread (yield curve inversion) occurs when 2-year yields exceed 10-year yields. When the 10Y-2Y curve un-inverts (steepens back above 0.00%), it historically signals that economic slowdown or Fed rate cuts are underway.",
+      "impact": [
+        "Yield curve un-inversion (steepening back above 0%) historically precedes US recessions by 6 to 18 months, triggering market rotation into defensive assets and quality equities.",
+        "The 2Y-10Y yield curve inverted in mid-2022 and stayed inverted for the longest duration in 40 years before un-inverting and steepening in 2024-2026."
+      ],
+      "faqs": [
+        {
+          "q": "What is the 10Y-2Y Treasury yield curve spread (T10Y2Y / 2s10s spread)?",
+          "a": "The 10Y-2Y spread (FRED series T10Y2Y, also called the 2s10s spread) calculates the yield difference between 10-Year and 2-Year US Treasury notes. It is Wall Street’s primary bond market barometer for monetary policy tightness and economic cycle turning points."
+        },
+        {
+          "q": "Why is 10Y-2Y yield curve un-inversion (steepening) a critical recession signal?",
+          "a": "While an initial 2Y vs 10Y yield curve inversion warns of future economic strain, the actual economic downturn and equity market volatility historically coincide with the un-inversion phase (when the 10Y-2Y spread climbs back above 0%), typically driven by rapid 2-year yield drops ahead of Fed rate cuts."
+        },
+        {
+          "q": "What is the difference between bull steepening and bear steepening of the 10Y-2Y yield curve?",
+          "a": "Bull steepening occurs when short-term 2Y yields fall faster than 10Y yields as traders price in Federal Reserve rate cuts. Bear steepening occurs when long-term 10Y yields rise faster than 2Y yields due to fiscal deficits, term premium expansion, or resurgent inflation."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "^TYX",
+          "label": "30-Year Treasury Yield",
+          "text": "^TYX 30-Year Treasury Yield",
+          "range": "4.10% - 4.80%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "Initial Jobless Claims",
+          "text": "ICSA Initial Jobless Claims",
+          "range": "200K - 250K"
+        }
+      ]
+    }
+  },
+  "tips10y": {
+    "zh": {
+      "title": "10 年期 TIPS 实际利率 (10Y Real Rate) ( DFII10 ) 实时行情、衍生公式与美股影响分析",
+      "definition": "10年期 TIPS 收益率代表剔除通胀预期后的真实无风险回报率，是衡量全球真实资金成本与美股科技巨头估值倍数的最核心锚定。",
+      "formula": "Nominal 10Y Treasury Yield minus 10-Year Breakeven Inflation Rate (DFII10)",
+      "spec": {
+        "name": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+        "code": "DFII10",
+        "range": "1.50% - 2.20%",
+        "unit": "Percentage (%)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "名义利率 = TIPS 实际利率 + 盈亏平衡通胀预期。当 TIPS 实际利率上升时，股票相对于真实无风险资产的吸引力下降，促使市盈率压缩。",
+      "impact": [
+        "TIPS 实际利率超过 2.0% 时，高估值成长股将面临持续的估值重定价压力；当其有序回落至 1.5% 以下时，利好纳斯达克与科技板块。",
+        "2022 年 TIPS 实际利率从 -1.0% 飙升至 +1.7%，直接导致纳斯达克 100 指数全年暴跌超 30%。"
+      ],
+      "faqs": [
+        {
+          "q": "TIPS 实际利率对科技股估值有何直接影响？",
+          "a": "实际利率是现金流折现（DCF）模型的核心分母。实际利率越高，企业远期现金流折现现值越小，对高久期、高估值成长股杀伤力最大。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "text": "WALCL - WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "现货黄金与期货 (GC=F 避险抗通胀)",
+          "text": "GC=F 现货黄金与期货 (GC=F 避险抗通胀)",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "股权风险溢价 (Equity Risk Premium, ERP)",
+          "text": "ERP-SPX 股权风险溢价 (Equity Risk Premium, ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    },
+    "en": {
+      "title": "10-Year TIPS Real Yield ( DFII10 ) Live Data, Formula & Analysis",
+      "definition": "10-Year TIPS Real Yield (DFII10) represents the inflation-adjusted real interest rate on 10-year US Treasury Inflation-Protected Securities and the true cost of capital across US equity and credit markets.",
+      "formula": "Nominal 10Y Treasury Yield minus 10-Year Breakeven Inflation Rate (DFII10)",
+      "spec": {
+        "name": "10-Year TIPS Real Yield",
+        "code": "DFII10",
+        "range": "1.50% - 2.20%",
+        "unit": "Percentage (%)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "Real yields measure the true return required by bond investors after stripping out expected inflation. Higher 10Y TIPS yields tighten financial conditions and compress equity valuation multiples.",
+      "impact": [
+        "10Y TIPS real yields above 2.0% exert downward gravity on tech P/E ratios and spot gold; real rates falling below 1.75% provide valuation tailwinds for growth stocks and gold.",
+        "During 2020-2021, 10Y TIPS yields dipped to -1.10%, propelling S&P 500 forward P/E multiples past 23x."
+      ],
+      "faqs": [
+        {
+          "q": "What is the current 10-Year TIPS Real Yield (DFII10)?",
+          "a": "The 10-Year TIPS yield (tracked via FRED series DFII10) is the market yield on 10-year US Treasury Inflation-Protected Securities, representing the risk-free real interest rate after accounting for expected CPI inflation."
+        },
+        {
+          "q": "How does the 10Y TIPS yield affect S&P 500 tech valuations and Gold prices?",
+          "a": "Because long-duration assets like technology stocks and non-yielding Gold are discounted by the real risk-free rate, a rising 10Y TIPS yield increases the discount rate and compresses P/E multiples, while a falling 10Y TIPS yield boosts both Nasdaq valuations and Gold."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW Fed Net Liquidity",
+          "text": "WALCL - WTREGEN - RPTCW Fed Net Liquidity",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "Spot Gold Futures",
+          "text": "GC=F Spot Gold Futures",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "Equity Risk Premium (ERP)",
+          "text": "ERP-SPX Equity Risk Premium (ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    }
+  },
+  "net-liquidity": {
+    "zh": {
+      "title": "美联储净流动性 (Fed Net Liquidity) ( WALCL - WTREGEN - RPTCW ) 实时行情、衍生公式与美股影响分析",
+      "definition": "美联储净流动性代表美联储通过资产负债表直接向商业银行体系与资本市场注入的净美元资金总量。",
+      "formula": "Fed Total Assets (WALCL) - Treasury General Account (WTREGEN) - Overnight Reverse Repo (RPTCW)",
+      "spec": {
+        "name": "美联储净流动性 (Fed Net Liquidity)",
+        "code": "WALCL - WTREGEN - RPTCW",
+        "range": "$5.80T - $6.50T",
+        "unit": "Trillions USD ($T)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "当美联储扩大资产负债表资产，或者财政部 TGA 账户与隔夜逆回购 (ON RRP) 资金流回商业银行准备金时，金融净流动性增加，直接推动美股估值乘数扩张。",
+      "impact": [
+        "与标普 500 指数中线趋势的相关性超过 85%。净流动性增加推动 Forward P/E 估值扩张；净流动性收缩则引发美股回调。",
+        "2020-2021 年 QE 期间，美联储净流动性突破 6.5 万亿美元，驱动了美股大牛市。2022 年 QT 期间，流动性收紧引发了标普 500 25% 的深度回调。"
+      ],
+      "faqs": [
+        {
+          "q": "什么是美联储净流动性 (Fed Net Liquidity)？",
+          "a": "美联储净流动性衡量金融市场中的实际净美元资本，计算公式为：美联储总资产减去财政部 TGA 账户余额与隔夜逆回购 (ON RRP)。"
+        },
+        {
+          "q": "美联储净流动性如何影响标普 500 指数？",
+          "a": "净流动性增加会扩大银行准备金与风险偏好，推动股票估值上行；净流动性下降则抽取市场资金，引发估值压缩。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "美元指数 (US Dollar Index DXY)",
+          "text": "DX-Y.NYB 美元指数 (US Dollar Index DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "Fed Net Liquidity ( WALCL - WTREGEN - RPTCW ) Live Data, Formula & Analysis",
+      "definition": "Fed Net Liquidity represents the net dollar amount of liquidity injected by the Federal Reserve directly into the commercial banking system and capital markets.",
+      "formula": "Fed Total Assets (WALCL) - Treasury General Account (WTREGEN) - Overnight Reverse Repo (RPTCW)",
+      "spec": {
+        "name": "Fed Net Liquidity",
+        "code": "WALCL - WTREGEN - RPTCW",
+        "range": "$5.80T - $6.50T",
+        "unit": "Trillions USD ($T)",
+        "source": "Federal Reserve Bank of St. Louis (FRED)",
+        "updated": "2026-12-10"
+      },
+      "citation": "When the Fed expands balance sheet assets or when cash drains out of the TGA and Reverse Repo back into commercial bank reserves, financial net liquidity increases, boosting equity valuation multiples.",
+      "impact": [
+        "Correlates over 85% with medium-term S&P 500 index trends. Rising net liquidity expands Forward P/E multiples; contracting net liquidity leads to market pullbacks.",
+        "During 2020-2021 QE, Fed Net Liquidity surged past $6.5T, driving the S&P 500 bull market. In 2022 QT, liquidity contraction triggered a 25% equity drawdown."
+      ],
+      "faqs": [
+        {
+          "q": "What is Federal Reserve Net Liquidity?",
+          "a": "Fed Net Liquidity measures net USD capital available in financial markets, calculated as Fed Total Assets minus the Treasury General Account (TGA) and Reverse Repo (ON RRP)."
+        },
+        {
+          "q": "How does Fed Net Liquidity affect the S&P 500?",
+          "a": "Increases in net liquidity expand bank reserves and risk-appetite, driving equity valuations higher. Decreases drain liquidity and lead to valuation compression."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index (DXY)",
+          "text": "DX-Y.NYB US Dollar Index (DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    }
+  },
+  "nfci": {
+    "zh": {
+      "title": "芝加哥联储全国金融状况指数 (NFCI) ( NFCI ) 实时行情、衍生公式与美股影响分析",
+      "definition": "芝加哥联储 NFCI 综合了美国货币市场、债务市场与股票市场的 105 个高频指标，全面评估美国金融环境的宽松或收紧程度。",
+      "formula": "Weighted average of 105 financial market indicators across money, debt, and equity markets",
+      "spec": {
+        "name": "芝加哥联储全国金融状况指数 (NFCI)",
+        "code": "NFCI",
+        "range": "-0.60 - -0.30",
+        "unit": "Index Score (Zero = Historic Average)",
+        "source": "Federal Reserve Bank of Chicago",
+        "updated": "2026-12-10"
+      },
+      "citation": "以 0 为历史中性基准：负值代表金融状况比历史均值更宽松（资金充裕、风险偏好高）；正值代表金融状况趋紧（信贷紧缩、风险规避）。",
+      "impact": [
+        "NFCI 持续维持在 -0.40 以下为美股健康慢牛提供坚实的资金环境；若 NFCI 快速回升突破 0，通常伴随股市震荡调整。",
+        "2008 年金融危机与 2020 年疫情期间，NFCI 剧烈飙升至正值极值，反映信贷市场冻结。"
+      ],
+      "faqs": [
+        {
+          "q": "NFCI 为负值代表什么？",
+          "a": "NFCI 为负值说明当前金融条件非常宽松，企业与投资者融资成本较低，信贷顺畅，通常利好美股风险资产。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "text": "WALCL - WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "美元指数 (US Dollar Index DXY)",
+          "text": "DX-Y.NYB 美元指数 (US Dollar Index DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Chicago Fed Financial Conditions (NFCI) ( NFCI ) Live Data, Formula & Analysis",
+      "definition": "The Chicago Fed NFCI (National Financial Conditions Index) provides a comprehensive weekly update on US financial conditions in money markets, debt and equity markets, and the traditional and shadow banking systems.",
+      "formula": "Weighted average of 105 financial market indicators across money, debt, and equity markets",
+      "spec": {
+        "name": "Chicago Fed Financial Conditions (NFCI)",
+        "code": "NFCI",
+        "range": "-0.60 - -0.30",
+        "unit": "Index Score (Zero = Historic Average)",
+        "source": "Federal Reserve Bank of Chicago",
+        "updated": "2026-12-10"
+      },
+      "citation": "Negative NFCI values indicate looser-than-average financial conditions (supporting risk assets); positive values indicate tighter-than-average financial conditions.",
+      "impact": [
+        "Loose conditions (NFCI < -0.45) fuel equity multiple expansion and tight credit spreads; rapid rises toward 0.00 warn of liquidity stress.",
+        "Spiked above +1.0 during the 2008 financial crisis and March 2020 pandemic shock."
+      ],
+      "faqs": [
+        {
+          "q": "What is the Chicago Fed National Financial Conditions Index (NFCI)?",
+          "a": "Published weekly by the Federal Reserve Bank of Chicago, the NFCI aggregates 105 financial indicators across risk, credit, and leverage sub-indexes to measure whether US financial conditions are tighter (>0) or looser (<0) than historical averages."
+        },
+        {
+          "q": "What does a negative NFCI score mean for the stock market?",
+          "a": "Negative NFCI scores (such as -0.50) indicate that credit availability, funding liquidity, and market volatility are more accommodative than the historical average, providing a supportive tailwind for US equities."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW Fed Net Liquidity",
+          "text": "WALCL - WTREGEN - RPTCW Fed Net Liquidity",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index (DXY)",
+          "text": "DX-Y.NYB US Dollar Index (DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        }
+      ]
+    }
+  },
+  "dxy": {
+    "zh": {
+      "title": "美元指数 (US Dollar Index DXY) ( DX-Y.NYB ) 实时行情、衍生公式与美股影响分析",
+      "definition": "美元指数衡量美元相对于一篮子主要国际货币（欧元、日元、英镑、加元、瑞典克朗、瑞士法郎）的综合汇率强度。",
+      "formula": "Basket of 6 major currencies weighted against USD (EUR, JPY, GBP, CAD, SEK, CHF)",
+      "spec": {
+        "name": "美元指数 (US Dollar Index DXY)",
+        "code": "DX-Y.NYB",
+        "range": "101.0 - 106.0",
+        "unit": "Index Value",
+        "source": "ICE / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "美元大幅走强通常源于美联储鹰派加息或全球避险情绪爆发，会抽离全球美元流动性，并降低标普 500 跨国企业的海外营收折算价值。",
+      "impact": [
+        "美元指数与美股大盘常呈负相关。DXY 跌破 102 为跨国巨头提供盈利汇兑红利；DXY 冲高超 105 则压制风险资产。",
+        "2022 年美元指数单边暴涨突破 114，全球金融市场流动性陷入窒息，标普 500 跌入深度熊市。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么美元走弱通常利好标普 500？",
+          "a": "标普 500 成分股约 40% 的收入来自海外市场。美元走弱使得海外收入折算为更多美元，提升财报每股盈利 (EPS)。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "JPY=X",
+          "label": "美元兑日元 (USD/JPY 与套息交易)",
+          "text": "JPY=X 美元兑日元 (USD/JPY 与套息交易)",
+          "range": "142.0 - 158.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "现货黄金与期货 (GC=F 避险抗通胀)",
+          "text": "GC=F 现货黄金与期货 (GC=F 避险抗通胀)",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "CL=F",
+          "label": "WTI 原油期货 (CL=F 能源与二次通胀)",
+          "text": "CL=F WTI 原油期货 (CL=F 能源与二次通胀)",
+          "range": "$68.0 - $88.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "US Dollar Index (DXY) ( DX-Y.NYB ) Live Data, Formula & Analysis",
+      "definition": "The DXY measures the strength of the US Dollar against a basket of 6 major foreign currencies.",
+      "formula": "Basket of 6 major currencies weighted against USD (EUR, JPY, GBP, CAD, SEK, CHF)",
+      "spec": {
+        "name": "US Dollar Index (DXY)",
+        "code": "DX-Y.NYB",
+        "range": "101.0 - 106.0",
+        "unit": "Index Value",
+        "source": "ICE / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "A surging US dollar reduces overseas revenue for US multinational companies when converted back to USD and tightens global dollar liquidity.",
+      "impact": [
+        "DXY weakening towards 100 provides a headwind for global equities and commodities; DXY surging past 106 tightens global financial conditions.",
+        "In September 2022, DXY hit a 20-year high of 114.7, marking the major bottom for global stock markets."
+      ],
+      "faqs": [
+        {
+          "q": "Why does a strong US Dollar weigh on S&P 500 earnings?",
+          "a": "Over 40% of S&P 500 earnings come from overseas. A stronger USD lowers converted international revenue and makes US exports less competitive."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "JPY=X",
+          "label": "USD / JPY Exchange Rate",
+          "text": "JPY=X USD / JPY Exchange Rate",
+          "range": "142.0 - 158.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "Spot Gold Futures",
+          "text": "GC=F Spot Gold Futures",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "CL=F",
+          "label": "WTI Crude Oil Futures",
+          "text": "CL=F WTI Crude Oil Futures",
+          "range": "$68.0 - $88.0"
+        }
+      ]
+    }
+  },
+  "usdjpy": {
+    "zh": {
+      "title": "美元兑日元 (USD/JPY 与套息交易) ( JPY=X ) 实时行情、衍生公式与美股影响分析",
+      "definition": "USD/JPY 是全球外汇市场交易量最大的货币对之一，同时是全球日元套息交易资金流向的最敏感晴雨表。",
+      "formula": "Spot Rate of US Dollar to Japanese Yen",
+      "spec": {
+        "name": "美元兑日元 (USD/JPY 与套息交易)",
+        "code": "JPY=X",
+        "range": "142.0 - 158.0",
+        "unit": "Yen per USD",
+        "source": "FX / Yahoo Finance (JPY=X)",
+        "updated": "2026-12-10"
+      },
+      "citation": "全球机构长期借入低息日元并兑换为美元投资美股科技巨头。当日元汇率急剧升值时，套息交易被迫去杠杆平仓，导致美股被动抛售。",
+      "impact": [
+        "USD/JPY 剧烈下挫（日元急剧升值）会引发跨资产流动性挤兑；汇率在 145-155 维持平稳则保障全球套息杠杆稳定。",
+        "2024 年 8 月初，受日本央行意外加息影响，USD/JPY 从 160 暴跌至 141，引发全球黑色星期一科技股暴跌。"
+      ],
+      "faqs": [
+        {
+          "q": "什么是日元套息交易 (Carry Trade)？",
+          "a": "投资者借入极低利率的日元，兑换为高收益的美元资产（如美债或美股科技股）。当汇率稳定时赚取利差与资本利得，但面临日元升值风险。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "美元指数 (US Dollar Index DXY)",
+          "text": "DX-Y.NYB 美元指数 (US Dollar Index DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        }
+      ]
+    },
+    "en": {
+      "title": "USD / JPY Exchange Rate ( JPY=X ) Live Data, Formula & Analysis",
+      "definition": "USD/JPY tracks the exchange rate between the US Dollar and Japanese Yen, serving as the central engine for global Yen carry trades.",
+      "formula": "Spot Rate of US Dollar to Japanese Yen",
+      "spec": {
+        "name": "USD / JPY Exchange Rate",
+        "code": "JPY=X",
+        "range": "142.0 - 158.0",
+        "unit": "Yen per USD",
+        "source": "FX / Yahoo Finance (JPY=X)",
+        "updated": "2026-12-10"
+      },
+      "citation": "Investors borrow cheap Yen at near-zero rates to invest in high-yielding USD assets. Rapid Yen appreciation forces forced liquidation of leverage.",
+      "impact": [
+        "Sharp USD/JPY drops (Yen strengthening) trigger global equity unwinds and spikes in VIX volatility.",
+        "On August 5, 2024, a rapid 10-yen drop in USD/JPY triggered the famous global market crash and VIX spike to 65."
+      ],
+      "faqs": [
+        {
+          "q": "What is the Yen Carry Trade?",
+          "a": "Investors borrow in low-yielding Japanese Yen and invest the proceeds in higher-yielding USD assets, profiting from interest rate differentials."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index (DXY)",
+          "text": "DX-Y.NYB US Dollar Index (DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        }
+      ]
+    }
+  },
+  "vix": {
+    "zh": {
+      "title": "CBOE 波动率指数 (VIX 恐慌指数) ( ^VIX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "VIX 指数由芝加哥期权交易所根据标普 500 指数期权价格计算得出，反映市场对未来 30 天美股波动幅度的年化预期。",
+      "formula": "30-Day Weighted SPX Out-of-the-Money Put and Call Option Implied Volatilities",
+      "spec": {
+        "name": "CBOE 波动率指数 (VIX 恐慌指数)",
+        "code": "^VIX",
+        "range": "12.0 - 20.0",
+        "unit": "Volatility Points",
+        "source": "CBOE Options Institute / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "投资者大量买入看跌期权避险时推高期权隐含波动率，VIX 随之飙升；市场平稳单边上涨时，期权溢价衰减，VIX 维持低位。",
+      "impact": [
+        "VIX < 15 代表市场极度平稳低波，需注意潜在骄纵风险；15-20 为健康运行区间；VIX > 25-30 表明市场陷入恐慌，通常酝酿反弹机会。",
+        "2020 年 3 月 VIX 触及 85.47 历史极值；2024 年 8 月 5 日盘中一度飙升至 65，均准确对应美股阶段性底背离反转点。"
+      ],
+      "faqs": [
+        {
+          "q": "VIX 恐慌指数在什么区间代表市场安全与恐慌？",
+          "a": "VIX < 15 代表低波偏好区间；15-20 为正常水平；VIX > 25-30 表明市场陷入恐慌情绪，通常触发反向交易机会。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "VIX9D/VIX",
+          "label": "VIX 期限结构 (VIX9D / VIX 比率)",
+          "text": "VIX9D/VIX VIX 期限结构 (VIX9D / VIX 比率)",
+          "range": "0.85 - 1.05"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE 股票看跌/看涨期权比率 (PCC)",
+          "text": "PCC CBOE 股票看跌/看涨期权比率 (PCC)",
+          "range": "0.60 - 0.95"
+        }
+      ]
+    },
+    "en": {
+      "title": "CBOE Volatility Index (VIX) ( ^VIX ) Live Data, Formula & Analysis",
+      "definition": "The CBOE Volatility Index (VIX) measures market 30-day expected volatility of the S&P 500 index derived from index option prices.",
+      "formula": "30-Day Weighted SPX Out-of-the-Money Put and Call Option Implied Volatilities",
+      "spec": {
+        "name": "CBOE Volatility Index (VIX)",
+        "code": "^VIX",
+        "range": "12.0 - 20.0",
+        "unit": "Volatility Points",
+        "source": "CBOE Options Institute / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "When investors buy downside SPX Puts for portfolio protection, option market makers hedge by selling futures, pushing VIX higher.",
+      "impact": [
+        "VIX below 15 signals low option demand and low volatility. VIX spiking above 25-30 indicates market panic, often marking tactical buying opportunities.",
+        "In March 2020, VIX hit an all-time peak of 82.69. In August 2024, a yen carry-trade unwind sparked a VIX spike to 65.73."
+      ],
+      "faqs": [
+        {
+          "q": "What does the VIX Volatility Index measure?",
+          "a": "VIX measures 30-day market volatility implied by S&P 500 option prices. It is widely known as Wall Street Fear Gauge."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "VIX9D/VIX",
+          "label": "VIX Term Structure (VIX9D / VIX)",
+          "text": "VIX9D/VIX VIX Term Structure (VIX9D / VIX)",
+          "range": "0.85 - 1.05"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE Equity Put/Call Ratio",
+          "text": "PCC CBOE Equity Put/Call Ratio",
+          "range": "0.60 - 0.95"
+        }
+      ]
+    }
+  },
+  "vix-term-structure": {
+    "zh": {
+      "title": "VIX 期限结构 (VIX9D / VIX 比率) ( VIX9D/VIX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "VIX 期限结构反映不同到期日波动率期权的价格曲线。VIX9D / VIX 比率是评估超短期市场恐慌是否达到极致的黄金指标。",
+      "formula": "CBOE 9-Day Volatility (VIX9D) divided by 30-Day Volatility (VIX)",
+      "spec": {
+        "name": "VIX 期限结构 (VIX9D / VIX 比率)",
+        "code": "VIX9D/VIX",
+        "range": "0.85 - 1.05",
+        "unit": "Ratio",
+        "source": "Cboe Global Markets",
+        "updated": "2026-12-10"
+      },
+      "citation": "正常情况下远期波动率高于近期（Contango 升水，比率 < 1.0）；当遭遇黑天鹅突发抛售时，近期恐慌挤兑导致曲线倒挂（Backwardation，比率 > 1.05）。",
+      "impact": [
+        "比率 > 1.05 代表短期极度非理性恐慌，往往形成高胜率的右侧反弹买点；比率回落至 0.85-0.90 则标志市场情绪彻底复常。",
+        "2024年8月暴跌日，VIX9D/VIX比率短线冲高至 1.25 的罕见倒挂极值，当日即锁定标普 500 阶段大底。"
+      ],
+      "faqs": [
+        {
+          "q": "VIX9D / VIX 比率大于 1 代表什么？",
+          "a": "代表短期 9 天内的恐慌情绪超越了中期 30 天预期，即波动率曲线严重倒挂，通常意味着抛售已达到极端非理性高潮。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^SKEW",
+          "label": "CBOE 偏度指数 (Skew 黑天鹅风险)",
+          "text": "^SKEW CBOE 偏度指数 (Skew 黑天鹅风险)",
+          "range": "115.0 - 135.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "VIX Term Structure (VIX9D / VIX) ( VIX9D/VIX ) Live Data, Formula & Analysis",
+      "definition": "VIX Term Structure ratio compares short-term 9-day implied volatility (VIX9D) against 30-day volatility (VIX) to detect immediate market panic.",
+      "formula": "CBOE 9-Day Volatility (VIX9D) divided by 30-Day Volatility (VIX)",
+      "spec": {
+        "name": "VIX Term Structure (VIX9D / VIX)",
+        "code": "VIX9D/VIX",
+        "range": "0.85 - 1.05",
+        "unit": "Ratio",
+        "source": "Cboe Global Markets",
+        "updated": "2026-12-10"
+      },
+      "citation": "In normal markets, term structure is in Contango (VIX9D < VIX, ratio < 1.0). In sudden panics, VIX9D surges above VIX into Backwardation (ratio > 1.0).",
+      "impact": [
+        "Backwardation (ratio > 1.0) signals immediate hedging panic, frequently coinciding with short-term market bottoms.",
+        "During August 2024 volatility spike, VIX9D / VIX ratio surged past 1.35, signaling extreme short-term capitulation."
+      ],
+      "faqs": [
+        {
+          "q": "What is VIX Contango vs Backwardation?",
+          "a": "Contango (ratio < 1.0) means long-term volatility is higher than short-term volatility. Backwardation (ratio > 1.0) indicates acute short-term panic."
+        },
+        {
+          "q": "How does VIX9D / VIX ratio signal market bottoms?",
+          "a": "When VIX9D surges above VIX (ratio > 1.15), it reflects acute peak hedging panic. As the ratio crests and reverses back below 1.0, equities historically stage sharp relief rallies."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^SKEW",
+          "label": "CBOE SKEW Black Swan Index",
+          "text": "^SKEW CBOE SKEW Black Swan Index",
+          "range": "115.0 - 135.0"
+        }
+      ]
+    }
+  },
+  "fear-greed": {
+    "zh": {
+      "title": "CNN 恐惧与贪婪指数 (CNN 恐慌指数) ( FG-INDEX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "CNN 恐惧与贪婪指数通过 0（极度恐慌）到 100（极度贪婪）的量化数值追踪美股投资者心理与情绪偏好。",
+      "formula": "Equal-weighted average of 7 normalized market indicators: Market Momentum, Stock Price Strength, Stock Price Breadth, Put/Call Ratio, Junk Bond Demand, Market Volatility (VIX), Safe Haven Demand",
+      "spec": {
+        "name": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+        "code": "FG-INDEX",
+        "range": "25 (Extreme Fear) - 75 (Extreme Greed)",
+        "unit": "Score (0 - 100)",
+        "source": "CNN Business / Market Data",
+        "updated": "2026-12-10"
+      },
+      "citation": "由 7 个分项指标等权聚合：市场动量、股价强度、市场广度、看跌看涨期权比、垃圾债需求、市场波动率 VIX 与避险资产需求。",
+      "impact": [
+        "指数跌破 25 (极度恐慌) 时触发反向定投买入信号；突破 75 (极度贪婪) 时警惕阶段性过热与回调风险。",
+        "2023 年 10 月触及 18 (极度恐慌)，完美对应标普 500 开启 25% 牛市拉升的大底；2020 年 3 月曾探至 2 的极低值。"
+      ],
+      "faqs": [
+        {
+          "q": "CNN 恐惧贪婪指数今日实时得分是多少？如何查看历史走势？",
+          "a": "CNN 恐惧与贪婪指数最新得分为 0 到 100 之间的实时读数。本页面不仅展示当前情绪评分（极度恐惧、恐惧、中性、贪婪、极度贪婪），还提供历史走势对比图表与标普 500 联动分析，助您把握市场转折点。"
+        },
+        {
+          "q": "当恐慌指数低于 20（极度恐惧）时，美股通常表现如何？",
+          "a": "历史统计表明，当 CNN 恐惧与贪婪指数跌入 20 以下的极度恐惧冰点时，市场抛售往往已进入衰竭阶段。在极度恐慌时逆向分批建仓标普 500 或纳指 ETF，未来 6 至 12 个月的历史胜率超过 85%。"
+        },
+        {
+          "q": "CNN 恐惧与贪婪指数今日得分如何计算？包含哪 7 大指标？",
+          "a": "该指数由 7 个分项指标等权构成：市场动量 (标普500与其125日均线偏离度)、股价强度 (触及52周新高与新低股票数)、市场广度 (麦克莱伦量能累积)、看跌/看涨期权比率 (P/C Ratio)、垃圾债需求 (信用利差)、市场波动率 (VIX与其50日均线)、避险资产需求 (股票与国债收益率差)。"
+        },
+        {
+          "q": "如何使用 CNN 恐惧与贪婪指数指导美股交易？",
+          "a": "作为反向指标使用：在市场处于极度恐慌 (<25) 时寻找分批逢低布局机会；在极度贪婪 (>75) 时注意防范回调风险。历史回测显示在极度恐慌区间买入标普500，未来12个月胜率超过85%。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE 股票看跌/看涨期权比率 (PCC)",
+          "text": "PCC CBOE 股票看跌/看涨期权比率 (PCC)",
+          "range": "0.60 - 0.95"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "股权风险溢价 (Equity Risk Premium, ERP)",
+          "text": "ERP-SPX 股权风险溢价 (Equity Risk Premium, ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    },
+    "en": {
+      "title": "CNN Fear & Greed Index ( FG-INDEX ) Live Data, Formula & Analysis",
+      "definition": "The CNN Fear & Greed Index measures equity market emotion on a scale from 0 (Extreme Fear) to 100 (Extreme Greed), rating investor psychology.",
+      "formula": "Equal-weighted average of 7 normalized market indicators: Market Momentum, Stock Price Strength, Stock Price Breadth, Put/Call Ratio, Junk Bond Demand, Market Volatility (VIX), Safe Haven Demand",
+      "spec": {
+        "name": "CNN Fear & Greed Index",
+        "code": "FG-INDEX",
+        "range": "25 (Extreme Fear) - 75 (Extreme Greed)",
+        "unit": "Score (0 - 100)",
+        "source": "CNN Business / Market Data",
+        "updated": "2026-12-10"
+      },
+      "citation": "Extreme fear signals investors are excessively anxious, often undervaluing stocks. Extreme greed indicates FOMO sentiment and overbought risk.",
+      "impact": [
+        "Contrarian buying signals trigger when index drops below 25 (Extreme Fear); risk reduction triggers above 75 (Extreme Greed).",
+        "In October 2023, Fear & Greed reached Extreme Fear (18), marking the exact bottom before the S&P 500 rallied 25%. In March 2020, it hit a record low of 2."
+      ],
+      "faqs": [
+        {
+          "q": "What is the CNN Fear and Greed Index today and where can I view its historical timeline?",
+          "a": "The CNN Fear & Greed Index tracks daily US stock market emotion from 0 (Extreme Fear) to 100 (Extreme Greed) using 7 sub-indicators: Market Momentum (S&P 500 vs 125-day MA), Stock Price Strength (52-week highs vs lows), Stock Price Breadth (McClellan Volume Summation), Put and Call Options Ratio, Junk Bond Demand (credit spread), Market Volatility (VIX vs 50-day MA), and Safe Haven Demand (stocks vs bonds return differential). Our page displays the real-time score alongside interactive historical charts."
+        },
+        {
+          "q": "What does Extreme Fear (<25) and Extreme Greed (>75) mean for investors?",
+          "a": "Readings below 25 indicate Extreme Fear, where pervasive panic often causes stocks to trade below fair value, creating historically high-probability contrarian buying opportunities. Readings above 75 indicate Extreme Greed, where speculative euphoria elevates downside correction risks."
+        },
+        {
+          "q": "How accurate is the CNN Fear and Greed Index for S&P 500 market timing?",
+          "a": "Historically, buying the S&P 500 when Fear & Greed drops below 20 has delivered positive 12-month returns over 85% of the time, functioning as an exceptional contrarian sentiment barometer."
+        },
+        {
+          "q": "How frequently is the CNN Fear and Greed Index updated?",
+          "a": "The index is updated in real time throughout the US stock market trading session (9:30 AM to 4:00 PM EST) as its component indicators (like stock breadth, VIX, and options volume) fluctuate."
+        },
+        {
+          "q": "What are the exact CNN Fear & Greed Index ranges (0-25, 25-45, 45-55, 55-75, 75-100) and how is it calculated?",
+          "a": "CNN divides the 0-100 scale into five sentiment zones: 0–25 is Extreme Fear, 26–44 is Fear, 45–55 is Neutral, 56–75 is Greed, and 76–100 is Extreme Greed. Each of the 7 component indicators (S&P 500 vs 125-day MA, 52-week highs/lows, McClellan Volume Summation Index, 5-day Put/Call ratio, junk bond yield spread, VIX vs 50-day MA, and 20-day stock vs bond return spread) is normalized against its historical average onto a 0-100 scale and equally weighted."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE Equity Put/Call Ratio",
+          "text": "PCC CBOE Equity Put/Call Ratio",
+          "range": "0.60 - 0.95"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "Equity Risk Premium (ERP)",
+          "text": "ERP-SPX Equity Risk Premium (ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    }
+  },
+  "put-call-ratio": {
+    "zh": {
+      "title": "CBOE 股票看跌/看涨期权比率 (PCC) ( PCC ) 实时行情、衍生公式与美股影响分析",
+      "definition": "CBOE 股票 Put/Call 比率衡量美股个股期权市场中看跌期权成交量与看涨期权成交量的相对比值。",
+      "formula": "Total CBOE Equity Put Option Volume divided by Total CBOE Equity Call Option Volume",
+      "spec": {
+        "name": "CBOE 股票看跌/看涨期权比率 (PCC)",
+        "code": "PCC",
+        "range": "0.60 - 0.95",
+        "unit": "Ratio",
+        "source": "CBOE Options Exchange",
+        "updated": "2026-12-10"
+      },
+      "citation": "当比率超过 1.0 时，说明市场看跌对冲极其拥挤，情绪悲观至极；当比率低于 0.55 时，表明投机看涨情绪亢奋。",
+      "impact": [
+        "PCC 冲上 1.05-1.15 往往对应散户与机构绝望抛售的顶峰，具有极强的逆向看多信号价值。",
+        "2022 年 12 月 PCC 达到 1.46 的历史罕见极值，随后标普 500 正式开启长达两年的超级牛市。"
+      ],
+      "faqs": [
+        {
+          "q": "Put/Call 比率高于 1.0 意味着什么？",
+          "a": "意味着看跌期权买入量大幅超过看涨期权，市场下行对冲保护情绪达到顶峰，通常构筑市场反转底部。"
+        },
+        {
+          "q": "CBOE Put/Call 比率实时数值如何指导美股抄底逃顶？",
+          "a": "当 PCC 比率单日飙升至 1.05-1.15 以上时，说明市场恐慌买入看跌期权避险的情绪达到极端，往往预示着做空盘耗尽、多头反弹在即；反之，当比率跌破 0.55 时，市场看涨投机狂热，需谨防短期见顶回调。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^SKEW",
+          "label": "CBOE 偏度指数 (Skew 黑天鹅风险)",
+          "text": "^SKEW CBOE 偏度指数 (Skew 黑天鹅风险)",
+          "range": "115.0 - 135.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "CBOE Equity Put/Call Ratio ( PCC ) Live Data, Formula & Analysis",
+      "definition": "The CBOE Equity Put/Call ratio measures the volume of bearish put options traded relative to bullish call options on US equities.",
+      "formula": "Total CBOE Equity Put Option Volume divided by Total CBOE Equity Call Option Volume",
+      "spec": {
+        "name": "CBOE Equity Put/Call Ratio",
+        "code": "PCC",
+        "range": "0.60 - 0.95",
+        "unit": "Ratio",
+        "source": "CBOE Options Exchange",
+        "updated": "2026-12-10"
+      },
+      "citation": "High ratios (>1.0) indicate heavy downside hedging and extreme retail/institutional pessimism; low ratios (<0.55) signal rampant bullish speculation.",
+      "impact": [
+        "Extreme spikes above 1.05-1.15 frequently coincide with panic capitulation bottoms in the S&P 500.",
+        "Spiked to 1.46 in December 2022 immediately preceding the start of the 2023 mega-bull market."
+      ],
+      "faqs": [
+        {
+          "q": "What does a high CBOE Put/Call ratio mean?",
+          "a": "A Put/Call ratio above 1.0 means investors are buying more Puts than Calls, signaling elevated market hedging and bearish sentiment."
+        },
+        {
+          "q": "How do traders use the Put/Call ratio as a contrarian indicator?",
+          "a": "When the ratio spikes to extreme highs (>1.10), market hedging is saturated and sellers are exhausted, often paving the way for a sharp short squeeze and rally."
+        },
+        {
+          "q": "How should you interpret the CBOE Total & Equity Put/Call Ratio above 1.0?",
+          "a": "A CBOE Put/Call Ratio above 1.0 means total daily put option volume exceeds call option volume. Historically since 2004, sustained Equity Put/Call readings above 1.0–1.15 have marked institutional capitulation and preceded above-average 1-month to 6-month S&P 500 forward returns."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^SKEW",
+          "label": "CBOE SKEW Black Swan Index",
+          "text": "^SKEW CBOE SKEW Black Swan Index",
+          "range": "115.0 - 135.0"
+        }
+      ]
+    }
+  },
+  "cboe-skew": {
+    "zh": {
+      "title": "CBOE 偏度指数 (Skew 黑天鹅风险) ( ^SKEW ) 实时行情、衍生公式与美股影响分析",
+      "definition": "CBOE 偏度指数衡量标普 500 虚值看跌期权（OTM Puts）与虚值看涨期权的相对定价差，量化尾部黑天鹅风险。",
+      "formula": "Implied volatility differential between Out-of-the-Money (OTM) S&P 500 Put options and At-the-Money (ATM) options",
+      "spec": {
+        "name": "CBOE 偏度指数 (Skew 黑天鹅风险)",
+        "code": "^SKEW",
+        "range": "115.0 - 135.0",
+        "unit": "Index Points",
+        "source": "CBOE Global Markets",
+        "updated": "2026-12-10"
+      },
+      "citation": "以 100 为正态分布基准。指数高于 135-140 说明对冲基金正在大量买入深度虚值 Put 对冲巨幅暴跌风险。",
+      "impact": [
+        "SKEW 长期处于 140 以上高位代表专业机构对潜在闪崩心存戒备，市场处于表象平静、内生脆弱的状态。",
+        "在 2021 年底及 2024 年 7 月美股历史高位时，SKEW 指数均先期攀升至 150 以上发出预警。"
+      ],
+      "faqs": [
+        {
+          "q": "SKEW 偏度指数与 VIX 指数有何不同？",
+          "a": "VIX 反映常态下市场对平值期权波动的预期；SKEW 则专门衡量对远端极端黑天鹅事件（如暴跌 2-3 个标准差）的对冲溢价。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE 股票看跌/看涨期权比率 (PCC)",
+          "text": "PCC CBOE 股票看跌/看涨期权比率 (PCC)",
+          "range": "0.60 - 0.95"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "text": "^GSPC-PIVOT 标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "range": "Key Support / Resistance"
+        }
+      ]
+    },
+    "en": {
+      "title": "CBOE SKEW Black Swan Index ( ^SKEW ) Live Data, Formula & Analysis",
+      "definition": "The CBOE SKEW Index measures perceived tail risk (Black Swan events) by tracking the pricing of deep out-of-the-money S&P 500 put options.",
+      "formula": "Implied volatility differential between Out-of-the-Money (OTM) S&P 500 Put options and At-the-Money (ATM) options",
+      "spec": {
+        "name": "CBOE SKEW Black Swan Index",
+        "code": "^SKEW",
+        "range": "115.0 - 135.0",
+        "unit": "Index Points",
+        "source": "CBOE Global Markets",
+        "updated": "2026-12-10"
+      },
+      "citation": "When institutional investors pay hefty premiums for crash protection, SKEW spikes above 140-150, reflecting high tail-risk hedging.",
+      "impact": [
+        "SKEW readings above 145 caution that institutional funds are heavily insured against sudden catastrophic drawdowns.",
+        "SKEW exceeded 150 prior to several notable market corrections in 2021 and 2024."
+      ],
+      "faqs": [
+        {
+          "q": "What does the CBOE SKEW Index measure?",
+          "a": "SKEW measures tail risk — the probability of outlier 2-to-3 standard deviation crash events in the S&P 500 over the next 30 days."
+        },
+        {
+          "q": "What is the difference between VIX and SKEW?",
+          "a": "VIX measures expected 30-day at-the-money volatility (general market fluctuation), while SKEW measures the pricing of extreme out-of-the-money tail-risk put options (market crash hedging)."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "PCC",
+          "label": "CBOE Equity Put/Call Ratio",
+          "text": "PCC CBOE Equity Put/Call Ratio",
+          "range": "0.60 - 0.95"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "S&P 500 Technical Support & Resistance",
+          "text": "^GSPC-PIVOT S&P 500 Technical Support & Resistance",
+          "range": "Key Support / Resistance"
+        }
+      ]
+    }
+  },
+  "above-200d": {
+    "zh": {
+      "title": "标普 500 站上 200 日均线比例 (%S5FI) ( %S5FI ) 实时行情、衍生公式与美股影响分析",
+      "definition": "该指标反映标普 500 成分股中股价位于各自 200 日均线上方的股票数量占比，是衡量长期市场广度的最重要指标。",
+      "formula": "Count of S&P 500 constituents with Close > 200D MA divided by 500",
+      "spec": {
+        "name": "标普 500 站上 200 日均线比例 (%S5FI)",
+        "code": "%S5FI",
+        "range": "40.0% - 75.0%",
+        "unit": "Percentage (%)",
+        "source": "Barchart / MarketWatch",
+        "updated": "2026-12-10"
+      },
+      "citation": "当超过 60%-70% 的股票站上 200 日线，表明牛市具有广泛的个股基础；当跌破 20% 时，表明市场已经遭遇大面积深度出清。",
+      "impact": [
+        "若指数创出新高但 %S5FI 却逐渐走低，即形成恶性顶背离，往往是头部大科技掩护主力出货的警讯。",
+        "在 2022 年 10 月大底时，该指标跌破 15%，随后迎来强劲的广度修复与指数反弹。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么 200 日均线广度能鉴别真假牛市？",
+          "a": "健康的牛市由绝大部分行业与个股共同推动；若仅靠前七大科技巨头拉升而 60% 的个股跌破 200 日线，行情易发生崩解。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5TW 标普 500 站上 50 日均线比例 (%S5FI 短期)",
+          "text": "%S5TW 标普 500 站上 50 日均线比例 (%S5FI 短期)",
+          "range": "30.0% - 80.0%"
+        },
+        {
+          "symbol": "RSP/SPY",
+          "label": "RSP / SPY 等权与市值权重比率",
+          "text": "RSP/SPY RSP / SPY 等权与市值权重比率",
+          "range": "0.24 - 0.31"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "text": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "range": "16.0x - 21.0x"
+        }
+      ]
+    },
+    "en": {
+      "title": "S&P 500 > 200D MA Market Breadth ( %S5FI ) Live Data, Formula & Analysis",
+      "definition": "Market Breadth measures the percentage of S&P 500 stocks trading above their long-term 200-day moving average.",
+      "formula": "Count of S&P 500 constituents with Close > 200D MA divided by 500",
+      "spec": {
+        "name": "S&P 500 > 200D MA Market Breadth",
+        "code": "%S5FI",
+        "range": "40.0% - 75.0%",
+        "unit": "Percentage (%)",
+        "source": "Barchart / MarketWatch",
+        "updated": "2026-12-10"
+      },
+      "citation": "Healthy bull market advances are supported by broad participation (>60% of stocks above 200D MA). Narrow rallies (<40%) indicate fragile market structure.",
+      "impact": [
+        "Breadth expanding above 65% confirms strong cyclical bull trends. Divergence (Index at highs but Breadth falling) warns of impending top.",
+        "In late 2021, S&P 500 hit new highs while >200D MA breadth fell below 50%, accurately telegraphing the 2022 bear market."
+      ],
+      "faqs": [
+        {
+          "q": "What is stock market breadth?",
+          "a": "Market breadth evaluates how many individual stocks participate in an index advance versus a few mega-cap giants driving the index."
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5TW S&P 500 > 50D MA Market Breadth",
+          "text": "%S5TW S&P 500 > 50D MA Market Breadth",
+          "range": "30.0% - 80.0%"
+        },
+        {
+          "symbol": "RSP/SPY",
+          "label": "RSP / SPY Relative Ratio",
+          "text": "RSP/SPY RSP / SPY Relative Ratio",
+          "range": "0.24 - 0.31"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "text": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "range": "16.0x - 21.0x"
+        }
+      ]
+    }
+  },
+  "above-50d": {
+    "zh": {
+      "title": "标普 500 站上 50 日均线比例 (%S5FI 短期) ( %S5TW ) 实时行情、衍生公式与美股影响分析",
+      "definition": "衡量标普 500 成分股站上中期生命线 50 日均线的比例，用于捕捉短线波段的极端超买（>80%）与超卖（<20%）。",
+      "formula": "Count of S&P 500 constituents with Close > 50D MA divided by 500",
+      "spec": {
+        "name": "标普 500 站上 50 日均线比例 (%S5FI 短期)",
+        "code": "%S5TW",
+        "range": "30.0% - 80.0%",
+        "unit": "Percentage (%)",
+        "source": "Barchart / MarketWatch",
+        "updated": "2026-12-10"
+      },
+      "citation": "当指标突破 85% 时，短线动能过热，通常面临回踩均线洗盘；当指标跌破 20% 时，形成短线情绪冰点超跌反弹窗口。",
+      "impact": [
+        "短线交易者可根据 20% 与 80% 的极值区间进行反向波段仓位高抛低吸。",
+        "多次在回调波段的 15%-18% 触底，并在随后的 2-3 周内迅速拉升至 70% 以上。"
+      ],
+      "faqs": [
+        {
+          "q": "如何使用 50 日均线广度进行波段交易？",
+          "a": "在 <20% 的超卖极端区间分批低吸优质成长标的，在 >80% 的过热区间锁定短线收益或进行保护性对冲。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "RSP/SPY",
+          "label": "RSP / SPY 等权与市值权重比率",
+          "text": "RSP/SPY RSP / SPY 等权与市值权重比率",
+          "range": "0.24 - 0.31"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        }
+      ]
+    },
+    "en": {
+      "title": "S&P 500 > 50D MA Market Breadth ( %S5TW ) Live Data, Formula & Analysis",
+      "definition": "Short-term breadth tracks how many S&P 500 stocks maintain medium-term momentum above their 50-day moving average.",
+      "formula": "Count of S&P 500 constituents with Close > 50D MA divided by 500",
+      "spec": {
+        "name": "S&P 500 > 50D MA Market Breadth",
+        "code": "%S5TW",
+        "range": "30.0% - 80.0%",
+        "unit": "Percentage (%)",
+        "source": "Barchart / MarketWatch",
+        "updated": "2026-12-10"
+      },
+      "citation": "Readings <20% indicate deeply oversold conditions; >80% indicates near-term overbought state.",
+      "impact": [
+        "Oversold bounces occur when %S5TW turns up from below 25%.",
+        "Dipped to 12% during October 2023 pullback before sharp mean reversion."
+      ],
+      "faqs": [
+        {
+          "q": "What is 50-Day Moving Average Breadth?",
+          "a": "It measures short-to-medium term stock market momentum across the S&P 500 constituents."
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "RSP/SPY",
+          "label": "RSP / SPY Relative Ratio",
+          "text": "RSP/SPY RSP / SPY Relative Ratio",
+          "range": "0.24 - 0.31"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        }
+      ]
+    }
+  },
+  "rsp-spy-ratio": {
+    "zh": {
+      "title": "RSP / SPY 等权与市值权重比率 ( RSP/SPY ) 实时行情、衍生公式与美股影响分析",
+      "definition": "RSP 将标普 500 成分股赋予同等权重（各 0.2%），SPY 则由权重排名前列的科技巨头主导。二者比率反映中小型权重股的相对表现。",
+      "formula": "RSP ETF Price divided by SPY ETF Price",
+      "spec": {
+        "name": "RSP / SPY 等权与市值权重比率",
+        "code": "RSP/SPY",
+        "range": "0.24 - 0.31",
+        "unit": "Ratio",
+        "source": "Cboe / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "比率上升代表个股普涨、资金向传统行业与中小市值扩散；比率下行则说明指数涨幅过度集中于前几大权重龙头。",
+      "impact": [
+        "RSP/SPY 企稳上行表明美股市场具备真正的赚钱效应与广泛内生支撑。",
+        "2023 年上半年受 AI 热潮带动，前七大巨头暴涨而 RSP/SPY 走低；2024 年 7 月降息预期引发了向 RSP 的剧烈补涨轮动。"
+      ],
+      "faqs": [
+        {
+          "q": "RSP/SPY 比率走高意味着什么？",
+          "a": "意味着普通美股股票的表现开始跑赢少数市值巨头，市场参与广度提升，牛市基础更加健康坚固。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "text": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "range": "16.0x - 21.0x"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "股权风险溢价 (Equity Risk Premium, ERP)",
+          "text": "ERP-SPX 股权风险溢价 (Equity Risk Premium, ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    },
+    "en": {
+      "title": "RSP / SPY Relative Ratio ( RSP/SPY ) Live Data, Formula & Analysis",
+      "definition": "RSP/SPY ratio compares the Equal-Weighted S&P 500 against the Market-Cap Weighted S&P 500.",
+      "formula": "RSP ETF Price divided by SPY ETF Price",
+      "spec": {
+        "name": "RSP / SPY Relative Ratio",
+        "code": "RSP/SPY",
+        "range": "0.24 - 0.31",
+        "unit": "Ratio",
+        "source": "Cboe / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "Rising ratio indicates mid-and-small cap broader market outperformance. Falling ratio signals mega-cap tech dominance.",
+      "impact": [
+        "RSP outperformance confirms healthy economic expansion.",
+        "RSP/SPY declined significantly during 2023-2024 Mag 7 rally."
+      ],
+      "faqs": [
+        {
+          "q": "What does RSP/SPY ratio indicate?",
+          "a": "It signals whether rally breadth is broadening out to average stocks or concentrated solely in top mega-cap stocks."
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "text": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "range": "16.0x - 21.0x"
+        },
+        {
+          "symbol": "ERP-SPX",
+          "label": "Equity Risk Premium (ERP)",
+          "text": "ERP-SPX Equity Risk Premium (ERP)",
+          "range": "0.80% - 2.50%"
+        }
+      ]
+    }
+  },
+  "erp": {
+    "zh": {
+      "title": "股权风险溢价 (Equity Risk Premium, ERP) ( ERP-SPX ) 实时行情、衍生公式与美股影响分析",
+      "definition": "股权风险溢价（ERP）衡量投资者承担股票市场风险相对于持有无风险国债所能获得的额外补偿回报率。",
+      "formula": "S&P 500 Forward Earnings Yield (1 / Forward P/E) minus 10-Year Treasury Yield",
+      "spec": {
+        "name": "股权风险溢价 (Equity Risk Premium, ERP)",
+        "code": "ERP-SPX",
+        "range": "0.80% - 2.50%",
+        "unit": "Percentage Spread (%)",
+        "source": "Wall Street Institutional Consensus",
+        "updated": "2026-12-10"
+      },
+      "citation": "计算公式：ERP = 标普 500 远期盈利收益率 (1 / Forward P/E) - 10 年期美债名义收益率。",
+      "impact": [
+        "ERP 长期中枢在 2.5%-3.5%。当 ERP 压缩至 1.0% 以下甚至逼近 0 时，说明美股估值高昂，股票相对于债券的性价比极低。",
+        "在 2000 年互联网泡沫顶峰，ERP 曾一度变为负值；而在 2011-2020 年长期处于 4% 以上的极高吸引力区间。"
+      ],
+      "faqs": [
+        {
+          "q": "ERP 过低对普通美股投资者有何启示？",
+          "a": "ERP 低于 1% 提示股票估值相对无风险美债偏贵，投资者应更加重视个股盈利兑现能力，或适度平衡固收资产配置。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "text": "SPX-FwdPE 标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+          "range": "16.0x - 21.0x"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Equity Risk Premium (ERP) ( ERP-SPX ) Live Data, Formula & Analysis",
+      "definition": "Equity Risk Premium (ERP) represents the excess return investors expect to earn for holding stocks over risk-free US Treasury bonds.",
+      "formula": "S&P 500 Forward Earnings Yield (1 / Forward P/E) minus 10-Year Treasury Yield",
+      "spec": {
+        "name": "Equity Risk Premium (ERP)",
+        "code": "ERP-SPX",
+        "range": "0.80% - 2.50%",
+        "unit": "Percentage Spread (%)",
+        "source": "Wall Street Institutional Consensus",
+        "updated": "2026-12-10"
+      },
+      "citation": "Higher ERP (>2.5%) indicates equities offer attractive compensation over bonds. Lower ERP (<1.0%) means stocks are historically expensive relative to bonds.",
+      "impact": [
+        "Ultra-low ERP (<0.5%) pressures institutional fund managers to reallocate away from equities into high-yielding Treasury bonds.",
+        "In 2024, ERP compressed to near 0.2%, the tightest level since 2002, reflecting high equity valuations relative to 4.3% bond yields."
+      ],
+      "faqs": [
+        {
+          "q": "What is the formula for Equity Risk Premium?",
+          "a": "ERP = S&P 500 Forward Earnings Yield (1 / Forward P/E Ratio) minus 10-Year Treasury Yield."
+        },
+        {
+          "q": "What does an ultra-low or negative Equity Risk Premium mean?",
+          "a": "When ERP falls below 0.5% or goes negative, stocks offer virtually no compensation over risk-free government bonds, signaling elevated valuation risk unless corporate earnings accelerate strongly."
+        }
+      ],
+      "related": [
+        {
+          "symbol": null,
+          "label": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "text": "SPX-FwdPE S&P 500 Forward P/E Ratio",
+          "range": "16.0x - 21.0x"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    }
+  },
+  "forward-pe": {
+    "zh": {
+      "title": "标普 500 远期市盈率 (Forward P/E) 与远期 EPS ( SPX-FwdPE ) 实时行情、衍生公式与美股影响分析",
+      "definition": "标普 500 远期市盈率（Forward P/E）衡量标普 500 指数价格相对于未来 12 个月（NTM）华尔街一致预期每股盈利（Forward EPS）的估值倍数。",
+      "formula": "S&P 500 Index Level divided by Consensus Estimated 12-Month Forward EPS (NTM EPS)",
+      "spec": {
+        "name": "标普 500 远期市盈率 (Forward P/E) 与远期 EPS",
+        "code": "SPX-FwdPE",
+        "range": "16.0x - 21.0x",
+        "unit": "Multiple (x)",
+        "source": "FactSet / S&P Dow Jones Indices",
+        "updated": "2026-12-10"
+      },
+      "citation": "远期市盈率直接反映市场对未来盈利的定价容忍度。当 Forward P/E 高于 21x 时，需要极度充裕的货币流动性或极高的盈利增速支撑；低于 16x-17x 则进入深度高性价比区间。",
+      "impact": [
+        "21x 以上的远期估值对业绩暴雷极度敏感；历史 20 年估值中枢约为 17.5x。",
+        "2000 年互联网泡沫顶峰曾触及 24.5x，2020 年疫情暴跌底部触及 13.0x。"
+      ],
+      "faqs": [
+        {
+          "q": "当前标普 500 远期市盈率 (Forward P/E) 与静态市盈率分别是多少？处于历史什么分位？",
+          "a": "当前标普 500 远期市盈率通常在 18x 至 22x 区点波动，而静态市盈率（过去 12 个月 LTM）往往高出 2 至 4 个点。高于 21x 的远期估值处于过去 20 年历史排名的前 10% 极高估值区间，需要更强劲的企业盈利增长来消化估值溢价。"
+        },
+        {
+          "q": "标普 500 远期市盈率 (Forward P/E) 与静态市盈率 (Trailing P/E) 有何区别？",
+          "a": "静态市盈率基于过去 12 个月（LTM）已实现的实际财报净利润；远期市盈率则基于华尔街分析师对未来 12 个月（NTM Forward EPS）的前瞻盈利预测，对股票定价更具前瞻指导意义。"
+        },
+        {
+          "q": "高远期市盈率对未来 10 年美股年化回报有何影响？",
+          "a": "历史长周期数据显示，当标普 500 初始买入时的 Forward P/E 高于 21x 时，随后 10 年的年化名义回报率通常压缩至 3%-6%；而在 Forward P/E 低于 15x 时买入，未来 10 年年化回报率普遍超过 10%。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "ERP-SPX",
+          "label": "股权风险溢价 (Equity Risk Premium, ERP)",
+          "text": "ERP-SPX 股权风险溢价 (Equity Risk Premium, ERP)",
+          "range": "0.80% - 2.50%"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    },
+    "en": {
+      "title": "S&P 500 Forward P/E Ratio ( SPX-FwdPE ) Live Data, Formula & Analysis",
+      "definition": "Forward P/E ratio measures S&P 500 index price relative to consensus Wall Street estimated earnings (Forward EPS) over the next 12 months (NTM).",
+      "formula": "S&P 500 Index Level divided by Consensus Estimated 12-Month Forward EPS (NTM EPS)",
+      "spec": {
+        "name": "S&P 500 Forward P/E Ratio",
+        "code": "SPX-FwdPE",
+        "range": "16.0x - 21.0x",
+        "unit": "Multiple (x)",
+        "source": "FactSet / S&P Dow Jones Indices",
+        "updated": "2026-12-10"
+      },
+      "citation": "Forward P/E represents how much investors are willing to pay for each dollar of expected future earnings. Multiples above 21x demand loose monetary liquidity and high earnings growth.",
+      "impact": [
+        "Valuations above 21x forward earnings leave minimal margin of safety for earnings misses, while multiples near 16x-17x historically provide strong long-term entry points.",
+        "The 20-year historical average Forward P/E is ~17.5x. During the 2000 Dot-com bubble it peaked at 24.5x, and bottomed at 13.0x during 2020 pandemic lows."
+      ],
+      "faqs": [
+        {
+          "q": "What is the current S&P 500 Forward P/E ratio vs Trailing P/E valuation?",
+          "a": "The S&P 500 Forward P/E ratio reflects the current index price divided by projected next-12-month earnings (NTM EPS), typically hovering between 17x and 22x in recent cycles. Trailing P/E uses realized last-12-month earnings (LTM). When Forward P/E exceeds 21x, equities trade at historically elevated valuation percentiles requiring continued robust corporate earnings delivery."
+        },
+        {
+          "q": "What is the difference between S&P 500 Forward P/E and Trailing P/E?",
+          "a": "Trailing P/E uses actual reported earnings over the past 12 months (LTM), while Forward P/E uses Wall Street consensus estimated earnings over the next 12 months (NTM EPS), making it more forward-looking for valuation."
+        },
+        {
+          "q": "What is the historical average Forward P/E ratio for the S&P 500?",
+          "a": "The 10-year average Forward P/E is approximately 18.2x, while the 25-year average is approximately 16.8x. Readings above 21.0x place the market in the top 10% of historical valuation percentiles."
+        },
+        {
+          "q": "What is the relationship between high Forward P/E and subsequent 10-year returns?",
+          "a": "Historically, starting Forward P/E multiples above 21x correlate strongly with lower subsequent 10-year annualized returns (typically 3% to 6% nominal annualized), whereas starting at Forward P/Es below 15x historically produced 10%+ annualized returns."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "ERP-SPX",
+          "label": "Equity Risk Premium (ERP)",
+          "text": "ERP-SPX Equity Risk Premium (ERP)",
+          "range": "0.80% - 2.50%"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    }
+  },
+  "copper-gold": {
+    "zh": {
+      "title": "铜金比 (Copper / Gold Ratio 全球经济晴雨表) ( HG=F / GC=F ) 实时行情、衍生公式与美股影响分析",
+      "definition": "铜具有广泛工业用途代表周期增长，黄金具有货币避险属性。二者比价反映全球宏观资本更偏向经济扩张还是防守避险。",
+      "formula": "Spot Copper Futures Price (HG=F) divided by Spot Gold Futures Price (GC=F)",
+      "spec": {
+        "name": "铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+        "code": "HG=F / GC=F",
+        "range": "0.14 - 0.22",
+        "unit": "Ratio",
+        "source": "COMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "铜金比上升反映制造业景气、建筑与电力需求旺盛；铜金比下降则反映全球经济增长乏力或地缘政治风险升温。",
+      "impact": [
+        "铜金比走势与 10 年期美债收益率走势有高达 80% 的长期拟合度，是判断无风险利率中长线趋势的实体经济风向标。",
+        "2020 年疫情后铜金比爆发式上行，准确预示了全球通胀浪潮与美债收益率的急剧走高。"
+      ],
+      "faqs": [
+        {
+          "q": "铜价与金价的相对比值（铜金比）如何前瞻全球宏观经济与美债收益率？",
+          "a": "铜代表工业实体增长，黄金代表避险防守。铜金比上升反映制造业与基建投资旺盛，通常领先 10 年期美债收益率上行 1 至 3 个月；比值下滑则预示经济增长减速、避险情绪上升。"
+        },
+        {
+          "q": "为什么铜金比被誉为新铜博士 (Dr. Copper)？",
+          "a": "铜反映实体工业需求，黄金反映避险防守需求。铜金比直接折射出市场风险偏好在进攻与防守之间的真实权衡。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HYG/LQD",
+          "label": "高收益企业债信用利差 (HY OAS 违约溢价)",
+          "text": "HYG/LQD 高收益企业债信用利差 (HY OAS 违约溢价)",
+          "range": "3.00% - 4.80%"
+        },
+        {
+          "symbol": "CL=F",
+          "label": "WTI 原油期货 (CL=F 能源与二次通胀)",
+          "text": "CL=F WTI 原油期货 (CL=F 能源与二次通胀)",
+          "range": "$68.0 - $88.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "比特币现货 (BTC-USD 全球高能流动性)",
+          "text": "BTC-USD 比特币现货 (BTC-USD 全球高能流动性)",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Copper / Gold Ratio ( HG=F / GC=F ) Live Data, Formula & Analysis",
+      "definition": "Copper/Gold ratio measures global industrial growth demand (Copper) relative to safe-haven monetary protection demand (Gold).",
+      "formula": "Spot Copper Futures Price (HG=F) divided by Spot Gold Futures Price (GC=F)",
+      "spec": {
+        "name": "Copper / Gold Ratio",
+        "code": "HG=F / GC=F",
+        "range": "0.14 - 0.22",
+        "unit": "Ratio",
+        "source": "COMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "Copper is Doctor Copper, reacting to global manufacturing & construction activity. Gold rises during monetary debasement and geopolitical anxiety.",
+      "impact": [
+        "Rising Copper/Gold ratio signals economic expansion and upward pressure on 10Y Treasury yields. Falling ratio signals growth deceleration.",
+        "The Copper/Gold ratio leads 10Y US Treasury yield swings by 1 to 3 months with a high historical correlation."
+      ],
+      "faqs": [
+        {
+          "q": "What is the copper vs gold price ratio and why is it a leading economic indicator?",
+          "a": "The copper vs gold ratio compares the market price of copper futures (HG=F) to gold futures (GC=F). Because copper is an essential industrial metal sensitive to manufacturing and construction while gold is a safe-haven asset, a rising ratio signals accelerating economic expansion and upward pressure on bond yields, while a falling ratio indicates growth slowdown and risk aversion."
+        },
+        {
+          "q": "Why is Copper/Gold ratio a leading economic signal?",
+          "a": "Copper reflects industrial manufacturing demand while Gold reflects safe-haven demand. Their ratio indicates real economic expansion vs risk aversion."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HYG/LQD",
+          "label": "High Yield Credit Spread",
+          "text": "HYG/LQD High Yield Credit Spread",
+          "range": "3.00% - 4.80%"
+        },
+        {
+          "symbol": "CL=F",
+          "label": "WTI Crude Oil Futures",
+          "text": "CL=F WTI Crude Oil Futures",
+          "range": "$68.0 - $88.0"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "Bitcoin Spot",
+          "text": "BTC-USD Bitcoin Spot",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    }
+  },
+  "credit-spread": {
+    "zh": {
+      "title": "高收益企业债信用利差 (HY OAS 违约溢价) ( HYG/LQD ) 实时行情、衍生公式与美股影响分析",
+      "definition": "高收益债信用利差衡量投机级企业债（垃圾债）相对于同期限无风险国债的收益率溢价，是企业信用与违约风险的最敏锐晴雨表。",
+      "formula": "US High Yield Bond Yield minus US Treasury Benchmark Yield (or HYG ETF / LQD ETF ratio)",
+      "spec": {
+        "name": "高收益企业债信用利差 (HY OAS 违约溢价)",
+        "code": "HYG/LQD",
+        "range": "3.00% - 4.80%",
+        "unit": "Percentage Spread (%)",
+        "source": "ICE BofA Credit / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "当经济繁荣现金流稳定时，利差维持在 300-350bps 的低位；当企业违约风险扩散、银行信贷收紧时，利差迅速走阔。",
+      "impact": [
+        "信用利差突破 450-500bps 时，表明企业债务滚续受阻，股市通常出现暴跌；利差平稳下行则支撑美股慢牛。",
+        "2020 年 3 月信用利差单周狂飙突破 1000bps，引发企业流动性窒息；2024 年则维持在 320bps 的平稳低位。"
+      ],
+      "faqs": [
+        {
+          "q": "当前高收益企业债（垃圾债）与美国国债的利差是多少？如何计算？",
+          "a": "美国高收益企业债信用利差（通过 ICE BofA US High Yield OAS 衡量）通常运行在 3.00% 至 4.80%（300 至 480 个基点）区间。它衡量垃圾债收益率高出同期限美国基准国债的风险补偿溢价，本页面每日实时更新最新数值。"
+        },
+        {
+          "q": "信用利差异常走阔（突破500基点）对美股有何警示价值？",
+          "a": "当信用利差快速走阔至 5.0%（500bps）以上时，表明低评级企业的借贷再融资成本剧增，违约与降级风险蔓延。债券市场往往先于股票市场感知风险，因此利差走阔通常是美股大盘深度调整或衰退抛售的先兆。"
+        },
+        {
+          "q": "信用利差对股票投资者有何警示价值？",
+          "a": "债券机构投资者通常对资产负债表恶化更敏感。当信用利差开始异常走阔时，往往先于股市发出基本面暴雷信号。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "text": "HG=F / GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE 美债波动率指数",
+          "text": "^MOVE ICE BofA MOVE 美债波动率指数",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "NFCI",
+          "label": "芝加哥联储全国金融状况指数 (NFCI)",
+          "text": "NFCI 芝加哥联储全国金融状况指数 (NFCI)",
+          "range": "-0.60 - -0.30"
+        }
+      ]
+    },
+    "en": {
+      "title": "High Yield Credit Spread ( HYG/LQD ) Live Data, Formula & Analysis",
+      "definition": "Credit spread measures the extra interest yield default risk premium demanded by investors to hold junk bonds over Treasuries.",
+      "formula": "US High Yield Bond Yield minus US Treasury Benchmark Yield (or HYG ETF / LQD ETF ratio)",
+      "spec": {
+        "name": "High Yield Credit Spread",
+        "code": "HYG/LQD",
+        "range": "3.00% - 4.80%",
+        "unit": "Percentage Spread (%)",
+        "source": "ICE BofA Credit / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "Tight credit spreads (<3.5%) signal easy corporate refinancing. Widening spreads (>5.0%) signal credit distress.",
+      "impact": [
+        "Widening spreads precede stock market pullbacks as corporate funding costs escalate.",
+        "Surged above 10% during 2008 and 2020 crises."
+      ],
+      "faqs": [
+        {
+          "q": "What is the current spread between high yield credit and US Treasuries?",
+          "a": "The spread between US high yield credit (junk bonds) and benchmark US Treasuries (measured via ICE BofA US High Yield Option-Adjusted Spread / OAS) typically trades between 3.00% and 4.80% (300 to 480 basis points) during economic expansions. Our live tracker updates this spread daily to reflect current corporate debt risk premiums."
+        },
+        {
+          "q": "What does a widening high yield credit spread indicate for corporate defaults and equities?",
+          "a": "When credit spreads widen above 5.0% (500 bps), it signals heightened default probabilities, tightening corporate lending standards, and refinancing distress among lower-rated borrowers. Historically, significant spread widening leads to equity market pullbacks as corporate earnings forecasts are downgraded."
+        },
+        {
+          "q": "What does a widening credit spread signal?",
+          "a": "Widening credit spreads mean risk aversion is increasing in corporate debt markets, signaling refinancing stress and economic slowdown."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F Copper / Gold Ratio",
+          "text": "HG=F / GC=F Copper / Gold Ratio",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        },
+        {
+          "symbol": "^MOVE",
+          "label": "ICE BofA MOVE Bond Volatility",
+          "text": "^MOVE ICE BofA MOVE Bond Volatility",
+          "range": "85.0 - 125.0"
+        },
+        {
+          "symbol": "NFCI",
+          "label": "Chicago Fed Financial Conditions (NFCI)",
+          "text": "NFCI Chicago Fed Financial Conditions (NFCI)",
+          "range": "-0.60 - -0.30"
+        }
+      ]
+    }
+  },
+  "wti-oil": {
+    "zh": {
+      "title": "WTI 原油期货 (CL=F 能源与二次通胀) ( CL=F ) 实时行情、衍生公式与美股影响分析",
+      "definition": "WTI 原油是全球基准原油定价合约，直接影响全球交通、化工原材料成本及通货膨胀预期。",
+      "formula": "NYMEX Light Sweet Crude Oil Futures Front Month Spot Contract Price (CL=F)",
+      "spec": {
+        "name": "WTI 原油期货 (CL=F 能源与二次通胀)",
+        "code": "CL=F",
+        "range": "$68.0 - $88.0",
+        "unit": "USD per Barrel ($/bbl)",
+        "source": "NYMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "油价走高会推升汽油与运输成本，进而带动商品与服务端通胀回升；油价下跌则直接为美国居民消费腾出可支配资金。",
+      "impact": [
+        "WTI 油价跌破 75 美元有助于缓解二次通胀焦虑，为美联储降息打开空间；突破 85 美元则重新引发滞胀担忧。",
+        "2022 年俄乌冲突期间 WTI 突破 130 美元，将美国 CPI 推高至 9.1% 的 40 年峰值。"
+      ],
+      "faqs": [
+        {
+          "q": "油价下跌如何利好美股消费与科技股？",
+          "a": "油价下行不仅压降整体通胀预期、降低利率折现压力，还降低了消费者的燃油开支，增加非必需消费品支出。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "text": "HG=F / GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "现货黄金与期货 (GC=F 避险抗通胀)",
+          "text": "GC=F 现货黄金与期货 (GC=F 避险抗通胀)",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "美元指数 (US Dollar Index DXY)",
+          "text": "DX-Y.NYB 美元指数 (US Dollar Index DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "MICH",
+          "label": "密歇根大学 5 年期通胀预期 (MICH)",
+          "text": "MICH 密歇根大学 5 年期通胀预期 (MICH)",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "WTI Crude Oil Futures ( CL=F ) Live Data, Formula & Analysis",
+      "definition": "WTI (West Texas Intermediate) Crude Oil (NYMEX ticker: CL=F) is the benchmark US light sweet crude oil price per barrel, driving global energy costs and headline CPI inflation.",
+      "formula": "NYMEX Light Sweet Crude Oil Futures Front Month Spot Contract Price (CL=F)",
+      "spec": {
+        "name": "WTI Crude Oil Futures",
+        "code": "CL=F",
+        "range": "$68.0 - $88.0",
+        "unit": "USD per Barrel ($/bbl)",
+        "source": "NYMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "WTI crude oil spikes above $85-$90/barrel act as a direct tax on consumer discretionary spending, push up gasoline prices, and reignite headline CPI inflation pressures.",
+      "impact": [
+        "Subdued WTI oil prices ($65-$80 per barrel) support disinflation, lower corporate transport costs, and give the Federal Reserve room to cut interest rates.",
+        "WTI crude oil peaked above $120/bbl in 2022 during the Ukraine energy shock before stabilizing in the $68-$85/bbl trading range."
+      ],
+      "faqs": [
+        {
+          "q": "What is the current WTI crude oil price per barrel today (CL=F)?",
+          "a": "WTI (West Texas Intermediate) crude oil futures trade on the NYMEX under ticker symbol CL=F, quoted in US dollars per barrel ($/bbl). Our live chart tracks the front-month WTI light sweet crude oil price in real time."
+        },
+        {
+          "q": "How does WTI Crude Oil price impact US CPI inflation and interest rates?",
+          "a": "Crude oil prices directly determine retail gasoline, aviation fuel, freight transportation, and petrochemical input costs, accounting for a major portion of monthly swings in headline Consumer Price Index (CPI) and 5-year inflation breakevens."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F Copper / Gold Ratio",
+          "text": "HG=F / GC=F Copper / Gold Ratio",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "Spot Gold Futures",
+          "text": "GC=F Spot Gold Futures",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index (DXY)",
+          "text": "DX-Y.NYB US Dollar Index (DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "MICH",
+          "label": "Michigan 5Y Inflation Expectations",
+          "text": "MICH Michigan 5Y Inflation Expectations",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    }
+  },
+  "gold": {
+    "zh": {
+      "title": "现货黄金与期货 (GC=F 避险抗通胀) ( GC=F ) 实时行情、衍生公式与美股影响分析",
+      "definition": "黄金是全球公认的硬通货，具有抗通胀、防范信用货币贬值与对冲地缘政治冲突的天然属性。",
+      "formula": "COMEX Gold Futures Front Month Contract Price per Fine Troy Ounce",
+      "spec": {
+        "name": "现货黄金与期货 (GC=F 避险抗通胀)",
+        "code": "GC=F",
+        "range": "$2,200 - $2,600",
+        "unit": "USD per Ounce ($/oz)",
+        "source": "COMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "当实际利率下行、财政赤字失控、或全球央行加速外汇储备去美元化多元配置时，黄金迎来确定性估值重塑。",
+      "impact": [
+        "金价稳步上扬通常反映全球主权信用溢价重估；在极端地缘危机中，黄金与美股可能出现短期的避险分化。",
+        "2023-2024 年全球央行天量增持黄金，驱动金价屡创历史新高突破 2400 美元大关。"
+      ],
+      "faqs": [
+        {
+          "q": "黄金价格与 TIPS 实际利率的历史负相关关系是否改变？",
+          "a": "近年来因全球央行地缘避险与多元化购金需求激增，黄金在实际利率维持高位的情况下仍逆势大涨，呈现出超主权信用属性。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "text": "HG=F / GC=F 铜金比 (Copper / Gold Ratio 全球经济晴雨表)",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "美元指数 (US Dollar Index DXY)",
+          "text": "DX-Y.NYB 美元指数 (US Dollar Index DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "比特币现货 (BTC-USD 全球高能流动性)",
+          "text": "BTC-USD 比特币现货 (BTC-USD 全球高能流动性)",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "Spot Gold Futures ( GC=F ) Live Data, Formula & Analysis",
+      "definition": "Gold is the premier non-fiat monetary store of value and geopolitical safe-haven asset.",
+      "formula": "COMEX Gold Futures Front Month Contract Price per Fine Troy Ounce",
+      "spec": {
+        "name": "Spot Gold Futures",
+        "code": "GC=F",
+        "range": "$2,200 - $2,600",
+        "unit": "USD per Ounce ($/oz)",
+        "source": "COMEX / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "Gold prices inversely correlate with TIPS 10-year real yields and benefit from global central bank reserve diversification.",
+      "impact": [
+        "Gold hitting new highs reflects persistent monetary debasement hedge demand.",
+        "Rallied strongly past $2,500/oz in 2024 amidst central bank buying."
+      ],
+      "faqs": [
+        {
+          "q": "Why does Gold inversely correlate with real yields?",
+          "a": "Gold pays no coupon yield. When real interest rates drop or become negative, the opportunity cost of holding Gold decreases, driving demand higher."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "HG=F",
+          "label": "/ GC=F Copper / Gold Ratio",
+          "text": "HG=F / GC=F Copper / Gold Ratio",
+          "range": "0.14 - 0.22"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "label": "US Dollar Index (DXY)",
+          "text": "DX-Y.NYB US Dollar Index (DXY)",
+          "range": "101.0 - 106.0"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "Bitcoin Spot",
+          "text": "BTC-USD Bitcoin Spot",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    }
+  },
+  "btc": {
+    "zh": {
+      "title": "比特币现货 (BTC-USD 全球高能流动性) ( BTC-USD ) 实时行情、衍生公式与美股影响分析",
+      "definition": "比特币是去中心化数字资产龙头，被越来越多的机构视为数字黄金与全球美元流动性的高贝塔放大器。",
+      "formula": "Global Consolidated Exchange BTC Spot USD Price",
+      "spec": {
+        "name": "比特币现货 (BTC-USD 全球高能流动性)",
+        "code": "BTC-USD",
+        "range": "$55,000 - $75,000",
+        "unit": "USD per BTC",
+        "source": "Coinbase / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "比特币对全球金融体系的超额净流动性极其敏感，通常比美股大盘更早启动或更早见顶，具备流动性前瞻指标特征。",
+      "impact": [
+        "比特币持续维持高位震荡上行，确认全球投机风险偏好健康；比特币急跌往往是去杠杆流动性收缩的早期预警。",
+        "2024 年比特币现货 ETF 获批后吸引数百亿美元机构配置，价格突破 7.3 万美元历史新高。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么美股交易员需要密切关注比特币？",
+          "a": "比特币是 24/7 不间断交易的风险资产，通常在周末或非交易时段率先反映全球宏观流动性与地缘政治风险冲击。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "text": "WALCL - WTREGEN - RPTCW 美联储净流动性 (Fed Net Liquidity)",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "现货黄金与期货 (GC=F 避险抗通胀)",
+          "text": "GC=F 现货黄金与期货 (GC=F 避险抗通胀)",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "text": "FG-INDEX CNN 恐惧与贪婪指数 (CNN 恐慌指数)",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "Bitcoin Spot ( BTC-USD ) Live Data, Formula & Analysis",
+      "definition": "Bitcoin is the high-beta digital liquidity barometer and decentralized monetary network asset.",
+      "formula": "Global Consolidated Exchange BTC Spot USD Price",
+      "spec": {
+        "name": "Bitcoin Spot",
+        "code": "BTC-USD",
+        "range": "$55,000 - $75,000",
+        "unit": "USD per BTC",
+        "source": "Coinbase / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "BTC trades as a high-sensitivity liquidity gauge, reacting instantly to Fed balance sheet shifts and risk-on sentiment.",
+      "impact": [
+        "Bitcoin strength leads broader tech equity risk appetite in global markets.",
+        "Surged past $73,000 in early 2024 following spot ETF approvals."
+      ],
+      "faqs": [
+        {
+          "q": "Why is Bitcoin considered a global liquidity barometer?",
+          "a": "Bitcoin operates 24/7 with high price sensitivity, making it an immediate real-time sensor for global fiat liquidity expansion and risk appetite."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "WALCL",
+          "label": "- WTREGEN - RPTCW Fed Net Liquidity",
+          "text": "WALCL - WTREGEN - RPTCW Fed Net Liquidity",
+          "range": "$5.80T - $6.50T"
+        },
+        {
+          "symbol": "GC=F",
+          "label": "Spot Gold Futures",
+          "text": "GC=F Spot Gold Futures",
+          "range": "$2,200 - $2,600"
+        },
+        {
+          "symbol": "FG-INDEX",
+          "label": "CNN Fear & Greed Index",
+          "text": "FG-INDEX CNN Fear & Greed Index",
+          "range": "25 (Extreme Fear) - 75 (Extreme Greed)"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    }
+  },
+  "initial-claims": {
+    "zh": {
+      "title": "美国初请失业金人数 (ICSA 高频劳动力) ( ICSA ) 实时行情、衍生公式与美股影响分析",
+      "definition": "美国初请失业金人数由美国劳工部每周四公布，衡量初次申请失业救济的人数，是反映美国劳动力市场景气度最高频的宏观指标。",
+      "formula": "Weekly count of new unemployment insurance claims filed across US state agencies",
+      "spec": {
+        "name": "美国初请失业金人数 (ICSA 高频劳动力)",
+        "code": "ICSA",
+        "range": "200K - 250K",
+        "unit": "Thousands (K)",
+        "source": "US Department of Labor / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "初请失业金人数稳定在 21-23 万区间，说明企业裁员率处于历史极低水平；若突破 25-26 万并持续攀升，则预警劳动力恶化。",
+      "impact": [
+        "就业韧性支持美股软着陆交易；若初请数据恶化过快，则引发市场对硬着陆与经济衰退的恐慌。",
+        "2024 年中受风暴与季节性调整影响初请一度冲高至 25 万，随后迅速回落，平息了市场的失业恐慌。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么美联储高度重视初请失业金的每周读数？",
+          "a": "非农月报存在滞后与下修风险，而初请失业金数据每周更新，能最迅速捕捉企业雇佣与裁员边际变化。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "text": "T10Y2Y 10Y-2Y 美债利差 (曲线倒挂/解倒挂)",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "亚特兰大联储 GDPNow 实时追踪模型",
+          "text": "GDPNOW 亚特兰大联储 GDPNow 实时追踪模型",
+          "range": "1.5% - 3.2%"
+        },
+        {
+          "symbol": "NFCI",
+          "label": "芝加哥联储全国金融状况指数 (NFCI)",
+          "text": "NFCI 芝加哥联储全国金融状况指数 (NFCI)",
+          "range": "-0.60 - -0.30"
+        },
+        {
+          "symbol": "MICH",
+          "label": "密歇根大学 5 年期通胀预期 (MICH)",
+          "text": "MICH 密歇根大学 5 年期通胀预期 (MICH)",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Initial Jobless Claims ( ICSA ) Live Data, Formula & Analysis",
+      "definition": "Initial Jobless Claims measure weekly new filings for unemployment benefits, serving as the most timely high-frequency labor market indicator.",
+      "formula": "Weekly count of new unemployment insurance claims filed across US state agencies",
+      "spec": {
+        "name": "Initial Jobless Claims",
+        "code": "ICSA",
+        "range": "200K - 250K",
+        "unit": "Thousands (K)",
+        "source": "US Department of Labor / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "Low claims (<220K) indicate robust labor retention. Rising claims (>250K) signal layoffs and weakening employment, pressuring Fed rate cuts.",
+      "impact": [
+        "Sustained moves above 250K trigger recession fears. Sudden drops reinforce soft-landing expectations.",
+        "During March 2020, claims surged to an unprecedented 6.6 Million per week."
+      ],
+      "faqs": [
+        {
+          "q": "What is Initial Jobless Claims (ICSA)?",
+          "a": "It is a weekly report released every Thursday by the US Dept of Labor tracking new applications for state unemployment insurance."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "T10Y2Y",
+          "label": "10Y-2Y Yield Curve Spread",
+          "text": "T10Y2Y 10Y-2Y Yield Curve Spread",
+          "range": "-0.50% - +0.80%"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "Atlanta Fed GDPNow Tracker",
+          "text": "GDPNOW Atlanta Fed GDPNow Tracker",
+          "range": "1.5% - 3.2%"
+        },
+        {
+          "symbol": "NFCI",
+          "label": "Chicago Fed Financial Conditions (NFCI)",
+          "text": "NFCI Chicago Fed Financial Conditions (NFCI)",
+          "range": "-0.60 - -0.30"
+        },
+        {
+          "symbol": "MICH",
+          "label": "Michigan 5Y Inflation Expectations",
+          "text": "MICH Michigan 5Y Inflation Expectations",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    }
+  },
+  "mortgage-30y": {
+    "zh": {
+      "title": "美国 30 年期固定抵押贷款利率 ( MORTGAGE30US ) 实时行情、衍生公式与美股影响分析",
+      "definition": "美国绝大部分家庭购房采用 30 年期固定利率房贷，该利率以 30 年期美债收益率及抵押贷款支持证券 (MBS) 利差为基准定价。",
+      "formula": "Freddie Mac Primary Mortgage Market Survey National Average 30-Year Fixed Rate",
+      "spec": {
+        "name": "美国 30 年期固定抵押贷款利率",
+        "code": "MORTGAGE30US",
+        "range": "6.00% - 7.50%",
+        "unit": "Percentage (%)",
+        "source": "Freddie Mac / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "房贷利率高企（>7%）造成现有低息房贷房主惜售（锁定效应），二手房库存枯竭，推升新房建筑商份额；利率回落将激发潜在购房需求。",
+      "impact": [
+        "房贷利率有序回落至 6.5% 以下将有效降低美国家庭借贷负担，利好建材、家居家电及非必需消费板块。",
+        "2023 年 10 月房贷利率触及 7.79% 的 23 年高位，严重抑制了全美房地产交易活跃度。"
+      ],
+      "faqs": [
+        {
+          "q": "美国 30 年期固定房贷利率每日走势如何查询？",
+          "a": "本页面汇聚美国房地美（Freddie Mac）全国主要房贷市场调查（PMMS）最新基准及日度高频追踪数据，提供 30 年期固定房贷利率的历史图表走势与实时更新。"
+        },
+        {
+          "q": "30 年期房贷利率与 10 年期美债收益率利差通常是多少？",
+          "a": "房贷机构通常在 10 年期美债收益率基础上增加 150 至 300 个基点的利差（Primary-Secondary Spread），用以覆盖抵押贷款支持证券（MBS）的久期风险、提前还款风险与银行信贷服务成本。"
+        },
+        {
+          "q": "30 年期房贷利率与美联储联邦基金利率是直接挂钩的吗？",
+          "a": "不是。房贷利率并不直接等同于美联储隔夜利率，而是与 10-30 年期长端美债收益率及 MBS 息差高度联动。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "美国初请失业金人数 (ICSA 高频劳动力)",
+          "text": "ICSA 美国初请失业金人数 (ICSA 高频劳动力)",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "亚特兰大联储 GDPNow 实时追踪模型",
+          "text": "GDPNOW 亚特兰大联储 GDPNow 实时追踪模型",
+          "range": "1.5% - 3.2%"
+        }
+      ]
+    },
+    "en": {
+      "title": "30-Year Fixed Mortgage Rate ( MORTGAGE30US ) Live Data, Formula & Analysis",
+      "definition": "The 30-Year Fixed Mortgage Rate tracks primary residential housing borrowing costs across the US economy.",
+      "formula": "Freddie Mac Primary Mortgage Market Survey National Average 30-Year Fixed Rate",
+      "spec": {
+        "name": "30-Year Fixed Mortgage Rate",
+        "code": "MORTGAGE30US",
+        "range": "6.00% - 7.50%",
+        "unit": "Percentage (%)",
+        "source": "Freddie Mac / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "High mortgage rates (>7.0%) create a lock-in effect for home sellers and depress new homebuyer transaction volume.",
+      "impact": [
+        "Mortgage rate declines toward 6% stimulate homebuilding, housing activity, and consumer wealth effects.",
+        "Reached 7.79% in late 2023, the highest level in 23 years."
+      ],
+      "faqs": [
+        {
+          "q": "Where can I view the 30-year mortgage rates daily chart and current national average?",
+          "a": "You can track the 30-year fixed mortgage rates daily and historical chart on this page, which updates with Freddie Mac Primary Mortgage Market Survey data alongside daily Treasury yield movements."
+        },
+        {
+          "q": "How are 30-year mortgage rates determined?",
+          "a": "Mortgage rates track 10-Year Treasury Yields plus a primary-secondary credit spread (typically 1.5% to 3.0%) covering mortgage-backed security (MBS) duration, prepayment, and servicing costs."
+        },
+        {
+          "q": "How do 10-year and 30-year Treasury yields impact 30-year fixed mortgage rates?",
+          "a": "Mortgage lenders price 30-year residential loans as a markup over 10-year and 30-year Treasury benchmark yields. When long-term Treasury yields decline, fixed mortgage rates decline proportionally."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "Initial Jobless Claims",
+          "text": "ICSA Initial Jobless Claims",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "Atlanta Fed GDPNow Tracker",
+          "text": "GDPNOW Atlanta Fed GDPNow Tracker",
+          "range": "1.5% - 3.2%"
+        }
+      ]
+    }
+  },
+  "citigroup-surprise": {
+    "zh": {
+      "title": "花旗美国经济意外指数 (CESI 预期差) ( CESIUSD ) 实时行情、衍生公式与美股影响分析",
+      "definition": "花旗经济意外指数（CESI）量化衡量过去三个月公布的各项美国核心经济数据相对于华尔街分析师一致预期的超预期程度。",
+      "formula": "Weighted historical sum of economic data surprises relative to Bloomberg/Dow Jones consensus surveys",
+      "spec": {
+        "name": "花旗美国经济意外指数 (CESI 预期差)",
+        "code": "CESIUSD",
+        "range": "-30.0 - +30.0",
+        "unit": "Index Points",
+        "source": "Citigroup Research",
+        "updated": "2026-12-10"
+      },
+      "citation": "读数为正代表近期经济数据整体优于预期（超预期）；读数为负代表经济数据普遍低于预期（不及预期）。具有极强均值回归周期。",
+      "impact": [
+        "极度负读数（<-40）往往预示悲观预期已充分出清，随后易迎来经济复苏惊喜与美股反弹；极高正读数则警惕高预期难以为继。",
+        "2024 年 6-7 月 CESI 跌至 -45 的深度冰点，随后在强韧零售与 GDP 数据驱动下迎来强势 V 型反转。"
+      ],
+      "faqs": [
+        {
+          "q": "花旗经济意外指数 (CESI) 实时数值代表什么含义？",
+          "a": "花旗美国经济意外指数（CESIUSD）衡量宏观经济数据（如非农、零售、CPI、ISM）公布值相对于华尔街分析师一致预期的超预期程度。数值为正表示经济超预期，数值为负表示经济数据不及预期。"
+        },
+        {
+          "q": "如何利用花旗经济意外指数捕捉市场逆向交易机会？",
+          "a": "当 CESI 跌入极度负值区间时，市场对利空已高度钝化，任何微小的利好数据都极易引爆强烈的空头回补行情。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "GDPNOW",
+          "label": "亚特兰大联储 GDPNow 实时追踪模型",
+          "text": "GDPNOW 亚特兰大联储 GDPNow 实时追踪模型",
+          "range": "1.5% - 3.2%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "美国初请失业金人数 (ICSA 高频劳动力)",
+          "text": "ICSA 美国初请失业金人数 (ICSA 高频劳动力)",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "MICH",
+          "label": "密歇根大学 5 年期通胀预期 (MICH)",
+          "text": "MICH 密歇根大学 5 年期通胀预期 (MICH)",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Citi Economic Surprise Index ( CESIUSD ) Live Data, Formula & Analysis",
+      "definition": "The Citi Economic Surprise Index (CESIUSD) measures whether macroeconomic data releases are beating (>0) or missing (<0) consensus Wall Street expectations.",
+      "formula": "Weighted historical sum of economic data surprises relative to Bloomberg/Dow Jones consensus surveys",
+      "spec": {
+        "name": "Citi Economic Surprise Index",
+        "code": "CESIUSD",
+        "range": "-30.0 - +30.0",
+        "unit": "Index Points",
+        "source": "Citigroup Research",
+        "updated": "2026-12-10"
+      },
+      "citation": "Positive readings indicate economic releases are exceeding analyst projections, reinforcing economic growth resilience. Negative readings indicate unexpected data misses.",
+      "impact": [
+        "Surprise index turning up from negative extremes (<-30) signals economic bottoming and cyclical stock outperformance.",
+        "Oscillates in multi-month cycles as analysts adjust forecasts to reality."
+      ],
+      "faqs": [
+        {
+          "q": "What is the current Citigroup Economic Surprise Index value and what does it measure?",
+          "a": "The Citigroup Economic Surprise Index (CESIUSD) measures whether US economic releases are outperforming or underperforming consensus Wall Street forecasts. Readings above 0 signify positive data surprises, while readings below 0 denote economic misses."
+        },
+        {
+          "q": "What does a positive Citi Economic Surprise Index (CESIUSD) mean?",
+          "a": "It means macroeconomic data releases (such as GDP, retail sales, nonfarm payrolls, and ISM PMIs) are generally beating consensus Wall Street estimates, reflecting positive economic momentum."
+        },
+        {
+          "q": "How do traders use the Citi Economic Surprise Index?",
+          "a": "Traders use CESI as a sentiment mean-reversion indicator: extreme negative readings often precede upward growth surprises and equity rallies, while extreme highs warn of impending growth moderation."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "GDPNOW",
+          "label": "Atlanta Fed GDPNow Tracker",
+          "text": "GDPNOW Atlanta Fed GDPNow Tracker",
+          "range": "1.5% - 3.2%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "Initial Jobless Claims",
+          "text": "ICSA Initial Jobless Claims",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "MICH",
+          "label": "Michigan 5Y Inflation Expectations",
+          "text": "MICH Michigan 5Y Inflation Expectations",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    }
+  },
+  "gdp-now": {
+    "zh": {
+      "title": "亚特兰大联储 GDPNow 实时追踪模型 ( GDPNOW ) 实时行情、衍生公式与美股影响分析",
+      "definition": "亚特兰大联储 GDPNow 是全市场公认最权威的高频动态经济增长测算模型，在官方 BEA 季度数据发布前提供实时估算。",
+      "formula": "Mathematical running model estimate of real GDP growth based on high-frequency economic release inputs",
+      "spec": {
+        "name": "亚特兰大联储 GDPNow 实时追踪模型",
+        "code": "GDPNOW",
+        "range": "1.5% - 3.2%",
+        "unit": "Seasonally Adjusted Annual Rate (%)",
+        "source": "Federal Reserve Bank of Atlanta",
+        "updated": "2026-12-10"
+      },
+      "citation": "每当 ISM 制造业、零售销售、工业产出、进出口贸易与建筑支出等关键高频经济数据发布时，模型自动动态调整测算值。",
+      "impact": [
+        "GDPNow 持续运行在 2.0%-3.0% 区间是美股软着陆（Soft Landing）与企业盈利持续扩张的最强有力背书。",
+        "2023 年华尔街大行普遍预测美国即将陷入衰退，而 GDPNow 始终给出 2.5%+ 的强劲估算，事实证明其精准度远超主流投行。"
+      ],
+      "faqs": [
+        {
+          "q": "亚特兰大联储 GDPNow 模型预测准确度如何？相比华尔街投行有何优势？",
+          "a": "GDPNow 模型完全剔除了人类经济学家主观情绪与迟钝调整的弊端，纯粹根据高频统计数据自动迭代。历史实证显示，在识别季度 GDP 增速拐点和衰退风险方面，其准确率显著优于华尔街投行的主观一致预期。"
+        },
+        {
+          "q": "哪些高频宏观经济数据会直接引发 GDPNow 预测值的调整？",
+          "a": "包括美国供应管理协会（ISM）制造业与服务业 PMI、美国人口普查局零售销售、工业产出、进出口国际贸易逆差、新屋开工与营建许可等关键经济月报。"
+        },
+        {
+          "q": "GDPNow 与华尔街投行经济学家的主观预测有何不同？",
+          "a": "GDPNow 完全基于纯数学算法与实时客观公布的高频数据进行更新，不包含任何主观情绪判断，因此更具客观前瞻性。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "CESIUSD",
+          "label": "花旗美国经济意外指数 (CESI 预期差)",
+          "text": "CESIUSD 花旗美国经济意外指数 (CESI 预期差)",
+          "range": "-30.0 - +30.0"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "美国初请失业金人数 (ICSA 高频劳动力)",
+          "text": "ICSA 美国初请失业金人数 (ICSA 高频劳动力)",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "MICH",
+          "label": "密歇根大学 5 年期通胀预期 (MICH)",
+          "text": "MICH 密歇根大学 5 年期通胀预期 (MICH)",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Atlanta Fed GDPNow Tracker ( GDPNOW ) Live Data, Formula & Analysis",
+      "definition": "GDPNow provides a running real-time estimate of current-quarter US real GDP growth before official BEA releases.",
+      "formula": "Mathematical running model estimate of real GDP growth based on high-frequency economic release inputs",
+      "spec": {
+        "name": "Atlanta Fed GDPNow Tracker",
+        "code": "GDPNOW",
+        "range": "1.5% - 3.2%",
+        "unit": "Seasonally Adjusted Annual Rate (%)",
+        "source": "Federal Reserve Bank of Atlanta",
+        "updated": "2026-12-10"
+      },
+      "citation": "Model updates dynamically whenever new economic data (ISM, retail sales, international trade, housing starts) is published.",
+      "impact": [
+        "GDPNow forecasts >2.5% confirm strong economic expansion and soft-landing scenarios, while drops below 1.0% raise recession flags.",
+        "Accurately tracked 2023-2024 GDP resilience when consensus anticipated recessions."
+      ],
+      "faqs": [
+        {
+          "q": "What is the Atlanta Fed GDPNow current quarter estimate and how does it work?",
+          "a": "Atlanta Fed GDPNow is an algorithmic forecasting model that aggregates incoming monthly economic indicators (ISM, consumer spending, housing, trade) to generate a running estimate of real US GDP growth for the current quarter before the official BEA release."
+        },
+        {
+          "q": "How reliable is the Atlanta Fed GDPNow model compared to Wall Street consensus?",
+          "a": "Because GDPNow is purely objective and mathematical with zero human forecasting bias, it has historically outperformed subjective Wall Street consensus forecasts in identifying turning points in quarterly GDP growth."
+        },
+        {
+          "q": "How is Atlanta Fed GDPNow different from official GDP?",
+          "a": "GDPNow is an automated model tracking real-time data inputs; official GDP is published quarterly by the Bureau of Economic Analysis (BEA)."
+        },
+        {
+          "q": "How frequently is the Atlanta Fed GDPNow tracker updated?",
+          "a": "GDPNow updates multiple times per week whenever major macroeconomic data points (such as ISM Manufacturing, Retail Sales, Industrial Production, or Construction Spending) are officially released."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "CESIUSD",
+          "label": "Citi Economic Surprise Index",
+          "text": "CESIUSD Citi Economic Surprise Index",
+          "range": "-30.0 - +30.0"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "Initial Jobless Claims",
+          "text": "ICSA Initial Jobless Claims",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "MICH",
+          "label": "Michigan 5Y Inflation Expectations",
+          "text": "MICH Michigan 5Y Inflation Expectations",
+          "range": "2.80% - 3.20%"
+        }
+      ]
+    }
+  },
+  "michigan-inflation": {
+    "zh": {
+      "title": "密歇根大学 5 年期通胀预期 (MICH) ( MICH ) 实时行情、衍生公式与美股影响分析",
+      "definition": "密歇根大学每月调查全美数百户家庭对未来 5-10 年物价年化上涨幅度的预期中位数，是美联储判断长期通胀是否脱锚的核心指标。",
+      "formula": "Median expected 5-to-10 year annual inflation rate from University of Michigan Consumer Sentiment Survey",
+      "spec": {
+        "name": "密歇根大学 5 年期通胀预期 (MICH)",
+        "code": "MICH",
+        "range": "2.80% - 3.20%",
+        "unit": "Percentage (%)",
+        "source": "University of Michigan / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "长期通胀预期保持在 2.8%-3.1% 的狭窄区间意味着通胀预期被牢固锚定；若持续攀升突破 3.5%，美联储将不得不采取超预期紧缩。",
+      "impact": [
+        "长期通胀预期的稳定是美联储开启降息周期的先决条件，对美债利率长端走势具有强大的约束力。",
+        "2022 年 6 月初该指标初值一度触及 3.3%，直接促使美联储在当月决定单次暴力加息 75 个基点。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么美联储更关注 5 年期长期通胀预期而非 1 年期短期通胀？",
+          "a": "1年期短期通胀容易受汽油和食品价格短期波动扰动，而5年期预期反映公众对央行控通胀信誉的终极信任。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DFII10",
+          "label": "10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "text": "DFII10 10 年期 TIPS 实际利率 (10Y Real Rate)",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "美国初请失业金人数 (ICSA 高频劳动力)",
+          "text": "ICSA 美国初请失业金人数 (ICSA 高频劳动力)",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "亚特兰大联储 GDPNow 实时追踪模型",
+          "text": "GDPNOW 亚特兰大联储 GDPNow 实时追踪模型",
+          "range": "1.5% - 3.2%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Michigan 5Y Inflation Expectations ( MICH ) Live Data, Formula & Analysis",
+      "definition": "Michigan 5-Year Inflation Expectations measure consumer perceptions of long-term inflation trends.",
+      "formula": "Median expected 5-to-10 year annual inflation rate from University of Michigan Consumer Sentiment Survey",
+      "spec": {
+        "name": "Michigan 5Y Inflation Expectations",
+        "code": "MICH",
+        "range": "2.80% - 3.20%",
+        "unit": "Percentage (%)",
+        "source": "University of Michigan / FRED",
+        "updated": "2026-12-10"
+      },
+      "citation": "Fed Chair Powell closely monitors this index to ensure long-term inflation expectations remain firmly anchored near 2.5%-3.0%.",
+      "impact": [
+        "Unanchored inflation expectations (>3.3%) force hawkish Fed policy interest rate stances.",
+        "Remained anchored near 3.0% during 2022-2024 inflation cycle."
+      ],
+      "faqs": [
+        {
+          "q": "Why does the Fed watch Michigan Inflation Expectations?",
+          "a": "Anchored inflation expectations prevent wage-price spirals. If consumers expect higher future inflation, they demand higher wages, driving actual inflation up."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "DFII10",
+          "label": "10-Year TIPS Real Yield",
+          "text": "DFII10 10-Year TIPS Real Yield",
+          "range": "1.50% - 2.20%"
+        },
+        {
+          "symbol": "ICSA",
+          "label": "Initial Jobless Claims",
+          "text": "ICSA Initial Jobless Claims",
+          "range": "200K - 250K"
+        },
+        {
+          "symbol": "GDPNOW",
+          "label": "Atlanta Fed GDPNow Tracker",
+          "text": "GDPNOW Atlanta Fed GDPNow Tracker",
+          "range": "1.5% - 3.2%"
+        }
+      ]
+    }
+  },
+  "tsmc-rev": {
+    "zh": {
+      "title": "台积电月度营收跟踪 (TSMC AI 半导体风向标) ( TSM-REV ) 实时行情、衍生公式与美股影响分析",
+      "definition": "台积电生产全球超过 90% 的先进制程半导体芯片（包括 Nvidia GPU、Apple 芯片、AMD 等），其月度营收是全球科技硬件周期的绝对领先指标。",
+      "formula": "TSMC Current Month Consolidated Net Revenue YoY Growth Percentage",
+      "spec": {
+        "name": "台积电月度营收跟踪 (TSMC AI 半导体风向标)",
+        "code": "TSM-REV",
+        "range": "+15.0% - +45.0%",
+        "unit": "YoY Growth (%)",
+        "source": "TSMC Investor Relations",
+        "updated": "2026-12-10"
+      },
+      "citation": "台积电于每月 10 日左右公布上月未审计合并营收。其营收同比高增（>30%）直接印证 AI 服务器与端侧算力需求的爆发式兑现。",
+      "impact": [
+        "月度营收超预期通常直接提振费城半导体指数 (SOX) 与纳斯达克 100 指数，是验证 AI 资本开支泡沫与否的真实试金石。",
+        "2024 年各月营收屡创同期历史新高，同比暴增 30%-45%，彻底粉碎了市场对 AI 需求放缓的担忧。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么台积电月报比传统美股财报季更具前瞻意义？",
+          "a": "美股科技公司财报每季度公布一次，存在较长时滞；而台积电按月披露实际营收，能提前 1-2 个月感知行业订单冷暖。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "纳斯达克 100 (NDX) 关键支撑阻力位",
+          "text": "^NDX-PIVOT 纳斯达克 100 (NDX) 关键支撑阻力位",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "text": "^GSPC-PIVOT 标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "比特币现货 (BTC-USD 全球高能流动性)",
+          "text": "BTC-USD 比特币现货 (BTC-USD 全球高能流动性)",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    },
+    "en": {
+      "title": "TSMC Monthly Revenue YoY ( TSM-REV ) Live Data, Formula & Analysis",
+      "definition": "TSMC Monthly Revenue measures revenue growth for the world largest semiconductor foundry, powering Apple, Nvidia, AMD, and Qualcomm chips.",
+      "formula": "TSMC Current Month Consolidated Net Revenue YoY Growth Percentage",
+      "spec": {
+        "name": "TSMC Monthly Revenue YoY",
+        "code": "TSM-REV",
+        "range": "+15.0% - +45.0%",
+        "unit": "YoY Growth (%)",
+        "source": "TSMC Investor Relations",
+        "updated": "2026-12-10"
+      },
+      "citation": "As the exclusive advanced-node foundry for AI GPU and smartphone chips, TSMC revenue is the ultimate leading indicator for global tech capex.",
+      "impact": [
+        "Strong revenue growth (>30% YoY) confirms robust AI hardware demand and drives semiconductor sector rallies.",
+        "Surged 40%+ YoY in mid-2024 fueled by Nvidia Blackwell and AI chip shipments."
+      ],
+      "faqs": [
+        {
+          "q": "Why is TSMC revenue a key indicator for Nvidia and Apple?",
+          "a": "TSMC manufactures 100% of Nvidia AI GPUs and Apple iPhone processors. Its monthly sales directly preview chip demand across the tech supply chain."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "Nasdaq 100 Key Technical Levels",
+          "text": "^NDX-PIVOT Nasdaq 100 Key Technical Levels",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "S&P 500 Technical Support & Resistance",
+          "text": "^GSPC-PIVOT S&P 500 Technical Support & Resistance",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "BTC-USD",
+          "label": "Bitcoin Spot",
+          "text": "BTC-USD Bitcoin Spot",
+          "range": "$55,000 - $75,000"
+        }
+      ]
+    }
+  },
+  "spx-support": {
+    "zh": {
+      "title": "标普 500 (SPX) 核心支撑阻力与期权伽马墙 ( ^GSPC-PIVOT ) 实时行情、衍生公式与美股影响分析",
+      "definition": "结合机构大单成本密集区、成交量分布（Volume Profile）以及期权做市商大单持仓伽马结构，测算当日及周度标普 500 关键攻防点位。",
+      "formula": "20D / 50D / 200D Moving Averages & High-Volume Node Profiling",
+      "spec": {
+        "name": "标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+        "code": "^GSPC-PIVOT",
+        "range": "Key Support / Resistance",
+        "unit": "Index Level Points",
+        "source": "Market Technical Analysis",
+        "updated": "2026-12-10"
+      },
+      "citation": "在做市商正伽马区（Positive Gamma），波动被吸收呈现震荡黏性；当击穿关键支撑转入负伽马区时，做市商顺势对冲会加速市场单边下行。",
+      "impact": [
+        "帮助交易者清晰掌握当日开盘区间、止损保护红线与潜在波段盈利目标位。",
+        "多次在预警的整数大关（如 5400、5500）精准触发做市商大规模挂单护盘并形成技术性强反弹。"
+      ],
+      "faqs": [
+        {
+          "q": "期权伽马墙 (Gamma Wall) 如何对标普 500 起到支撑阻力作用？",
+          "a": "当行权价积累天量未平仓合约（Call/Put Open Interest）时，做市商为维持中性必须反向买卖标的股票，形成强力买卖盘壁垒。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "纳斯达克 100 (NDX) 关键支撑阻力位",
+          "text": "^NDX-PIVOT 纳斯达克 100 (NDX) 关键支撑阻力位",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^RUT",
+          "label": "罗素 2000 (^RUT) 小盘股降息敏感度",
+          "text": "^RUT 罗素 2000 (^RUT) 小盘股降息敏感度",
+          "range": "1,950 - 2,350"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE 波动率指数 (VIX 恐慌指数)",
+          "text": "^VIX CBOE 波动率指数 (VIX 恐慌指数)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    },
+    "en": {
+      "title": "S&P 500 Technical Support & Resistance ( ^GSPC-PIVOT ) Live Data, Formula & Analysis",
+      "definition": "S&P 500 Support and Resistance Levels identify key institutional buying floors, 50D/200D moving average pivots, and option dealer Gamma walls for SPX index execution.",
+      "formula": "20D / 50D / 200D Moving Averages & High-Volume Node Profiling",
+      "spec": {
+        "name": "S&P 500 Technical Support & Resistance",
+        "code": "^GSPC-PIVOT",
+        "range": "Key Support / Resistance",
+        "unit": "Index Level Points",
+        "source": "Market Technical Analysis",
+        "updated": "2026-12-10"
+      },
+      "citation": "Derived from moving average confluence (20D / 50D / 200D), volume profile nodes, and SPX option dealer Gamma flip levels.",
+      "impact": [
+        "Holding above the 50-day moving average support preserves medium-term bullish momentum; breaking below the 200-day moving average triggers systematic CTA de-risking.",
+        "The S&P 500 repeatedly bounced off its 50-day and 200-day moving average support zones during bull market pullbacks."
+      ],
+      "faqs": [
+        {
+          "q": "What are the key S&P 500 support and resistance levels today?",
+          "a": "Key S&P 500 (SPX) support and resistance levels are determined by the 20-day, 50-day, and 200-day moving averages, alongside high-volume institutional price nodes and options dealer Gamma walls (such as round-number 100-point SPX strikes)."
+        },
+        {
+          "q": "How do the 50-day and 200-day moving averages act as S&P 500 support levels?",
+          "a": "The 50-day moving average serves as the primary support floor for intermediate institutional trend-followers, while the 200-day moving average defines the secular bull/bear boundary watched by systematic CTAs and pension funds."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "Nasdaq 100 Key Technical Levels",
+          "text": "^NDX-PIVOT Nasdaq 100 Key Technical Levels",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^RUT",
+          "label": "Russell 2000 (RUT) Small Cap",
+          "text": "^RUT Russell 2000 (RUT) Small Cap",
+          "range": "1,950 - 2,350"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        },
+        {
+          "symbol": "^VIX",
+          "label": "CBOE Volatility Index (VIX)",
+          "text": "^VIX CBOE Volatility Index (VIX)",
+          "range": "12.0 - 20.0"
+        }
+      ]
+    }
+  },
+  "ndx-support": {
+    "zh": {
+      "title": "纳斯达克 100 (NDX) 关键支撑阻力位 ( ^NDX-PIVOT ) 实时行情、衍生公式与美股影响分析",
+      "definition": "聚焦以科技创新与 AI 算力为核心的纳指 100 成分股，提炼长周期斐波那契回撤与成交密集区形成的强弱分水岭。",
+      "formula": "Nasdaq 100 Moving Averages & Tech Heavyweight Weighting Points",
+      "spec": {
+        "name": "纳斯达克 100 (NDX) 关键支撑阻力位",
+        "code": "^NDX-PIVOT",
+        "range": "Key Support / Resistance",
+        "unit": "Index Level Points",
+        "source": "Nasdaq / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "纳指 100 波动率显著高于标普 500，受 10 年期美债收益率折现及大型科技财报预期差双重主导。",
+      "impact": [
+        "坚守关键支撑表明科技成长主线未变；跌破强支撑则提示需要控制高贝塔成长股仓位。",
+        "2024 年多轮回踩均在 100 日移动平均线或重要前高支撑位获得买盘支撑重新蓄势。"
+      ],
+      "faqs": [
+        {
+          "q": "纳斯达克 100 的支撑阻力与标普 500 有何差异？",
+          "a": "纳指 100 更加聚焦于科技硬件、软件与半导体，其点位对利率变化更为敏感，波幅更大，突破后单边动能更强。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "text": "^GSPC-PIVOT 标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "TSM-REV",
+          "label": "台积电月度营收跟踪 (TSMC AI 半导体风向标)",
+          "text": "TSM-REV 台积电月度营收跟踪 (TSMC AI 半导体风向标)",
+          "range": "+15.0% - +45.0%"
+        },
+        {
+          "symbol": "^RUT",
+          "label": "罗素 2000 (^RUT) 小盘股降息敏感度",
+          "text": "^RUT 罗素 2000 (^RUT) 小盘股降息敏感度",
+          "range": "1,950 - 2,350"
+        }
+      ]
+    },
+    "en": {
+      "title": "Nasdaq 100 Key Technical Levels ( ^NDX-PIVOT ) Live Data, Formula & Analysis",
+      "definition": "Nasdaq 100 Technical Levels monitor key price zones for high-beta tech megacaps.",
+      "formula": "Nasdaq 100 Moving Averages & Tech Heavyweight Weighting Points",
+      "spec": {
+        "name": "Nasdaq 100 Key Technical Levels",
+        "code": "^NDX-PIVOT",
+        "range": "Key Support / Resistance",
+        "unit": "Index Level Points",
+        "source": "Nasdaq / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "Driven by Mag 7 price action and 10Y real yield movements.",
+      "impact": [
+        "Breakouts above resistance signal momentum expansion for tech equities.",
+        "Surged past 20,000 points in 2024."
+      ],
+      "faqs": [
+        {
+          "q": "What drives Nasdaq 100 technical breakouts?",
+          "a": "Tech earnings growth, moderating 10Y TIPS real yields, and AI capex spending drive Nasdaq 100 technical momentum."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "S&P 500 Technical Support & Resistance",
+          "text": "^GSPC-PIVOT S&P 500 Technical Support & Resistance",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "TSM-REV",
+          "label": "TSMC Monthly Revenue YoY",
+          "text": "TSM-REV TSMC Monthly Revenue YoY",
+          "range": "+15.0% - +45.0%"
+        },
+        {
+          "symbol": "^RUT",
+          "label": "Russell 2000 (RUT) Small Cap",
+          "text": "^RUT Russell 2000 (RUT) Small Cap",
+          "range": "1,950 - 2,350"
+        }
+      ]
+    }
+  },
+  "rut-support": {
+    "zh": {
+      "title": "罗素 2000 (^RUT) 小盘股降息敏感度 ( ^RUT ) 实时行情、衍生公式与美股影响分析",
+      "definition": "罗素 2000 追踪 2000 家美国本土中小型企业，是衡量美国实体内需活力与浮动利率债务敏感度的最佳窗口。",
+      "formula": "Russell 2000 Small-Cap Spot Index Level",
+      "spec": {
+        "name": "罗素 2000 (^RUT) 小盘股降息敏感度",
+        "code": "^RUT",
+        "range": "1,950 - 2,350",
+        "unit": "Index Level Points",
+        "source": "FTSE Russell / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "罗素 2000 成分股中约 40% 的债务为浮动利率。当美联储开启降息周期时，小企业的财务利息支出最先得到大幅缓解，净利润弹性极大。",
+      "impact": [
+        "罗素 2000 持续跑赢标普 500（风格轮动），确认牛市进入全面扩散与经济复苏全面繁荣阶段。",
+        "2024 年 7 月温和 CPI 公布后，市场大幅上调降息概率，罗素 2000 在短短五日内上演单边暴涨超 10% 的史诗级轮动。"
+      ],
+      "faqs": [
+        {
+          "q": "为什么小盘股对美联储降息最敏感？",
+          "a": "与大型跨国巨头在低利率时期发行大量固定利率长债不同，中小企业多依赖银行浮动贷款，降息能直接立竿见影减少其借贷利息支出。"
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "text": "^GSPC-PIVOT 标普 500 (SPX) 核心支撑阻力与期权伽马墙",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "纳斯达克 100 (NDX) 关键支撑阻力位",
+          "text": "^NDX-PIVOT 纳斯达克 100 (NDX) 关键支撑阻力位",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10 年期美债收益率 (10Y Yield)",
+          "text": "^TNX 10 年期美债收益率 (10Y Yield)",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "text": "%S5FI 标普 500 站上 200 日均线比例 (%S5FI)",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    },
+    "en": {
+      "title": "Russell 2000 (RUT) Small Cap ( ^RUT ) Live Data, Formula & Analysis",
+      "definition": "The Russell 2000 tracks 2,000 small-cap US domestic companies, highly sensitive to floating-rate debt costs and domestic growth.",
+      "formula": "Russell 2000 Small-Cap Spot Index Level",
+      "spec": {
+        "name": "Russell 2000 (RUT) Small Cap",
+        "code": "^RUT",
+        "range": "1,950 - 2,350",
+        "unit": "Index Level Points",
+        "source": "FTSE Russell / Yahoo Finance",
+        "updated": "2026-12-10"
+      },
+      "citation": "Small caps benefit disproportionately from Fed rate cuts as ~40% of small-cap corporate debt is floating-rate.",
+      "impact": [
+        "Russell 2000 outperforming S&P 500 confirms broad economic expansion and risk-on market rotation.",
+        "Staged massive 10%+ rally in July 2024 following cooler inflation prints."
+      ],
+      "faqs": [
+        {
+          "q": "Why are small-cap stocks sensitive to Fed interest rate cuts?",
+          "a": "Small-cap companies carry higher debt loads and floating-rate loans. Fed rate cuts reduce their borrowing costs directly."
+        }
+      ],
+      "related": [
+        {
+          "symbol": "^GSPC-PIVOT",
+          "label": "S&P 500 Technical Support & Resistance",
+          "text": "^GSPC-PIVOT S&P 500 Technical Support & Resistance",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^NDX-PIVOT",
+          "label": "Nasdaq 100 Key Technical Levels",
+          "text": "^NDX-PIVOT Nasdaq 100 Key Technical Levels",
+          "range": "Key Support / Resistance"
+        },
+        {
+          "symbol": "^TNX",
+          "label": "10-Year Treasury Yield",
+          "text": "^TNX 10-Year Treasury Yield",
+          "range": "3.80% - 4.50%"
+        },
+        {
+          "symbol": null,
+          "label": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "text": "%S5FI S&P 500 > 200D MA Market Breadth",
+          "range": "40.0% - 75.0%"
+        }
+      ]
+    }
+  }
+}

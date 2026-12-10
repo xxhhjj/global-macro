@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "us10y",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "percent",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 4,
+        "status": "success"
+      },
+      {
+        "min": 4,
+        "max": 4.5,
+        "status": "neutral"
+      },
+      {
+        "min": 4.5,
+        "max": 5,
+        "status": "warning"
+      },
+      {
+        "min": 5,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CNBC (US10Y) / FRED (DGS10)",
+    "provider": {
+      "cnbc": "US10Y",
+      "fred": "DGS10",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "10 年期美债收益率",
+      "subtext": "全球资产定价之锚",
+      "logic": "10年期美债收益率是全球风险资产折现率基准，持续上行压制整体美股估值倍数。",
+      "formula": "Nominal Yield = 10Y TIPS Real Rate + 10Y Breakeven Inflation"
+    },
+    "en": {
+      "label": "10Y Treasury Yield",
+      "subtext": "Risk-Free Benchmark Rate",
+      "logic": "10-Year Treasury Yield serves as the global benchmark for risk asset pricing.",
+      "formula": "Nominal Yield = 10Y TIPS Real Rate + 10Y Breakeven Inflation"
+    }
+  },
+  {
+    "id": "us30y",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "percent",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 4.3,
+        "status": "success"
+      },
+      {
+        "min": 4.3,
+        "max": 4.8,
+        "status": "neutral"
+      },
+      {
+        "min": 4.8,
+        "max": 5.3,
+        "status": "warning"
+      },
+      {
+        "min": 5.3,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CNBC (US30Y) / FRED (DGS30)",
+    "provider": {
+      "cnbc": "US30Y",
+      "fred": "DGS30",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "30 年期美债收益率",
+      "subtext": "超长端资产定价锚",
+      "logic": "30年期美债收益率决定超长端资本成本与房贷利率，反映财政赤字与期限溢价。",
+      "formula": "30Y Nominal Yield = 30Y TIPS Real Rate + 30Y Inflation Breakeven + Term Premium"
+    },
+    "en": {
+      "label": "30Y Treasury Yield",
+      "subtext": "Ultra-Long Anchor / Term Premium",
+      "logic": "Dictates long-duration capital costs and mortgage rates.",
+      "formula": "30Y Nominal Yield = 30Y TIPS Real Rate + 30Y Inflation Breakeven + Term Premium"
+    }
+  },
+  {
+    "id": "move",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "number1",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 90,
+        "status": "success"
+      },
+      {
+        "min": 90,
+        "max": 110,
+        "status": "neutral"
+      },
+      {
+        "min": 110,
+        "max": 130,
+        "status": "warning"
+      },
+      {
+        "min": 130,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "ICE BofA MOVE via CNBC (.MOVE)",
+    "provider": {
+      "cnbc": ".MOVE",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "ICE BofA MOVE 美债波动率",
+      "subtext": "国债市场先导波动率",
+      "logic": "国债波动率（MOVE）是股市波动的领先指标。当债市流动性剧震时，股市往往难以独善其身。",
+      "formula": "1-Month OTC option-implied volatility on US Treasuries"
+    },
+    "en": {
+      "label": "ICE BofA MOVE Index",
+      "subtext": "Treasury Volatility Benchmark",
+      "logic": "Bond market volatility leads equity volatility.",
+      "formula": "1-Month OTC option-implied volatility on US Treasuries"
+    }
+  },
+  {
+    "id": "us2y10y",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "percentSigned",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": -0.5,
+        "status": "danger"
+      },
+      {
+        "min": -0.5,
+        "max": 0,
+        "status": "warning"
+      },
+      {
+        "min": 0,
+        "max": 0.5,
+        "status": "neutral"
+      },
+      {
+        "min": 0.5,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "CNBC (US10Y - US2Y) / FRED (T10Y2Y)",
+    "provider": {
+      "cnbc": [
+        "US10Y",
+        "US2Y"
+      ],
+      "fred": "T10Y2Y",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "10Y-2Y 收益率利差",
+      "subtext": "解除倒挂 / 陡峭化",
+      "logic": "10Y-2Y 利差解除倒挂是周期拐点的关键预警信号，需警惕牛陡（降息驱动）或熊陡（通胀担忧）。",
+      "formula": "10Y Yield - 2Y Yield"
+    },
+    "en": {
+      "label": "10Y-2Y Yield Spread",
+      "subtext": "Un-inverted / Steepening",
+      "logic": "Un-inversion of the 10Y-2Y curve is a leading cycle indicator.",
+      "formula": "10Y Yield - 2Y Yield"
+    },
+    "combine": "diff"
+  },
+  {
+    "id": "tips10y",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "percent",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 1.5,
+        "status": "success"
+      },
+      {
+        "min": 1.5,
+        "max": 2,
+        "status": "neutral"
+      },
+      {
+        "min": 2,
+        "max": 2.5,
+        "status": "warning"
+      },
+      {
+        "min": 2.5,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "US Treasury real yield curve / FRED (DFII10)",
+    "provider": {
+      "cnbc": null,
+      "fred": "DFII10",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": {
+        "type": "daily_treasury_real_yield_curve",
+        "column": "10 YR"
+      },
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "10 年期实际利率 (TIPS)",
+      "subtext": "成长股真实资本成本",
+      "logic": "10年期 TIPS 实际利率直接决定自由现金流折现率，实际利率飙升将对高估值科技股产生强压制。",
+      "formula": "10Y Nominal Yield - 10Y Breakeven Inflation Rate"
+    },
+    "en": {
+      "label": "10Y TIPS Real Yield",
+      "subtext": "Valuation Anchor for Growth",
+      "logic": "Directly dictates cash flow discount rates.",
+      "formula": "10Y Nominal Yield - 10Y Breakeven Inflation Rate"
+    }
+  },
+  {
+    "id": "net-liquidity",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "trillionUsd",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 5,
+        "status": "danger"
+      },
+      {
+        "min": 5,
+        "max": 5.5,
+        "status": "warning"
+      },
+      {
+        "min": 5.5,
+        "max": 6,
+        "status": "neutral"
+      },
+      {
+        "min": 6,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "FRED (WALCL, WTREGEN, RRPONTSYD)",
+    "provider": {
+      "cnbc": null,
+      "fred": [
+        "WALCL",
+        "WTREGEN",
+        "RRPONTSYD"
+      ],
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "美联储净流动性",
+      "subtext": "美联储资产 - TGA - 逆回购",
+      "logic": "美联储净流动性衡量金融系统内可供风险资产使用的实际美元资本，与标普500呈85%以上正相关。",
+      "formula": "Fed Net Liquidity = WALCL (Total Assets) - WTREGEN (TGA) - RRPONTSYD (ON RRP)"
+    },
+    "en": {
+      "label": "Fed Net Liquidity",
+      "subtext": "Fed Assets - TGA - RRP",
+      "logic": "Actual capital in system available for risk assets.",
+      "formula": "Fed Net Liquidity = WALCL (Total Assets) - WTREGEN (TGA) - RRPONTSYD (ON RRP)"
+    }
+  },
+  {
+    "id": "nfci",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "number2Signed",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": -0.2,
+        "status": "success"
+      },
+      {
+        "min": -0.2,
+        "max": 0,
+        "status": "neutral"
+      },
+      {
+        "min": 0,
+        "max": 0.3,
+        "status": "warning"
+      },
+      {
+        "min": 0.3,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "FRED (NFCI)",
+    "provider": {
+      "cnbc": null,
+      "fred": "NFCI",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "芝加哥联储金融条件 (NFCI)",
+      "subtext": "负值 = 宽松金融环境",
+      "logic": "NFCI 综合股票、债券、外汇及影子银行体系。负值越深代表金融条件越宽松。",
+      "formula": "Weighted index across 105+ high-frequency indicators"
+    },
+    "en": {
+      "label": "Chicago Fed Financial Conditions (NFCI)",
+      "subtext": "Negative = Accommodative",
+      "logic": "Synthesizes money, debt, and equity markets conditions.",
+      "formula": "Weighted index across 105+ high-frequency indicators"
+    }
+  },
+  {
+    "id": "dxy",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "number2",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 100,
+        "status": "success"
+      },
+      {
+        "min": 100,
+        "max": 105,
+        "status": "neutral"
+      },
+      {
+        "min": 105,
+        "max": 110,
+        "status": "warning"
+      },
+      {
+        "min": 110,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CNBC (.DXY)",
+    "provider": {
+      "cnbc": ".DXY",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "美元指数 (DXY)",
+      "subtext": "跨国企业盈利折算与流动性",
+      "logic": "美元急升将侵蚀标普500跨国企业的海外营收换算，并抽紧全球离岸美元流动性。",
+      "formula": "Weighted basket of EUR, JPY, GBP, CAD, SEK, CHF"
+    },
+    "en": {
+      "label": "US Dollar Index (DXY)",
+      "subtext": "Multinational Earnings & Liquidity",
+      "logic": "Rapid USD appreciation impairs overseas revenue conversion.",
+      "formula": "Weighted basket of EUR, JPY, GBP, CAD, SEK, CHF"
+    }
+  },
+  {
+    "id": "usdjpy",
+    "group": "liquidity",
+    "kind": "scalar",
+    "format": "number2",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 145,
+        "status": "success"
+      },
+      {
+        "min": 145,
+        "max": 155,
+        "status": "neutral"
+      },
+      {
+        "min": 155,
+        "max": 160,
+        "status": "warning"
+      },
+      {
+        "min": 160,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CNBC (JPY=)",
+    "provider": {
+      "cnbc": "JPY=",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "美元/日元 (USD/JPY)",
+      "subtext": "日元套利平仓风险风向标",
+      "logic": "日元急剧升值（USD/JPY 骤降）将迫使全球杠杆资本解除套息交易，引发风险资产抛售。",
+      "formula": "1 USD to JPY"
+    },
+    "en": {
+      "label": "USD/JPY Exchange Rate",
+      "subtext": "Yen Carry Trade Unwind Risk",
+      "logic": "Sharp USD/JPY drops force carry trade unwinds.",
+      "formula": "1 USD to JPY"
+    }
+  },
+  {
+    "id": "vix",
+    "group": "sentiment",
+    "kind": "scalar",
+    "format": "number2",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 16,
+        "status": "success"
+      },
+      {
+        "min": 16,
+        "max": 20,
+        "status": "neutral"
+      },
+      {
+        "min": 20,
+        "max": 28,
+        "status": "warning"
+      },
+      {
+        "min": 28,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CBOE VIX / CNBC (.VIX)",
+    "provider": {
+      "cnbc": ".VIX",
+      "fred": null,
+      "cboe": "VIX",
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "CBOE 恐慌指数 (VIX)",
+      "subtext": "标普 500 隐含波动率",
+      "logic": "VIX 处于 12-18 属于温和牛市区间；升破 25-30 则提示市场恐慌与结构性动荡。",
+      "formula": "Synthesized from near and next-term S&P 500 put/call options"
+    },
+    "en": {
+      "label": "CBOE Volatility Index (VIX)",
+      "subtext": "S&P 500 Implied Volatility",
+      "logic": "Synthesized from near and next-term S&P 500 put/call options.",
+      "formula": "Synthesized from near and next-term S&P 500 put/call options"
+    }
+  },
+  {
+    "id": "vix-term-structure",
+    "group": "sentiment",
+    "kind": "scalar",
+    "format": "ratio2",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0.95,
+        "status": "success"
+      },
+      {
+        "min": 0.95,
+        "max": 1,
+        "status": "neutral"
+      },
+      {
+        "min": 1,
+        "max": 1.05,
+        "status": "warning"
+      },
+      {
+        "min": 1.05,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CBOE (VIX9D / VIX)",
+    "provider": {
+      "cnbc": [
+        ".VIX9D",
+        ".VIX"
+      ],
+      "fred": null,
+      "cboe": [
+        "VIX9D",
+        "VIX"
+      ],
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "VIX 期限结构 (VIX9D / VIX)",
+      "subtext": "< 1.00 远月升水 (Contango)",
+      "logic": "当 VIX9D > VIX（>1.00）时表示即时对冲恐慌剧增；低于 1.00 为健康的波动率期限结构。",
+      "formula": "VIX9D 9-Day Volatility / VIX 30-Day Volatility"
+    },
+    "en": {
+      "label": "VIX Term Structure (VIX9D / VIX)",
+      "subtext": "< 1.00 Contango",
+      "logic": "VIX9D > VIX indicates immediate panic shock.",
+      "formula": "VIX9D 9-Day Volatility / VIX 30-Day Volatility"
+    },
+    "combine": "ratio"
+  },
+  {
+    "id": "fear-greed",
+    "group": "sentiment",
+    "kind": "scalar",
+    "format": "score100",
+    "changeMode": "none",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 25,
+        "status": "danger"
+      },
+      {
+        "min": 25,
+        "max": 45,
+        "status": "warning"
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "status": "neutral"
+      },
+      {
+        "min": 60,
+        "max": 75,
+        "status": "success"
+      },
+      {
+        "min": 75,
+        "max": null,
+        "status": "warning"
+      }
+    ],
+    "source": "CNN Business Fear & Greed Tracker",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": true,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "CNN 恐惧与贪婪指数",
+      "subtext": "恐慌 (Fear)",
+      "logic": "CNN 恐惧与贪婪指数综合 7 项子维度。极度恐惧往往蕴含中长期逆向投资机遇。",
+      "formula": "Standardized weighted average across 7 market indicators"
+    },
+    "en": {
+      "label": "Fear & Greed Index Score",
+      "subtext": "Fear",
+      "logic": "CNN Fear & Greed Index synthesizes 7 factors.",
+      "formula": "Standardized weighted average across 7 market indicators"
+    }
+  },
+  {
+    "id": "put-call-ratio",
+    "group": "sentiment",
+    "kind": "scalar",
+    "format": "ratio2",
+    "changeMode": "none",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0.7,
+        "status": "success"
+      },
+      {
+        "min": 0.7,
+        "max": 0.9,
+        "status": "neutral"
+      },
+      {
+        "min": 0.9,
+        "max": 1.1,
+        "status": "warning"
+      },
+      {
+        "min": 1.1,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CBOE daily market statistics (equity put/call)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": true,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "期权看跌/看涨比 (Put/Call)",
+      "subtext": "期权市场避险情绪对冲度",
+      "logic": "P/C 比率追踪机构期权对冲需求。偏高数值反映市场对冲浓厚。",
+      "formula": "Total Put Volume / Total Call Volume"
+    },
+    "en": {
+      "label": "Options Put/Call Ratio (CBOE)",
+      "subtext": "< 0.85 Bullish / > 1.05 Bearish",
+      "logic": "Total Put Volume / Total Call Volume",
+      "formula": "Total Put Volume / Total Call Volume"
+    }
+  },
+  {
+    "id": "cboe-skew",
+    "group": "sentiment",
+    "kind": "scalar",
+    "format": "number1",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 120,
+        "status": "success"
+      },
+      {
+        "min": 120,
+        "max": 135,
+        "status": "neutral"
+      },
+      {
+        "min": 135,
+        "max": 150,
+        "status": "warning"
+      },
+      {
+        "min": 150,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "CBOE SKEW Index",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": "SKEW",
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "CBOE SKEW 黑天鹅指数",
+      "subtext": "> 135 尾部黑天鹅对冲需求高",
+      "logic": "SKEW 指数衡量深度虚值看跌期权的溢价水平，反映机构对尾部黑天鹅的防范。",
+      "formula": "S&P 500 Out-of-the-Money Option Skew Premium"
+    },
+    "en": {
+      "label": "CBOE SKEW Black Swan Index",
+      "subtext": "> 135 Tail Risk Demand High",
+      "logic": "Measures demand for tail-risk crash protection.",
+      "formula": "S&P 500 Out-of-the-Money Option Skew Premium"
+    }
+  },
+  {
+    "id": "above-200d",
+    "group": "structure",
+    "kind": "scalar",
+    "format": "percent1",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 35,
+        "status": "danger"
+      },
+      {
+        "min": 35,
+        "max": 50,
+        "status": "warning"
+      },
+      {
+        "min": 50,
+        "max": 65,
+        "status": "neutral"
+      },
+      {
+        "min": 65,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "Computed from S&P 500 constituents (CNBC daily bars)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": 200,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "标普 500 > 200日均线占比",
+      "subtext": "全市场广度指标",
+      "logic": "高于 200 日线的股票占比反映牛市宽度。低于 50% 显示结构脆弱。",
+      "formula": "Count of S&P 500 stocks with Close > MA200 / 500"
+    },
+    "en": {
+      "label": "S&P 500 > 200-Day MA %",
+      "subtext": "Broad Market Breadth",
+      "logic": "Percentage of stocks above 200-Day MA reflects market breadth.",
+      "formula": "Count of S&P 500 stocks with Close > MA200 / 500"
+    }
+  },
+  {
+    "id": "above-50d",
+    "group": "structure",
+    "kind": "scalar",
+    "format": "percent1",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 30,
+        "status": "danger"
+      },
+      {
+        "min": 30,
+        "max": 45,
+        "status": "warning"
+      },
+      {
+        "min": 45,
+        "max": 60,
+        "status": "neutral"
+      },
+      {
+        "min": 60,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "Computed from S&P 500 constituents (CNBC daily bars)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": 50,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "标普 500 > 50日均线占比",
+      "subtext": "中短线动能",
+      "logic": "高于 50 日均线的个股占比衡量短线买盘动能。",
+      "formula": "Count of S&P 500 stocks with Close > MA50 / 500"
+    },
+    "en": {
+      "label": "S&P 500 > 50-Day MA %",
+      "subtext": "Short-Term Momentum",
+      "logic": "Percentage above 50-Day MA reflects short-term risk appetite.",
+      "formula": "Count of S&P 500 stocks with Close > MA50 / 500"
+    }
+  },
+  {
+    "id": "rsp-spy-ratio",
+    "group": "structure",
+    "kind": "scalar",
+    "format": "ratio3",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "CNBC (RSP / SPY)",
+    "provider": {
+      "cnbc": [
+        "RSP",
+        "SPY"
+      ],
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "等权/加权比 (RSP/SPY)",
+      "subtext": "等权指数 vs 市值加权指数",
+      "logic": "等权与加权比例走弱说明指数依赖少数超大市值巨头拉抬，广度不足。",
+      "formula": "RSP Price / SPY Price"
+    },
+    "en": {
+      "label": "RSP / SPY Relative Strength",
+      "subtext": "Equal Weight vs Market Cap Weight",
+      "logic": "Weakening ratio indicates narrow mega-cap leadership.",
+      "formula": "RSP Price / SPY Price"
+    },
+    "combine": "ratio"
+  },
+  {
+    "id": "forward-pe",
+    "group": "structure",
+    "kind": "scalar",
+    "format": "multiple1",
+    "changeMode": "none",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 17,
+        "status": "success"
+      },
+      {
+        "min": 17,
+        "max": 20,
+        "status": "neutral"
+      },
+      {
+        "min": 20,
+        "max": 22,
+        "status": "warning"
+      },
+      {
+        "min": 22,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "multpl.com S&P 500 forward P/E",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": true,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": "forward-pe",
+      "manual": null
+    },
+    "zh": {
+      "label": "标普 500 远期市盈率",
+      "subtext": "高于 10 年均值 18.2x",
+      "logic": "标普 500 未来 12 个月预期市盈率。读数高于 21x 属于历史高估值分位。",
+      "formula": "Index Price / Estimated 12-Month Forward EPS"
+    },
+    "en": {
+      "label": "S&P 500 Forward P/E",
+      "subtext": "Above 10-Yr Avg of 18.2x",
+      "logic": "Index Price / Estimated 12-Month Forward EPS",
+      "formula": "Index Price / Estimated 12-Month Forward EPS"
+    }
+  },
+  {
+    "id": "erp",
+    "group": "structure",
+    "kind": "scalar",
+    "format": "percent2",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0.5,
+        "status": "danger"
+      },
+      {
+        "min": 0.5,
+        "max": 1,
+        "status": "warning"
+      },
+      {
+        "min": 1,
+        "max": 2,
+        "status": "neutral"
+      },
+      {
+        "min": 2,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "Derived: (1 / forward P/E) - 10Y yield",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": "erp",
+      "manual": null
+    },
+    "zh": {
+      "label": "股权风险溢价 (ERP)",
+      "subtext": "股票风险收益补偿极低",
+      "logic": "ERP = (1 / Forward P/E) - 10Y 美债收益率。低于 1% 表明相对无风险资产吸引力偏低。",
+      "formula": "Forward Earnings Yield (1/P/E) - 10Y US Treasury Yield"
+    },
+    "en": {
+      "label": "Equity Risk Premium (ERP)",
+      "subtext": "Stock Risk Compensation Low",
+      "logic": "Forward Earnings Yield (1/P/E) - 10Y US Treasury Yield",
+      "formula": "Forward Earnings Yield (1/P/E) - 10Y US Treasury Yield"
+    }
+  },
+  {
+    "id": "copper-gold",
+    "group": "crossAsset",
+    "kind": "scalar",
+    "format": "ratio3",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0.12,
+        "status": "danger"
+      },
+      {
+        "min": 0.12,
+        "max": 0.15,
+        "status": "warning"
+      },
+      {
+        "min": 0.15,
+        "max": 0.2,
+        "status": "neutral"
+      },
+      {
+        "min": 0.2,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "COMEX via CNBC (@HG.1 / @GC.1)",
+    "provider": {
+      "cnbc": [
+        "@HG.1",
+        "@GC.1"
+      ],
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "铜金比 (Copper/Gold)",
+      "subtext": "宏观再通胀与增长体温计",
+      "logic": "铜代表工业需求，黄金反映避险保值。比值上升反映经济扩张，下降反映趋缓。",
+      "formula": "(Copper Futures Price / Gold Futures Price) * 100"
+    },
+    "en": {
+      "label": "Copper / Gold Ratio",
+      "subtext": "Reflation & Macro Growth Temp",
+      "logic": "Copper represents industrial demand, Gold reflects safe-haven liquidity.",
+      "formula": "(Copper Futures Price / Gold Futures Price) * 100"
+    },
+    "combine": "ratio100"
+  },
+  {
+    "id": "credit-spread",
+    "group": "crossAsset",
+    "kind": "scalar",
+    "format": "percent2",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 3,
+        "status": "success"
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "status": "neutral"
+      },
+      {
+        "min": 4,
+        "max": 5.5,
+        "status": "warning"
+      },
+      {
+        "min": 5.5,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "FRED (BAMLH0A0HYM2, ICE BofA US High Yield OAS)",
+    "provider": {
+      "cnbc": null,
+      "fred": "BAMLH0A0HYM2",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "高收益债信用利差 (HY OAS)",
+      "subtext": "垃圾债对比投资级企业债",
+      "logic": "高收益债与优质债利差。利差若大幅走阔往往领先预警企业信用收缩与股市调整。",
+      "formula": "ICE BofA US High Yield Index Option-Adjusted Spread"
+    },
+    "en": {
+      "label": "High Yield Credit Spread (HY OAS)",
+      "subtext": "Junk vs investment grade corporate bonds",
+      "logic": "Spread between junk bonds and investment-grade corporate bonds.",
+      "formula": "ICE BofA US High Yield Index Option-Adjusted Spread"
+    }
+  },
+  {
+    "id": "wti-oil",
+    "group": "crossAsset",
+    "kind": "scalar",
+    "format": "usd2",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 70,
+        "status": "success"
+      },
+      {
+        "min": 70,
+        "max": 85,
+        "status": "neutral"
+      },
+      {
+        "min": 85,
+        "max": 95,
+        "status": "warning"
+      },
+      {
+        "min": 95,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "NYMEX via CNBC (@CL.1)",
+    "provider": {
+      "cnbc": "@CL.1",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "WTI 原油期货",
+      "subtext": "二次通胀与供给敏感因子",
+      "logic": "原油若突破 90 美元将重燃 headline 通胀担忧，拖累消费者可支配收入。",
+      "formula": "NYMEX Light Sweet Crude Oil Futures"
+    },
+    "en": {
+      "label": "WTI Crude Oil Futures",
+      "subtext": "Secondary Inflation Catalyst",
+      "logic": "Oil price surges reignite inflation fears.",
+      "formula": "NYMEX Light Sweet Crude Oil Futures"
+    }
+  },
+  {
+    "id": "gold",
+    "group": "crossAsset",
+    "kind": "scalar",
+    "format": "usd1",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "COMEX via CNBC (@GC.1)",
+    "provider": {
+      "cnbc": "@GC.1",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "现货黄金 (XAU/USD)",
+      "subtext": "实际利率负相关与避险资产",
+      "logic": "黄金对冲法币超发与地缘不确定性，与 10 年实际利率呈现长期负相关。",
+      "formula": "COMEX Gold Futures / Spot Gold"
+    },
+    "en": {
+      "label": "Spot Gold (XAU/USD)",
+      "subtext": "Real Yield Inverse & Safe Haven",
+      "logic": "Gold serves as a hedge against inflation and monetary debasement.",
+      "formula": "COMEX Gold Futures / Spot Gold"
+    }
+  },
+  {
+    "id": "btc",
+    "group": "crossAsset",
+    "kind": "scalar",
+    "format": "usd0",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "CNBC (BTC=)",
+    "provider": {
+      "cnbc": "BTC=",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "比特币 (BTC/USD)",
+      "subtext": "边际流动性金丝雀",
+      "logic": "比特币对全球法币流动性扩张与极度风险偏好最为敏感，常领先权益市场 1-2 周见顶或筑底。",
+      "formula": "Bitcoin / USD Spot Price"
+    },
+    "en": {
+      "label": "Bitcoin (BTC/USD)",
+      "subtext": "Canary in Liquid Coal Mine",
+      "logic": "Bitcoin acts as a canary in the coal mine for liquidity.",
+      "formula": "Bitcoin / USD Spot Price"
+    }
+  },
+  {
+    "id": "initial-claims",
+    "group": "macro",
+    "kind": "scalar",
+    "format": "thousands",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 220000,
+        "status": "success"
+      },
+      {
+        "min": 220000,
+        "max": 250000,
+        "status": "neutral"
+      },
+      {
+        "min": 250000,
+        "max": 280000,
+        "status": "warning"
+      },
+      {
+        "min": 280000,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "FRED (ICSA)",
+    "provider": {
+      "cnbc": null,
+      "fred": "ICSA",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "每周初请失业金 (ICSA)",
+      "subtext": "高频就业韧性敏感指标",
+      "logic": "每周公布。读数低于 220K 显示就业韧性充沛；升破 260K-280K 则提示衰退裁员风险。",
+      "formula": "Weekly Seasonally Adjusted Initial Jobless Claims"
+    },
+    "en": {
+      "label": "Initial Jobless Claims (ICSA)",
+      "subtext": "High-Frequency Labor Sensitivity",
+      "logic": "Published weekly by US Dept of Labor.",
+      "formula": "Weekly Seasonally Adjusted Initial Jobless Claims"
+    }
+  },
+  {
+    "id": "mortgage-30y",
+    "group": "macro",
+    "kind": "scalar",
+    "format": "percent",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 6,
+        "status": "success"
+      },
+      {
+        "min": 6,
+        "max": 6.5,
+        "status": "neutral"
+      },
+      {
+        "min": 6.5,
+        "max": 7,
+        "status": "warning"
+      },
+      {
+        "min": 7,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "FRED (MORTGAGE30US)",
+    "provider": {
+      "cnbc": null,
+      "fred": "MORTGAGE30US",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "30 年期房贷利率",
+      "subtext": "地产成色与消费者财富效应",
+      "logic": "30年期房贷利率高于 7% 会冻结二手房流转并抑制耐用品消费。",
+      "formula": "Freddie Mac Primary Mortgage Market Survey"
+    },
+    "en": {
+      "label": "30-Year Mortgage Rate",
+      "subtext": "Housing Market & Consumer Key",
+      "logic": "High mortgage rates freeze housing turnover.",
+      "formula": "Freddie Mac Primary Mortgage Market Survey"
+    }
+  },
+  {
+    "id": "citigroup-surprise",
+    "group": "macro",
+    "kind": "scalar",
+    "format": "number1Signed",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": -10,
+        "status": "danger"
+      },
+      {
+        "min": -10,
+        "max": 0,
+        "status": "warning"
+      },
+      {
+        "min": 0,
+        "max": 10,
+        "status": "neutral"
+      },
+      {
+        "min": 10,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "Citigroup Economic Surprise Index (manual override)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": true
+    },
+    "zh": {
+      "label": "花旗经济意外指数",
+      "subtext": "宏观数据超出/低于彭博预期",
+      "logic": "读数大于 0 表示宏观经济数据总体优于市场预期；极高值易引发利好出尽。",
+      "formula": "Weighted standard deviation of actual vs Bloomberg consensus data"
+    },
+    "en": {
+      "label": "Citi Economic Surprise Index",
+      "subtext": "Actual Data vs Consensus Expectations",
+      "logic": "Weighted standard deviation of actual vs consensus data.",
+      "formula": "Weighted standard deviation of actual vs Bloomberg consensus data"
+    }
+  },
+  {
+    "id": "gdp-now",
+    "group": "macro",
+    "kind": "scalar",
+    "format": "percent1",
+    "changeMode": "none",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0,
+        "status": "danger"
+      },
+      {
+        "min": 0,
+        "max": 1.5,
+        "status": "warning"
+      },
+      {
+        "min": 1.5,
+        "max": 2.5,
+        "status": "neutral"
+      },
+      {
+        "min": 2.5,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "Federal Reserve Bank of Atlanta (GDPNow)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": true,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "亚特兰大联储 GDPNow",
+      "subtext": "当季实际 GDP 实时追踪年化",
+      "logic": "亚特兰大联储基于高频宏观发布计算的当季 GDP 实时追踪模型。",
+      "formula": "Mathematical model tracker across 13 economic components"
+    },
+    "en": {
+      "label": "Atlanta Fed GDPNow Estimate",
+      "subtext": "Real-Time GDP Tracker Annualized",
+      "logic": "Real-time GDP tracking model computed by Atlanta Fed.",
+      "formula": "Mathematical model tracker across 13 economic components"
+    }
+  },
+  {
+    "id": "michigan-inflation",
+    "group": "macro",
+    "kind": "scalar",
+    "format": "percent1",
+    "changeMode": "abs",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 2.5,
+        "status": "success"
+      },
+      {
+        "min": 2.5,
+        "max": 3,
+        "status": "neutral"
+      },
+      {
+        "min": 3,
+        "max": 3.5,
+        "status": "warning"
+      },
+      {
+        "min": 3.5,
+        "max": null,
+        "status": "danger"
+      }
+    ],
+    "source": "FRED (MICH)",
+    "provider": {
+      "cnbc": null,
+      "fred": "MICH",
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "密歇根 5 年通胀预期",
+      "subtext": "美联储通胀锚定焦点",
+      "logic": "密歇根大学调查追踪长期消费者通胀预期，若抬升将阻碍美联储降息空间。",
+      "formula": "University of Michigan Survey of Consumers"
+    },
+    "en": {
+      "label": "Michigan 5-Yr Inflation Expectation",
+      "subtext": "Fed Inflation Unanchoring Focus",
+      "logic": "University of Michigan Survey of Consumers.",
+      "formula": "University of Michigan Survey of Consumers"
+    }
+  },
+  {
+    "id": "tsmc-rev",
+    "group": "micro",
+    "kind": "scalar",
+    "format": "yoyPercent",
+    "changeMode": "none",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": 0,
+        "status": "danger"
+      },
+      {
+        "min": 0,
+        "max": 10,
+        "status": "warning"
+      },
+      {
+        "min": 10,
+        "max": 20,
+        "status": "neutral"
+      },
+      {
+        "min": 20,
+        "max": null,
+        "status": "success"
+      }
+    ],
+    "source": "TSMC IR monthly revenue (manual override if blocked)",
+    "provider": {
+      "cnbc": null,
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": true,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "台积电月度营收 (YoY)",
+      "subtext": "AI 芯片需求最硬核风向标",
+      "logic": "台积电月度营收同比直接反映英伟达、苹果、AMD与博通等算力芯片出货情况。",
+      "formula": "TSMC Monthly Revenue YoY Growth"
+    },
+    "en": {
+      "label": "TSMC Monthly Revenue (YoY)",
+      "subtext": "Monthly Release / AI Demand Barometer",
+      "logic": "TSMC monthly revenue directly reflects semiconductor packaging demand.",
+      "formula": "TSMC Monthly Revenue YoY Growth"
+    }
+  },
+  {
+    "id": "spx-support",
+    "group": "micro",
+    "kind": "levels",
+    "format": "index0",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "Computed pivots from CNBC (.SPX) daily bars",
+    "provider": {
+      "cnbc": ".SPX",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "标普 500 关键支撑阻力",
+      "subtext": "依托 50日/200日均线支撑",
+      "logic": "基于 20D/50D/200D 均线、筹码密集区与期权做市商 Gamma 墙计算。",
+      "formula": "Technical Moving Averages & Option Gamma Walls"
+    },
+    "en": {
+      "label": "S&P 500 Key Levels",
+      "subtext": "Holding Above 50D / 200D MA",
+      "logic": "Technical Moving Averages & Option Gamma Walls",
+      "formula": "Technical Moving Averages & Option Gamma Walls"
+    }
+  },
+  {
+    "id": "ndx-support",
+    "group": "micro",
+    "kind": "levels",
+    "format": "index0",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "Computed pivots from CNBC (.NDX) daily bars",
+    "provider": {
+      "cnbc": ".NDX",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "纳斯达克 100 关键点位",
+      "subtext": "高位震荡技术回踩位",
+      "logic": "纳斯达克 100 核心技术枢轴点与高频成交密集区。",
+      "formula": "NDX Key Pivots & High-Volume Nodes"
+    },
+    "en": {
+      "label": "Nasdaq 100 Key Levels",
+      "subtext": "High-Volume Consolidation Nodes",
+      "logic": "NDX Key Pivots & High-Volume Nodes",
+      "formula": "NDX Key Pivots & High-Volume Nodes"
+    }
+  },
+  {
+    "id": "rut-support",
+    "group": "micro",
+    "kind": "levels",
+    "format": "index0",
+    "changeMode": "pct",
+    "statusRanges": [
+      {
+        "min": null,
+        "max": null,
+        "status": "neutral"
+      }
+    ],
+    "source": "Computed pivots from CNBC (.RUT) daily bars",
+    "provider": {
+      "cnbc": ".RUT",
+      "fred": null,
+      "cboe": null,
+      "cboeStats": null,
+      "cnn": null,
+      "treasury": null,
+      "breadth": null,
+      "multpl": null,
+      "gdpNow": null,
+      "tsmc": null,
+      "derived": null,
+      "manual": null
+    },
+    "zh": {
+      "label": "罗素 2000 (RUT) 小盘轮动",
+      "subtext": "小盘股对利率与内需敏感",
+      "logic": "罗素 2000 反映小盘股对降息节奏与国内经济景气的敏感度。",
+      "formula": "Russell 2000 Index Spot"
+    },
+    "en": {
+      "label": "Russell 2000 (RUT) Rotation",
+      "subtext": "Small Cap & Rate Sensitivity",
+      "logic": "Russell 2000 reflects small-cap sensitivity to rates.",
+      "formula": "Russell 2000 Index Spot"
+    }
+  }
+]
