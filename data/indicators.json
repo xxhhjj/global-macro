@@ -1,5 +1,17 @@
 {
-  "lastUpdated": "2026-12-10T02:01:06.128Z",
+  "lastUpdated": "2026-12-10T03:42:13.640Z",
+  "generatedBy": "scripts/fetch-data.mjs",
+  "failures": [
+    "net-liquidity (missing FRED WALCL/WTREGEN/RRPONTSYD)",
+    "nfci (missing FRED NFCI)",
+    "credit-spread (missing FRED BAMLH0A0HYM2)",
+    "initial-claims (missing FRED ICSA)",
+    "mortgage-30y (missing FRED MORTGAGE30US)",
+    "citigroup-surprise (no manual override)",
+    "michigan-inflation (missing FRED MICH)",
+    "tsmc-rev (TSMC unavailable)"
+  ],
+  "recessions": [],
   "indicators": {
     "us10y": {
       "value": 4.937,
@@ -42,13 +54,13 @@
       "stale": false
     },
     "tips10y": {
-      "value": 2.88,
-      "prev": 2.89,
-      "change": -0.01,
-      "changePct": -0.346,
+      "value": 2.81,
+      "prev": 2.88,
+      "change": -0.07,
+      "changePct": -2.4306,
       "status": "danger",
-      "asOf": "2026-12-08",
-      "source": "FRED (DFII10)",
+      "asOf": "2026-12-09",
+      "source": "US Treasury real yield curve",
       "stale": false
     },
     "net-liquidity": {
@@ -59,7 +71,7 @@
       "status": "neutral",
       "asOf": "2026-12-02",
       "source": "FRED (WALCL - WTREGEN - RRPONTSYD)",
-      "stale": false
+      "stale": true
     },
     "nfci": {
       "value": -0.422,
@@ -69,7 +81,7 @@
       "status": "success",
       "asOf": "2026-12-04",
       "source": "FRED (NFCI)",
-      "stale": false
+      "stale": true
     },
     "dxy": {
       "value": 104.653,
@@ -7234,8 +7246,8 @@
       }
     },
     "put-call-ratio": {
-      "value": 0.61,
-      "prev": 0.61,
+      "value": 0.62,
+      "prev": 0.62,
       "change": 0,
       "changePct": 0,
       "status": "success",
@@ -7243,35 +7255,35 @@
       "source": "CBOE daily market statistics",
       "stale": false,
       "extra": {
-        "total": 0.92,
+        "total": 0.99,
         "index": 1.11
       }
     },
     "cboe-skew": {
-      "value": 145.27,
-      "prev": 146.93,
-      "change": -1.66,
-      "changePct": -1.1298,
+      "value": 137.02,
+      "prev": 145.27,
+      "change": -8.25,
+      "changePct": -5.6791,
       "status": "warning",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "source": "CBOE (SKEW)",
       "stale": false
     },
     "above-200d": {
-      "value": 56.43,
-      "prev": 57.63,
-      "change": -1.2,
-      "changePct": -2.0822,
+      "value": 56.65,
+      "prev": 57.86,
+      "change": -1.21,
+      "changePct": -2.0913,
       "status": "neutral",
       "asOf": "2026-12-09",
       "source": "Computed from S&P 500 constituents",
       "stale": false
     },
     "above-50d": {
-      "value": 57.2,
-      "prev": 61,
-      "change": -3.8,
-      "changePct": -6.2295,
+      "value": 57.03,
+      "prev": 60.84,
+      "change": -3.81,
+      "changePct": -6.2623,
       "status": "neutral",
       "asOf": "2026-12-09",
       "source": "Computed from S&P 500 constituents",
@@ -7297,6 +7309,16 @@
       "source": "Computed from 46 mega caps (proxy)",
       "stale": false
     },
+    "erp": {
+      "value": 0.4684,
+      "prev": 0.4684,
+      "change": 0,
+      "changePct": 0,
+      "status": "danger",
+      "asOf": "2026-12-10",
+      "source": "Derived (1 / forward P/E - 10Y)",
+      "stale": false
+    },
     "copper-gold": {
       "value": 0.1488,
       "prev": 0.147,
@@ -7315,7 +7337,7 @@
       "status": "neutral",
       "asOf": "2026-12-08",
       "source": "FRED (BAMLH0A0HYM2)",
-      "stale": false
+      "stale": true
     },
     "wti-oil": {
       "value": 82.01,
@@ -7355,7 +7377,7 @@
       "status": "success",
       "asOf": "2026-11-28",
       "source": "FRED (ICSA)",
-      "stale": false
+      "stale": true
     },
     "mortgage-30y": {
       "value": 7.21,
@@ -7365,7 +7387,7 @@
       "status": "danger",
       "asOf": "2026-12-03",
       "source": "FRED (MORTGAGE30US)",
-      "stale": false
+      "stale": true
     },
     "gdp-now": {
       "value": 1.5,
@@ -7385,7 +7407,7 @@
       "status": "danger",
       "asOf": "2026-10-01",
       "source": "FRED (MICH)",
-      "stale": false
+      "stale": true
     },
     "spx-support": {
       "value": 7258.07,
@@ -7415,16 +7437,6 @@
       "status": "neutral",
       "asOf": "2026-12-09",
       "source": "CNBC (.RUT)",
-      "stale": false
-    },
-    "erp": {
-      "value": 0.4684,
-      "prev": 0.4684,
-      "change": 0,
-      "changePct": 0,
-      "status": "danger",
-      "asOf": "2026-12-10",
-      "source": "Derived (1 / forward P/E - 10Y)",
       "stale": false
     }
   }

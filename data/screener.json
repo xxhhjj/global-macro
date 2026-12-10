@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-10T02:01:06.128Z",
+  "lastUpdated": "2026-12-10T03:42:13.640Z",
   "regime": {
     "quadrant": "goldilocks",
     "label": "Goldilocks",
     "labelZh": "金发姑娘",
-    "confidence": 29.7,
+    "confidence": 29.8,
     "probabilities": [
       {
         "key": "goldilocks",
         "label": "Goldilocks",
         "labelZh": "金发姑娘",
-        "prob": 29.7,
+        "prob": 29.8,
         "stanceZh": "增长稳健 + 通胀温和，超配成长与信用",
         "stanceEn": "Solid growth, tame inflation — overweight growth and credit",
         "assetsZh": "科技成长 / 可选消费 / 高收益债",
@@ -20,7 +20,7 @@
         "key": "recession",
         "label": "Recession",
         "labelZh": "衰退",
-        "prob": 27.4,
+        "prob": 27.3,
         "stanceZh": "增长收缩 + 通胀回落，超配久期与防御",
         "stanceEn": "Growth contraction, falling inflation — duration and defensives",
         "assetsZh": "长端国债 / 公用事业 / 必需消费 / 黄金",
@@ -30,7 +30,7 @@
         "key": "reflation",
         "label": "Reflation",
         "labelZh": "再通胀",
-        "prob": 22.3,
+        "prob": 22.4,
         "stanceZh": "增长加速 + 通胀上行，超配周期与实物资产",
         "stanceEn": "Accelerating growth with rising inflation — own cyclicals and real assets",
         "assetsZh": "能源 / 金融 / 工业 / 铜",
@@ -40,7 +40,7 @@
         "key": "stagflation",
         "label": "Stagflation",
         "labelZh": "滞胀",
-        "prob": 20.6,
+        "prob": 20.5,
         "stanceZh": "增长走弱 + 通胀高企，超配现金与黄金",
         "stanceEn": "Slowing growth with sticky inflation — hold cash and gold",
         "assetsZh": "黄金 / 能源 / 现金 / 防御",
@@ -57,7 +57,7 @@
         "key": "growth",
         "label": "Growth",
         "labelZh": "增长",
-        "value": 52
+        "value": 52.2
       },
       {
         "key": "inflation",
@@ -80,10 +80,10 @@
     ]
   },
   "risk": {
-    "score": 23,
+    "score": 22,
     "state": "low",
-    "suggestedEquity": 80,
-    "maxDrawdown": 8.1,
+    "suggestedEquity": 81,
+    "maxDrawdown": 7.8,
     "rows": [
       {
         "key": "volatility",
@@ -101,18 +101,18 @@
         "key": "breadth",
         "label": "Breadth",
         "labelZh": "广度风险",
-        "value": 44
+        "value": 43
       }
     ],
     "notesZh": [
       "VIX 20.7 对应波动风险 29/100，对冲成本偏低，可从容管理敞口。",
       "高收益利差 4bp 对应信用风险 0/100，融资环境正常。",
-      "市场广度风险 44/100，上涨集中度高，回调时脆弱性更大。"
+      "市场广度风险 43/100，上涨集中度高，回调时脆弱性更大。"
     ],
     "notesEn": [
       "VIX at 20.7 maps to a vol-risk read of 29/100 — hedging is cheap, manage exposure calmly.",
       "HY OAS at 4bp implies credit risk of 0/100 — funding conditions are normal.",
-      "Breadth risk is 44/100 — gains are concentrated, raising fragility on pullbacks."
+      "Breadth risk is 43/100 — gains are concentrated, raising fragility on pullbacks."
     ]
   },
   "pairs": [
@@ -267,20 +267,20 @@
       "sector": "Information Technology",
       "sectorZh": "信息科技",
       "price": 188.41,
-      "changePct": 6.11,
+      "changePct": 2.16,
       "score": 81,
       "trend": "uptrend",
-      "rsi14": 60.5,
-      "beta": 1.9,
+      "rsi14": 60.6,
+      "beta": -0.02,
       "expectedMove1w": {
-        "pct": 9.16,
-        "up": 205.67,
-        "down": 171.15
+        "pct": 8.92,
+        "up": 205.22,
+        "down": 171.6
       },
       "expectedMove1m": {
-        "pct": 18.78,
-        "up": 223.79,
-        "down": 153.03
+        "pct": 18.28,
+        "up": 222.86,
+        "down": 153.96
       },
       "marketCap": 453974000000
     },
@@ -531,20 +531,20 @@
       "sector": "Information Technology",
       "sectorZh": "信息科技",
       "price": 457.89,
-      "changePct": -0.15,
+      "changePct": -3.98,
       "score": 56,
       "trend": "pullback",
-      "rsi14": 32.3,
-      "beta": 0.92,
+      "rsi14": 36.4,
+      "beta": 0.1,
       "expectedMove1w": {
-        "pct": 3.54,
-        "up": 474.1,
-        "down": 441.68
+        "pct": 4.53,
+        "up": 478.65,
+        "down": 437.13
       },
       "expectedMove1m": {
-        "pct": 7.25,
-        "up": 491.1,
-        "down": 424.68
+        "pct": 9.29,
+        "up": 500.43,
+        "down": 415.35
       },
       "marketCap": 3400000000000
     },
