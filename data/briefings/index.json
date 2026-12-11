@@ -1,6 +1,16 @@
 {
   "briefings": [
     {
+      "date": "2026-12-11",
+      "title": "每日宏观简报 · 2026-12-11",
+      "summary": "波动率抬升、广度收窄，防御优先。净流动性 $5.77T，10Y 4.93%，VIX 26.23，恐惧贪婪 24。",
+      "titleEn": "Daily Macro Briefing · 2026-12-11",
+      "summaryEn": "Rising volatility and narrowing breadth favor defense. Net liquidity $5.77T, 10Y 4.93%, VIX 26.23, Fear & Greed 24.",
+      "headline": "波动率抬升、广度收窄，防御优先",
+      "headlineEn": "Rising volatility and narrowing breadth favor defense",
+      "regime": "risk-off"
+    },
+    {
       "date": "2026-12-10",
       "title": "每日宏观简报 · 2026-12-10",
       "summary": "宏观信号分化，仓位宜均衡而非追逐风险。净流动性 $5.77T，10Y 4.94%，VIX 20.73，恐惧贪婪 29。",
