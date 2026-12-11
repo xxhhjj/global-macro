@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T01:20:15.681Z",
+  "lastUpdated": "2026-12-11T11:45:23.851Z",
   "regime": {
     "quadrant": "recession",
     "label": "Recession",
@@ -290,23 +290,23 @@
       "nameZh": "沃尔玛",
       "sector": "Consumer Staples",
       "sectorZh": "必选消费",
-      "price": 124.62,
-      "changePct": -1.27,
+      "price": 124.37,
+      "changePct": -1.47,
       "score": 70,
       "trend": "uptrend",
       "rsi14": 46.1,
       "beta": 0.01,
       "expectedMove1w": {
         "pct": 2.64,
-        "up": 127.9,
-        "down": 121.34
+        "up": 127.65,
+        "down": 121.09
       },
       "expectedMove1m": {
         "pct": 5.4,
-        "up": 131.35,
-        "down": 117.89
+        "up": 131.09,
+        "down": 117.65
       },
-      "marketCap": 986800000000
+      "marketCap": 984844000000
     },
     {
       "symbol": "PDD",

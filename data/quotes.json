@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T01:20:15.681Z",
+  "lastUpdated": "2026-12-11T11:45:23.851Z",
   "marquee": [
     {
       "symbol": ".SPX",
@@ -19,9 +19,9 @@
       "labelZh": "纳斯达克 (NDX)",
       "format": "index2",
       "price": 25980.116,
-      "change": -711.261,
-      "changePct": -2.66,
-      "asOf": "2026-12-09"
+      "change": -872.323,
+      "changePct": -3.25,
+      "asOf": "2026-12-10"
     },
     {
       "symbol": "US10Y",
@@ -29,9 +29,9 @@
       "label": "10Y Treasury Yield",
       "labelZh": "10年期美债收益率",
       "format": "percent",
-      "price": 4.903,
-      "change": -0.034,
-      "changePct": -0.69,
+      "price": 4.909,
+      "change": -0.028,
+      "changePct": -0.57,
       "asOf": "2026-12-10"
     },
     {
@@ -40,9 +40,9 @@
       "label": "CBOE VIX",
       "labelZh": "CBOE 恐慌指数 VIX",
       "format": "number2",
-      "price": 26.23,
-      "change": 5.5,
-      "changePct": 26.53,
+      "price": 25.44,
+      "change": 4.71,
+      "changePct": 22.72,
       "asOf": "2026-12-10"
     },
     {
@@ -51,9 +51,9 @@
       "label": "US Dollar Index DXY",
       "labelZh": "美元指数 DXY",
       "format": "number2",
-      "price": 105.625,
-      "change": 0.972,
-      "changePct": 0.93,
+      "price": 105.14,
+      "change": 0.487,
+      "changePct": 0.47,
       "asOf": "2026-12-10"
     },
     {
@@ -62,9 +62,9 @@
       "label": "Gold Futures GC",
       "labelZh": "黄金期货 GC",
       "format": "usd1",
-      "price": 3694.7,
-      "change": -107.1,
-      "changePct": -2.82,
+      "price": 3751.7,
+      "change": -50.1,
+      "changePct": -1.32,
       "asOf": "2026-12-10"
     },
     {
@@ -73,9 +73,9 @@
       "label": "WTI Crude CL",
       "labelZh": "WTI 原油 CL",
       "format": "usd2",
-      "price": 80.96,
-      "change": -1.05,
-      "changePct": -1.28,
+      "price": 77.65,
+      "change": -4.36,
+      "changePct": -5.32,
       "asOf": "2026-12-10"
     },
     {
@@ -84,9 +84,9 @@
       "label": "Bitcoin BTC",
       "labelZh": "比特币 BTC",
       "format": "usd0",
-      "price": 47324.41,
-      "change": -2690.24,
-      "changePct": -5.38,
+      "price": 46929.08,
+      "change": -3085.57,
+      "changePct": -6.17,
       "asOf": "2026-12-10"
     }
   ],
@@ -97,7 +97,7 @@
       "last": 125.57,
       "change": -7.25,
       "changePct": -5.46,
-      "previousClose": 132.82,
+      "previousClose": 125.57,
       "volume": 234460039,
       "marketCap": "3.026T",
       "pe": 13.49,
@@ -111,8 +111,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "11/20/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:15:00.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -120,7 +120,7 @@
       "last": 341.43,
       "change": -10.84,
       "changePct": -3.08,
-      "previousClose": 352.27,
+      "previousClose": 341.43,
       "volume": 35500149,
       "marketCap": "4.962T",
       "pe": 38.04,
@@ -134,8 +134,8 @@
       "yearHighDate": "11/13/26",
       "yearLowDate": "01/20/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -143,7 +143,7 @@
       "last": 441.6,
       "change": -16.29,
       "changePct": -3.56,
-      "previousClose": 457.89,
+      "previousClose": 441.6,
       "volume": 21993051,
       "marketCap": "3.279T",
       "pe": 23.06,
@@ -157,8 +157,8 @@
       "yearHighDate": "11/04/26",
       "yearLowDate": "06/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -166,7 +166,7 @@
       "last": 271.98,
       "change": -10.56,
       "changePct": -3.74,
-      "previousClose": 282.54,
+      "previousClose": 271.98,
       "volume": 26492362,
       "marketCap": "3.262T",
       "pe": 14.2,
@@ -180,8 +180,8 @@
       "yearHighDate": "05/18/26",
       "yearLowDate": "11/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -189,7 +189,7 @@
       "last": 249.89,
       "change": -7.66,
       "changePct": -2.97,
-      "previousClose": 257.55,
+      "previousClose": 249.89,
       "volume": 31386726,
       "marketCap": "2.702T",
       "pe": 20.2,
@@ -203,8 +203,8 @@
       "yearHighDate": "08/03/26",
       "yearLowDate": "02/17/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "META": {
       "symbol": "META",
@@ -212,7 +212,7 @@
       "last": 649.34,
       "change": -1.83,
       "changePct": -0.28,
-      "previousClose": 651.17,
+      "previousClose": 649.34,
       "volume": 12529531,
       "marketCap": "1.686T",
       "pe": 25.5,
@@ -226,8 +226,8 @@
       "yearHighDate": "09/24/26",
       "yearLowDate": "03/27/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -235,7 +235,7 @@
       "last": 347.87,
       "change": -1.15,
       "changePct": -0.33,
-      "previousClose": 349.02,
+      "previousClose": 347.87,
       "volume": 28015383,
       "marketCap": "1.375T",
       "pe": 418.11,
@@ -249,8 +249,8 @@
       "yearHighDate": "12/22/25",
       "yearLowDate": "07/29/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:15:00.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "SPY": {
       "symbol": "SPY",
@@ -258,7 +258,7 @@
       "last": 703.5,
       "change": -21.25,
       "changePct": -2.93,
-      "previousClose": 724.75,
+      "previousClose": 703.5,
       "volume": 60858094,
       "marketCap": "619.137B",
       "pe": null,
@@ -272,8 +272,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE Arca",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -281,7 +281,7 @@
       "last": 632.6,
       "change": -21.09,
       "changePct": -3.23,
-      "previousClose": 653.69,
+      "previousClose": 632.6,
       "volume": 50644880,
       "marketCap": "300.675B",
       "pe": null,
@@ -295,8 +295,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:15:00.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "IWM": {
       "symbol": "IWM",
@@ -304,7 +304,7 @@
       "last": 264.13,
       "change": -8.31,
       "changePct": -3.05,
-      "previousClose": 272.44,
+      "previousClose": 264.13,
       "volume": 29408850,
       "marketCap": "69.268B",
       "pe": null,
@@ -318,8 +318,8 @@
       "yearHighDate": "08/14/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE Arca",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "SMH": {
       "symbol": "SMH",
@@ -327,7 +327,7 @@
       "last": 413.49,
       "change": -22.27,
       "changePct": -5.11,
-      "previousClose": 435.76,
+      "previousClose": 413.49,
       "volume": 9140761,
       "marketCap": null,
       "pe": null,
@@ -341,8 +341,8 @@
       "yearHighDate": "06/22/26",
       "yearLowDate": "12/17/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:15:00.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "TLT": {
       "symbol": "TLT",
@@ -350,7 +350,7 @@
       "last": 81.55,
       "change": 0.48,
       "changePct": 0.59,
-      "previousClose": 81.07,
+      "previousClose": 81.55,
       "volume": 45336587,
       "marketCap": "9.337B",
       "pe": null,
@@ -364,8 +364,8 @@
       "yearHighDate": "02/27/26",
       "yearLowDate": "10/07/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:15:00.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "TSM": {
       "symbol": "TSM",
@@ -373,7 +373,7 @@
       "last": 324.26,
       "change": -16.11,
       "changePct": -4.73,
-      "previousClose": 340.37,
+      "previousClose": 324.26,
       "volume": 20553707,
       "marketCap": "1.682T",
       "pe": 21.03,
@@ -387,8 +387,8 @@
       "yearHighDate": "10/05/26",
       "yearLowDate": "12/17/25",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -396,7 +396,7 @@
       "last": 322.66,
       "change": 6.29,
       "changePct": 1.99,
-      "previousClose": 316.37,
+      "previousClose": 322.66,
       "volume": 45502110,
       "marketCap": "1.54T",
       "pe": 34.65,
@@ -410,8 +410,8 @@
       "yearHighDate": "06/03/26",
       "yearLowDate": "11/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "ASML": {
       "symbol": "ASML",
@@ -419,7 +419,7 @@
       "last": 1247.01,
       "change": -62.23,
       "changePct": -4.75,
-      "previousClose": 1309.24,
+      "previousClose": 1247.01,
       "volume": 2196210,
       "marketCap": "484.024B",
       "pe": 32.14,
@@ -433,8 +433,8 @@
       "yearHighDate": "06/30/26",
       "yearLowDate": "12/17/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "AMD": {
       "symbol": "AMD",
@@ -442,7 +442,7 @@
       "last": 407.45,
       "change": -30.4,
       "changePct": -6.94,
-      "previousClose": 437.85,
+      "previousClose": 407.45,
       "volume": 23186438,
       "marketCap": "668.253B",
       "pe": 87.33,
@@ -456,8 +456,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/03/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "QCOM": {
       "symbol": "QCOM",
@@ -465,7 +465,7 @@
       "last": 151.96,
       "change": -9.01,
       "changePct": -5.6,
-      "previousClose": 160.97,
+      "previousClose": 151.96,
       "volume": 8857093,
       "marketCap": "162.597B",
       "pe": 11.97,
@@ -479,8 +479,8 @@
       "yearHighDate": "05/29/26",
       "yearLowDate": "04/07/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "ARM": {
       "symbol": "ARM",
@@ -488,7 +488,7 @@
       "last": 152.12,
       "change": -9.02,
       "changePct": -5.6,
-      "previousClose": 161.14,
+      "previousClose": 152.12,
       "volume": 7534200,
       "marketCap": "162.768B",
       "pe": 174.33,
@@ -502,8 +502,8 @@
       "yearHighDate": "06/18/26",
       "yearLowDate": "02/05/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "MU": {
       "symbol": "MU",
@@ -511,7 +511,7 @@
       "last": 709.77,
       "change": -29.31,
       "changePct": -3.97,
-      "previousClose": 739.08,
+      "previousClose": 709.77,
       "volume": 42065891,
       "marketCap": "909.169B",
       "pe": 9.56,
@@ -525,8 +525,8 @@
       "yearHighDate": "06/25/26",
       "yearLowDate": "12/17/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "INTC": {
       "symbol": "INTC",
@@ -534,7 +534,7 @@
       "last": 53.28,
       "change": -4.27,
       "changePct": -7.42,
-      "previousClose": 57.55,
+      "previousClose": 53.28,
       "volume": 83771533,
       "marketCap": "283.183B",
       "pe": -22.28,
@@ -548,8 +548,8 @@
       "yearHighDate": "06/30/26",
       "yearLowDate": "12/24/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -557,7 +557,7 @@
       "last": 180.87,
       "change": -7.54,
       "changePct": -4,
-      "previousClose": 188.41,
+      "previousClose": 180.87,
       "volume": 16509195,
       "marketCap": "435.806B",
       "pe": 126.77,
@@ -571,8 +571,8 @@
       "yearHighDate": "10/12/26",
       "yearLowDate": "06/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -580,7 +580,7 @@
       "last": 96.76,
       "change": -2.59,
       "changePct": -2.61,
-      "previousClose": 99.35,
+      "previousClose": 96.76,
       "volume": 33322584,
       "marketCap": "300.917B",
       "pe": 15.19,
@@ -594,8 +594,8 @@
       "yearHighDate": "06/01/26",
       "yearLowDate": "12/07/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "CRM": {
       "symbol": "CRM",
@@ -603,7 +603,7 @@
       "last": 169.42,
       "change": -5.35,
       "changePct": -3.06,
-      "previousClose": 174.77,
+      "previousClose": 169.42,
       "volume": 10253514,
       "marketCap": "134.858B",
       "pe": 15.05,
@@ -617,8 +617,8 @@
       "yearHighDate": "12/29/25",
       "yearLowDate": "06/22/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "ADBE": {
       "symbol": "ADBE",
@@ -626,7 +626,7 @@
       "last": 204.02,
       "change": -4.09,
       "changePct": -1.96,
-      "previousClose": 208.1,
+      "previousClose": 204.02,
       "volume": 14006134,
       "marketCap": "79.403B",
       "pe": 11.16,
@@ -640,8 +640,8 @@
       "yearHighDate": "12/12/25",
       "yearLowDate": "06/18/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "NOW": {
       "symbol": "NOW",
@@ -649,7 +649,7 @@
       "last": 79.95,
       "change": -4.03,
       "changePct": -4.8,
-      "previousClose": 83.98,
+      "previousClose": 79.95,
       "volume": 20033615,
       "marketCap": "82.981B",
       "pe": 57.6,
@@ -663,8 +663,8 @@
       "yearHighDate": "12/11/25",
       "yearLowDate": "12/10/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "SNOW": {
       "symbol": "SNOW",
@@ -672,7 +672,7 @@
       "last": 279.39,
       "change": -12.85,
       "changePct": -4.4,
-      "previousClose": 292.24,
+      "previousClose": 279.39,
       "volume": 6786793,
       "marketCap": "99.519B",
       "pe": -94.51,
@@ -686,8 +686,8 @@
       "yearHighDate": "09/03/26",
       "yearLowDate": "04/10/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "CRWD": {
       "symbol": "CRWD",
@@ -695,7 +695,7 @@
       "last": 234.57,
       "change": -11.8,
       "changePct": -4.79,
-      "previousClose": 246.37,
+      "previousClose": 234.57,
       "volume": 8380728,
       "marketCap": "241.747B",
       "pe": 2050.44,
@@ -709,8 +709,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "02/23/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "NET": {
       "symbol": "NET",
@@ -718,7 +718,7 @@
       "last": 330.87,
       "change": -18.73,
       "changePct": -5.36,
-      "previousClose": 349.6,
+      "previousClose": 330.87,
       "volume": 5841280,
       "marketCap": "118.581B",
       "pe": -483.3,
@@ -732,8 +732,8 @@
       "yearHighDate": "12/03/26",
       "yearLowDate": "02/23/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "JPM": {
       "symbol": "JPM",
@@ -741,7 +741,7 @@
       "last": 303.18,
       "change": -9.51,
       "changePct": -3.04,
-      "previousClose": 312.69,
+      "previousClose": 303.18,
       "volume": 8031624,
       "marketCap": "805.128B",
       "pe": 12.72,
@@ -755,8 +755,8 @@
       "yearHighDate": "08/13/26",
       "yearLowDate": "03/12/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "V": {
       "symbol": "V",
@@ -764,7 +764,7 @@
       "last": 430.51,
       "change": -9.21,
       "changePct": -2.09,
-      "previousClose": 439.72,
+      "previousClose": 430.51,
       "volume": 4427573,
       "marketCap": "798.332B",
       "pe": 34.94,
@@ -778,8 +778,8 @@
       "yearHighDate": "11/05/26",
       "yearLowDate": "04/01/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "MA": {
       "symbol": "MA",
@@ -787,7 +787,7 @@
       "last": 663.34,
       "change": -13.36,
       "changePct": -1.97,
-      "previousClose": 676.7,
+      "previousClose": 663.34,
       "volume": 1829560,
       "marketCap": "577.886B",
       "pe": 34.68,
@@ -801,8 +801,8 @@
       "yearHighDate": "12/07/26",
       "yearLowDate": "06/03/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "BAC": {
       "symbol": "BAC",
@@ -810,7 +810,7 @@
       "last": 45.32,
       "change": -1.12,
       "changePct": -2.41,
-      "previousClose": 46.44,
+      "previousClose": 45.32,
       "volume": 48167271,
       "marketCap": "312.717B",
       "pe": 10.87,
@@ -824,8 +824,8 @@
       "yearHighDate": "08/17/26",
       "yearLowDate": "12/10/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "GS": {
       "symbol": "GS",
@@ -833,7 +833,7 @@
       "last": 790.64,
       "change": -25.57,
       "changePct": -3.13,
-      "previousClose": 816.21,
+      "previousClose": 790.64,
       "volume": 2041378,
       "marketCap": "228.048B",
       "pe": 11.37,
@@ -847,8 +847,8 @@
       "yearHighDate": "07/15/26",
       "yearLowDate": "11/25/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "COIN": {
       "symbol": "COIN",
@@ -856,7 +856,7 @@
       "last": 100.59,
       "change": -6.8,
       "changePct": -6.33,
-      "previousClose": 107.39,
+      "previousClose": 100.59,
       "volume": 8979099,
       "marketCap": "26.633B",
       "pe": -35.39,
@@ -865,13 +865,13 @@
       "forwardEps": 1.14,
       "beta": 3.49,
       "dividendYield": null,
-      "yearHigh": 279.44,
+      "yearHigh": 278.2,
       "yearLow": 90.32,
-      "yearHighDate": "12/10/25",
+      "yearHighDate": "12/12/25",
       "yearLowDate": "12/07/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "LLY": {
       "symbol": "LLY",
@@ -879,7 +879,7 @@
       "last": 1369.98,
       "change": -37.71,
       "changePct": -2.68,
-      "previousClose": 1407.69,
+      "previousClose": 1369.98,
       "volume": 2588029,
       "marketCap": "1.289T",
       "pe": 44.47,
@@ -893,8 +893,8 @@
       "yearHighDate": "11/16/26",
       "yearLowDate": "04/29/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "NVO": {
       "symbol": "NVO",
@@ -902,7 +902,7 @@
       "last": 40.57,
       "change": -0.94,
       "changePct": -2.26,
-      "previousClose": 41.51,
+      "previousClose": 40.57,
       "volume": 10923027,
       "marketCap": "137.537B",
       "pe": 10.51,
@@ -916,8 +916,8 @@
       "yearHighDate": "01/23/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "UNH": {
       "symbol": "UNH",
@@ -925,7 +925,7 @@
       "last": 346.02,
       "change": -13.66,
       "changePct": -3.8,
-      "previousClose": 359.68,
+      "previousClose": 346.02,
       "volume": 5900823,
       "marketCap": "310.042B",
       "pe": 19.75,
@@ -939,31 +939,31 @@
       "yearHighDate": "07/16/26",
       "yearLowDate": "03/27/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "WMT": {
       "symbol": "WMT",
       "name": "Walmart Inc.",
-      "last": 124.62,
-      "change": -1.6,
-      "changePct": -1.27,
-      "previousClose": 126.22,
+      "last": 124.37,
+      "change": -1.85,
+      "changePct": -1.46,
+      "previousClose": 124.37,
       "volume": 18262031,
-      "marketCap": "986.80B",
-      "pe": 47.65,
-      "forwardPe": 40.28,
+      "marketCap": "984.844B",
+      "pe": 47.56,
+      "forwardPe": 40.2,
       "eps": 2.62,
       "forwardEps": 3.09,
       "beta": 0.52,
-      "dividendYield": 0.79,
+      "dividendYield": 0.8,
       "yearHigh": 135.16,
       "yearLow": 102.15,
       "yearHighDate": "05/19/26",
       "yearLowDate": "08/21/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "COST": {
       "symbol": "COST",
@@ -971,12 +971,12 @@
       "last": 1066.32,
       "change": -14.93,
       "changePct": -1.38,
-      "previousClose": 1081.25,
+      "previousClose": 1066.32,
       "volume": 2345529,
       "marketCap": "472.518B",
-      "pe": 51.37,
+      "pe": 48.65,
       "forwardPe": 46.75,
-      "eps": 20.76,
+      "eps": 21.92,
       "forwardEps": 22.81,
       "beta": 0.82,
       "dividendYield": 0.55,
@@ -985,8 +985,8 @@
       "yearHighDate": "12/04/26",
       "yearLowDate": "12/16/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "CAT": {
       "symbol": "CAT",
@@ -994,7 +994,7 @@
       "last": 530.2,
       "change": -44.67,
       "changePct": -7.77,
-      "previousClose": 574.87,
+      "previousClose": 530.2,
       "volume": 4758245,
       "marketCap": "242.616B",
       "pe": 20.8,
@@ -1008,8 +1008,8 @@
       "yearHighDate": "06/30/26",
       "yearLowDate": "11/20/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "XOM": {
       "symbol": "XOM",
@@ -1017,7 +1017,7 @@
       "last": 161.01,
       "change": -2.3,
       "changePct": -1.41,
-      "previousClose": 163.31,
+      "previousClose": 161.01,
       "volume": 10459941,
       "marketCap": "656.796B",
       "pe": 16.51,
@@ -1031,8 +1031,8 @@
       "yearHighDate": "10/30/26",
       "yearLowDate": "12/16/25",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "BABA": {
       "symbol": "BABA",
@@ -1040,7 +1040,7 @@
       "last": 85.29,
       "change": -2.26,
       "changePct": -2.58,
-      "previousClose": 87.55,
+      "previousClose": 85.29,
       "volume": 6544090,
       "marketCap": "212.331B",
       "pe": 11.97,
@@ -1054,8 +1054,8 @@
       "yearHighDate": "01/22/26",
       "yearLowDate": "11/20/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "PDD": {
       "symbol": "PDD",
@@ -1063,7 +1063,7 @@
       "last": 87.46,
       "change": -1.66,
       "changePct": -1.86,
-      "previousClose": 89.12,
+      "previousClose": 87.46,
       "volume": 5384520,
       "marketCap": "124.49B",
       "pe": 9.37,
@@ -1077,8 +1077,8 @@
       "yearHighDate": "01/06/26",
       "yearLowDate": "06/26/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "JD": {
       "symbol": "JD",
@@ -1086,7 +1086,7 @@
       "last": 26.38,
       "change": -0.16,
       "changePct": -0.6,
-      "previousClose": 26.54,
+      "previousClose": 26.38,
       "volume": 4833549,
       "marketCap": "37.173B",
       "pe": 15.63,
@@ -1100,8 +1100,8 @@
       "yearHighDate": "05/13/26",
       "yearLowDate": "03/05/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "BIDU": {
       "symbol": "BIDU",
@@ -1109,7 +1109,7 @@
       "last": 61.57,
       "change": -2.53,
       "changePct": -3.95,
-      "previousClose": 64.1,
+      "previousClose": 61.57,
       "volume": 2747320,
       "marketCap": "21.055B",
       "pe": 17.77,
@@ -1123,8 +1123,8 @@
       "yearHighDate": "01/22/26",
       "yearLowDate": "11/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T16:00:00.000-0500",
-      "lastTime": "4:00 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "NIO": {
       "symbol": "NIO",
@@ -1132,7 +1132,7 @@
       "last": 2.48,
       "change": 0.17,
       "changePct": 7.36,
-      "previousClose": 2.31,
+      "previousClose": 2.48,
       "volume": 98310066,
       "marketCap": "6.144B",
       "pe": -9.65,
@@ -1146,8 +1146,8 @@
       "yearHighDate": "04/17/26",
       "yearLowDate": "12/09/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-10T16:10:00.000-0500",
-      "lastTime": "4:10 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     ".SPX": {
       "symbol": ".SPX",
@@ -1155,7 +1155,7 @@
       "last": 7046.57,
       "change": -211.5,
       "changePct": -2.91,
-      "previousClose": 7258.07,
+      "previousClose": 7046.57,
       "volume": null,
       "marketCap": null,
       "pe": null,
@@ -1169,8 +1169,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "INDEX",
-      "asOf": "2026-12-10T16:26:47.000-0500",
-      "lastTime": "4:26 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     ".NDX": {
       "symbol": ".NDX",
@@ -1178,8 +1178,8 @@
       "last": 25980.116,
       "change": -872.323,
       "changePct": -3.25,
-      "previousClose": 26852.439,
-      "volume": 469289197,
+      "previousClose": 25980.116,
+      "volume": 0,
       "marketCap": null,
       "pe": null,
       "forwardPe": null,
@@ -1192,15 +1192,15 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-10T17:15:59.000-0500",
-      "lastTime": "5:15 PM EST"
+      "asOf": "2026-12-10",
+      "lastTime": "12/10/26 EST"
     },
     "US10Y": {
       "symbol": "US10Y",
       "name": "U.S. 10 Year Treasury",
-      "last": 4.903,
-      "change": -0.026,
-      "changePct": -0.5275,
+      "last": 4.909,
+      "change": -0.02,
+      "changePct": -0.4058,
       "previousClose": 4.929,
       "volume": null,
       "marketCap": null,
@@ -1215,16 +1215,16 @@
       "yearHighDate": "10/07/26",
       "yearLowDate": "03/02/26",
       "exchange": "Tradeweb",
-      "asOf": "2026-12-10T20:13:44.000-0500",
-      "lastTime": "8:13 PM EST"
+      "asOf": "2026-12-11T06:38:48.000-0500",
+      "lastTime": "6:38 AM EST"
     },
     ".VIX": {
       "symbol": ".VIX",
       "name": "CBOE Volatility Index",
-      "last": 26.23,
-      "change": 5.5,
-      "changePct": 26.53,
-      "previousClose": 20.73,
+      "last": 25.44,
+      "change": -0.79,
+      "changePct": -3.01,
+      "previousClose": 26.23,
       "volume": null,
       "marketCap": null,
       "pe": null,
@@ -1238,15 +1238,15 @@
       "yearHighDate": "11/20/2026",
       "yearLowDate": "12/24/25",
       "exchange": "Exchange",
-      "asOf": "2026-12-10T16:15:01.000-0500",
-      "lastTime": "4:15 PM EST"
+      "asOf": "2026-12-11T06:38:46.000-0500",
+      "lastTime": "6:38 AM EST"
     },
     ".DXY": {
       "symbol": ".DXY",
       "name": "ICE U.S. Dollar Index",
-      "last": 105.625,
-      "change": -0.045,
-      "changePct": -0.04,
+      "last": 105.14,
+      "change": -0.53,
+      "changePct": -0.5,
       "previousClose": 105.67,
       "volume": null,
       "marketCap": null,
@@ -1256,22 +1256,22 @@
       "forwardEps": null,
       "beta": null,
       "dividendYield": null,
-      "yearHigh": 105.65,
+      "yearHigh": 105.76,
       "yearLow": 95.55,
       "yearHighDate": "12/10/26",
       "yearLowDate": "01/27/26",
       "exchange": "Exchange",
-      "asOf": "2026-12-10T20:13:46.000-0500",
-      "lastTime": "8:13 PM EST"
+      "asOf": "2026-12-11T06:38:57.000-0500",
+      "lastTime": "6:38 AM EST"
     },
     "@GC.1": {
       "symbol": "@GC.1",
       "name": "Gold COMEX (Feb'27)",
-      "last": 3694.7,
-      "change": -51.1,
-      "changePct": -1.36,
+      "last": 3751.7,
+      "change": 5.9,
+      "changePct": 0.16,
       "previousClose": 3745.8,
-      "volume": 11676,
+      "volume": 57587,
       "marketCap": null,
       "pe": null,
       "forwardPe": null,
@@ -1284,17 +1284,17 @@
       "yearHighDate": "01/29/26",
       "yearLowDate": "11/25/26",
       "exchange": "CEC:Commodities Exchange Centre",
-      "asOf": "2026-12-10T20:03:46.000-0500",
-      "lastTime": "8:03 PM EST"
+      "asOf": "2026-12-11T06:28:39.000-0500",
+      "lastTime": "6:28 AM EST"
     },
     "@CL.1": {
       "symbol": "@CL.1",
       "name": "WTI Crude (Jan'27)",
-      "last": 80.96,
-      "change": -0.95,
-      "changePct": -1.16,
+      "last": 77.65,
+      "change": -4.26,
+      "changePct": -5.2,
       "previousClose": 81.91,
-      "volume": 4345,
+      "volume": 73996,
       "marketCap": null,
       "pe": null,
       "forwardPe": null,
@@ -1307,17 +1307,17 @@
       "yearHighDate": "03/09/26",
       "yearLowDate": "12/16/25",
       "exchange": "New York Mercantile Exchange",
-      "asOf": "2026-12-10T20:03:44.000-0500",
-      "lastTime": "8:03 PM EST"
+      "asOf": "2026-12-11T06:28:54.000-0500",
+      "lastTime": "6:28 AM EST"
     },
     "BTC=": {
       "symbol": "BTC=",
       "name": "Bitcoin/US Dollar FX Spot Rate",
-      "last": 47324.41,
-      "change": -21.55,
-      "changePct": -0.0455,
+      "last": 46929.08,
+      "change": -416.88,
+      "changePct": -0.8805,
       "previousClose": 47345.96,
-      "volume": 775,
+      "volume": 3275,
       "marketCap": null,
       "pe": null,
       "forwardPe": null,
@@ -1330,8 +1330,8 @@
       "yearHighDate": "01/14/26",
       "yearLowDate": "12/05/26",
       "exchange": "Exchange",
-      "asOf": "2026-12-10T20:13:00.000-0500",
-      "lastTime": "8:13 PM EST"
+      "asOf": "2026-12-11T06:38:00.000-0500",
+      "lastTime": "6:38 AM EST"
     }
   }
 }

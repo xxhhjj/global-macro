@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T01:20:15.681Z",
+  "lastUpdated": "2026-12-11T11:45:23.851Z",
   "generatedBy": "scripts/fetch-data.mjs",
   "failures": [
     "net-liquidity (missing FRED WALCL/WTREGEN/RRPONTSYD)",
@@ -34,12 +34,12 @@
       "stale": false
     },
     "move": {
-      "value": 88.74,
-      "prev": 93.51,
-      "change": -4.77,
-      "changePct": -5.1011,
+      "value": 86.09,
+      "prev": 88.74,
+      "change": -2.65,
+      "changePct": -2.9863,
       "status": "success",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "CNBC (.MOVE)",
       "stale": false
     },
@@ -84,10 +84,10 @@
       "stale": true
     },
     "dxy": {
-      "value": 105.668,
+      "value": 105.67,
       "prev": 104.653,
-      "change": 1.015,
-      "changePct": 0.9699,
+      "change": 1.017,
+      "changePct": 0.9718,
       "status": "warning",
       "asOf": "2026-12-10",
       "source": "CNBC (.DXY)",
@@ -129,15 +129,15 @@
       "change": 0,
       "changePct": 0,
       "status": "danger",
-      "asOf": "2026-12-10",
+      "asOf": "2026-12-11",
       "source": "CNN Fear & Greed",
       "stale": false,
       "extra": {
         "rating": "extreme fear",
-        "previousClose": 28.8,
-        "previousWeek": 41.9,
-        "previousMonth": 37.4,
-        "previousYear": 36.4,
+        "previousClose": 24.1,
+        "previousWeek": 33.7,
+        "previousMonth": 35.9,
+        "previousYear": 43.7,
         "components": [
           {
             "key": "market_momentum_sp500",
@@ -4204,7 +4204,7 @@
             "label": "Market Volatility (VIX vs 50-day MA)",
             "score": 50,
             "rating": "neutral",
-            "last": 26.23,
+            "last": 25.64,
             "history": [
               {
                 "date": "2025-12-11",
@@ -5207,15 +5207,19 @@
                 "value": 26.23
               },
               {
-                "date": "2026-12-10",
-                "value": 26.23
+                "date": "2026-12-11",
+                "value": 25.64
+              },
+              {
+                "date": "2026-12-11",
+                "value": 25.64
               }
             ]
           },
           {
             "key": "junk_bond_demand",
             "label": "Junk Bond Demand (HY vs IG spread)",
-            "score": 5.6,
+            "score": 5.4,
             "rating": "extreme fear",
             "last": 1.3135,
             "history": [
@@ -6224,7 +6228,7 @@
                 "value": 1.3135
               },
               {
-                "date": "2026-12-10",
+                "date": "2026-12-11",
                 "value": 1.3135
               }
             ]
@@ -7246,26 +7250,26 @@
       }
     },
     "put-call-ratio": {
-      "value": 0.62,
+      "value": 0.63,
       "prev": 0.62,
-      "change": 0,
-      "changePct": 0,
+      "change": 0.01,
+      "changePct": 1.6129,
       "status": "success",
       "asOf": "2026-12-11",
       "source": "CBOE daily market statistics",
       "stale": false,
       "extra": {
-        "total": 0.99,
-        "index": 1.11
+        "total": 0.83,
+        "index": 0.95
       }
     },
     "cboe-skew": {
-      "value": 137.02,
-      "prev": 145.27,
-      "change": -8.25,
-      "changePct": -5.6791,
+      "value": 140.11,
+      "prev": 137.02,
+      "change": 3.09,
+      "changePct": 2.2551,
       "status": "warning",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "CBOE (SKEW)",
       "stale": false
     },
@@ -7420,22 +7424,22 @@
       "stale": false
     },
     "ndx-support": {
-      "value": 26852.439,
-      "prev": 26691.377,
-      "change": 161.062,
-      "changePct": 0.6034,
+      "value": 25980.116,
+      "prev": 26852.439,
+      "change": -872.323,
+      "changePct": -3.2486,
       "status": "neutral",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "CNBC (.NDX)",
       "stale": false
     },
     "rut-support": {
-      "value": 2734.8547,
-      "prev": 2716.4945,
-      "change": 18.3602,
-      "changePct": 0.6759,
+      "value": 2653.0259,
+      "prev": 2734.8547,
+      "change": -81.8288,
+      "changePct": -2.9921,
       "status": "neutral",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "CNBC (.RUT)",
       "stale": false
     }
