@@ -1,20 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T12:01:28.632Z",
-  "from": "2026-12-12",
-  "to": "2027-04-11",
+  "lastUpdated": "2026-12-15T16:13:29.485Z",
+  "from": "2026-12-15",
+  "to": "2027-04-14",
   "events": [
-    {
-      "id": "earn-ORCL-2026-12-14",
-      "date": "2026-12-14",
-      "time": "after-hours",
-      "type": "earnings",
-      "importance": "high",
-      "symbol": "ORCL",
-      "title": "Oracle Earnings",
-      "titleZh": "甲骨文 财报",
-      "detail": "Consensus EPS 1.56.",
-      "detailZh": "市场一致预期 EPS 1.56。"
-    },
     {
       "id": "earn-MU-2026-12-17",
       "date": "2026-12-17",
@@ -24,8 +12,8 @@
       "symbol": "MU",
       "title": "Micron Technology Earnings",
       "titleZh": "美光科技 财报",
-      "detail": "Consensus EPS 38.01.",
-      "detailZh": "市场一致预期 EPS 38.01。"
+      "detail": "Consensus EPS 38.22.",
+      "detailZh": "市场一致预期 EPS 38.22。"
     },
     {
       "id": "opex-2026-12-18",
