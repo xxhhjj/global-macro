@@ -1,20 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T02:43:15.051Z",
-  "from": "2026-12-17",
-  "to": "2027-04-16",
+  "lastUpdated": "2026-12-18T01:46:01.551Z",
+  "from": "2026-12-18",
+  "to": "2027-04-17",
   "events": [
-    {
-      "id": "earn-MU-2026-12-17",
-      "date": "2026-12-17",
-      "time": "after-hours",
-      "type": "earnings",
-      "importance": "high",
-      "symbol": "MU",
-      "title": "Micron Technology Earnings",
-      "titleZh": "美光科技 财报",
-      "detail": "Consensus EPS 38.22.",
-      "detailZh": "市场一致预期 EPS 38.22。"
-    },
     {
       "id": "opex-2026-12-18",
       "date": "2026-12-18",

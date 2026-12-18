@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T02:42:38.594Z",
+  "lastUpdated": "2026-12-18T01:41:56.625Z",
   "generatedBy": "scripts/fetch-data.mjs",
   "failures": [
     "net-liquidity (missing FRED WALCL/WTREGEN/RRPONTSYD)",
@@ -14,52 +14,52 @@
   "recessions": [],
   "indicators": {
     "us10y": {
-      "value": 4.895,
-      "prev": 4.839,
-      "change": 0.056,
-      "changePct": 1.1573,
+      "value": 4.971,
+      "prev": 4.895,
+      "change": 0.076,
+      "changePct": 1.5526,
       "status": "warning",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (US10Y)",
       "stale": false
     },
     "us30y": {
-      "value": 5.297,
-      "prev": 5.243,
-      "change": 0.054,
-      "changePct": 1.0299,
-      "status": "warning",
-      "asOf": "2026-12-16",
+      "value": 5.364,
+      "prev": 5.297,
+      "change": 0.067,
+      "changePct": 1.2649,
+      "status": "danger",
+      "asOf": "2026-12-17",
       "source": "CNBC (US30Y)",
       "stale": false
     },
     "move": {
-      "value": 92.6,
-      "prev": 92.36,
-      "change": 0.24,
-      "changePct": 0.2599,
-      "status": "neutral",
-      "asOf": "2026-12-15",
+      "value": 86.56,
+      "prev": 92.6,
+      "change": -6.04,
+      "changePct": -6.5227,
+      "status": "success",
+      "asOf": "2026-12-16",
       "source": "CNBC (.MOVE)",
       "stale": false
     },
     "us2y10y": {
-      "value": 0.182,
-      "prev": 0.148,
-      "change": 0.034,
-      "changePct": 22.973,
+      "value": 0.18,
+      "prev": 0.182,
+      "change": -0.002,
+      "changePct": -1.0989,
       "status": "neutral",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (US10Y - US2Y)",
       "stale": false
     },
     "tips10y": {
-      "value": 2.81,
-      "prev": 2.77,
-      "change": 0.04,
-      "changePct": 1.444,
+      "value": 2.86,
+      "prev": 2.81,
+      "change": 0.05,
+      "changePct": 1.7794,
       "status": "danger",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "US Treasury real yield curve",
       "stale": false
     },
@@ -84,72 +84,68 @@
       "stale": true
     },
     "dxy": {
-      "value": 106.618,
-      "prev": 105.721,
-      "change": 0.897,
-      "changePct": 0.8485,
+      "value": 106.045,
+      "prev": 106.618,
+      "change": -0.573,
+      "changePct": -0.5374,
       "status": "warning",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (.DXY)",
       "stale": false
     },
     "usdjpy": {
-      "value": 162.22,
-      "prev": 161.8,
-      "change": 0.42,
-      "changePct": 0.2596,
+      "value": 161.51,
+      "prev": 162.22,
+      "change": -0.71,
+      "changePct": -0.4377,
       "status": "danger",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (JPY=)",
       "stale": false
     },
     "vix": {
-      "value": 23.77,
-      "prev": 25.4,
-      "change": -1.63,
-      "changePct": -6.4173,
+      "value": 20.38,
+      "prev": 23.77,
+      "change": -3.39,
+      "changePct": -14.2617,
       "status": "warning",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (.VIX)",
       "stale": false
     },
     "vix-term-structure": {
-      "value": 0.9781,
-      "prev": 1.0252,
-      "change": -0.0471,
-      "changePct": -4.5916,
+      "value": 0.9558,
+      "prev": 0.9781,
+      "change": -0.0223,
+      "changePct": -2.2783,
       "status": "neutral",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (.VIX9D / .VIX)",
       "stale": false
     },
     "fear-greed": {
-      "value": 22.6,
-      "prev": 22.6,
+      "value": 32,
+      "prev": 32,
       "change": 0,
       "changePct": 0,
-      "status": "danger",
-      "asOf": "2026-12-16",
+      "status": "warning",
+      "asOf": "2026-12-17",
       "source": "CNN Fear & Greed",
       "stale": false,
       "extra": {
-        "rating": "extreme fear",
-        "previousClose": 22.1,
-        "previousWeek": 27.9,
-        "previousMonth": 31.1,
-        "previousYear": 46.4,
+        "rating": "fear",
+        "previousClose": 22.6,
+        "previousWeek": 24.5,
+        "previousMonth": 26,
+        "previousYear": 37.7,
         "components": [
           {
             "key": "market_momentum_sp500",
             "label": "Market Momentum (S&P 500 vs 125-day MA)",
-            "score": 2.6,
+            "score": 10,
             "rating": "extreme fear",
-            "last": 6974.08,
+            "last": 7196.6,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 6721.43
-              },
               {
                 "date": "2025-12-18",
                 "value": 6774.76
@@ -1147,22 +1143,22 @@
                 "value": 6974.08
               },
               {
-                "date": "2026-12-16",
-                "value": 6974.08
+                "date": "2026-12-17",
+                "value": 7196.6
+              },
+              {
+                "date": "2026-12-17",
+                "value": 7196.6
               }
             ]
           },
           {
             "key": "stock_price_strength",
             "label": "Stock Price Strength (52-week highs vs lows)",
-            "score": 33.4,
+            "score": 36.4,
             "rating": "fear",
-            "last": -7.1626,
+            "last": -6.6639,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 2.2088
-              },
               {
                 "date": "2025-12-18",
                 "value": 2.5274
@@ -2164,22 +2160,22 @@
                 "value": -7.1626
               },
               {
-                "date": "2026-12-16",
-                "value": -7.1626
+                "date": "2026-12-17",
+                "value": -6.6639
+              },
+              {
+                "date": "2026-12-17",
+                "value": -6.6639
               }
             ]
           },
           {
             "key": "stock_price_breadth",
             "label": "Stock Price Breadth (McClellan Volume)",
-            "score": 38.8,
+            "score": 38.6,
             "rating": "fear",
-            "last": 408.3756,
+            "last": 401.8718,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 1153.0373
-              },
               {
                 "date": "2025-12-18",
                 "value": 1146.763
@@ -3181,22 +3177,22 @@
                 "value": 408.3756
               },
               {
-                "date": "2026-12-16",
-                "value": 408.3756
+                "date": "2026-12-17",
+                "value": 401.8718
+              },
+              {
+                "date": "2026-12-17",
+                "value": 401.8718
               }
             ]
           },
           {
             "key": "put_call_options",
             "label": "Put/Call Options Ratio",
-            "score": 9,
+            "score": 16.8,
             "rating": "extreme fear",
-            "last": 0.9056,
+            "last": 0.8832,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 0.6214
-              },
               {
                 "date": "2025-12-18",
                 "value": 0.6517
@@ -4194,8 +4190,12 @@
                 "value": 0.9056
               },
               {
-                "date": "2026-12-16",
-                "value": 0.9056
+                "date": "2026-12-17",
+                "value": 0.8832
+              },
+              {
+                "date": "2026-12-17",
+                "value": 0.8832
               }
             ]
           },
@@ -4204,12 +4204,8 @@
             "label": "Market Volatility (VIX vs 50-day MA)",
             "score": 50,
             "rating": "neutral",
-            "last": 23.77,
+            "last": 20.38,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 17.62
-              },
               {
                 "date": "2025-12-18",
                 "value": 16.87
@@ -5207,22 +5203,22 @@
                 "value": 23.77
               },
               {
-                "date": "2026-12-16",
-                "value": 23.77
+                "date": "2026-12-17",
+                "value": 20.38
+              },
+              {
+                "date": "2026-12-17",
+                "value": 20.38
               }
             ]
           },
           {
             "key": "junk_bond_demand",
             "label": "Junk Bond Demand (HY vs IG spread)",
-            "score": 10.6,
+            "score": 15.8,
             "rating": "extreme fear",
-            "last": 1.2982,
+            "last": 1.2742,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 1.3414
-              },
               {
                 "date": "2025-12-18",
                 "value": 1.3409
@@ -6224,22 +6220,22 @@
                 "value": 1.2982
               },
               {
-                "date": "2026-12-16",
-                "value": 1.2982
+                "date": "2026-12-17",
+                "value": 1.2742
+              },
+              {
+                "date": "2026-12-17",
+                "value": 1.2742
               }
             ]
           },
           {
             "key": "safe_haven_demand",
             "label": "Safe Haven Demand (stocks vs bonds)",
-            "score": 13.4,
-            "rating": "extreme fear",
-            "last": -6.3312,
+            "score": 56.4,
+            "rating": "greed",
+            "last": -0.273,
             "history": [
-              {
-                "date": "2025-12-17",
-                "value": 1.0942
-              },
               {
                 "date": "2025-12-18",
                 "value": 3.4169
@@ -7237,8 +7233,12 @@
                 "value": -6.3312
               },
               {
-                "date": "2026-12-16",
-                "value": -6.3312
+                "date": "2026-12-17",
+                "value": -0.2564
+              },
+              {
+                "date": "2026-12-17",
+                "value": -0.273
               }
             ]
           }
@@ -7246,17 +7246,17 @@
       }
     },
     "put-call-ratio": {
-      "value": 0.66,
+      "value": 0.69,
       "prev": 0.66,
-      "change": 0,
-      "changePct": 0,
+      "change": 0.03,
+      "changePct": 4.5455,
       "status": "success",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "CBOE daily market statistics",
       "stale": false,
       "extra": {
         "total": 1.04,
-        "index": 1.22
+        "index": 1.17
       }
     },
     "cboe-skew": {
@@ -7270,62 +7270,62 @@
       "stale": false
     },
     "above-200d": {
-      "value": 43.9,
+      "value": 47.19,
       "prev": 43.17,
-      "change": 0.73,
-      "changePct": 1.691,
+      "change": 4.02,
+      "changePct": 9.312,
       "status": "warning",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "Computed from S&P 500 constituents",
       "stale": false
     },
     "above-50d": {
-      "value": 26.34,
-      "prev": 26.35,
-      "change": -0.01,
-      "changePct": -0.038,
-      "status": "danger",
-      "asOf": "2026-12-16",
+      "value": 34.33,
+      "prev": 28.14,
+      "change": 6.19,
+      "changePct": 21.9972,
+      "status": "warning",
+      "asOf": "2026-12-17",
       "source": "Computed from S&P 500 constituents",
       "stale": false
     },
     "rsp-spy-ratio": {
-      "value": 0.3013,
-      "prev": 0.3014,
-      "change": -0.0002,
-      "changePct": -0.0575,
+      "value": 0.2956,
+      "prev": 0.3002,
+      "change": -0.0046,
+      "changePct": -1.5245,
       "status": "neutral",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "source": "CNBC (RSP / SPY)",
       "stale": false
     },
     "forward-pe": {
-      "value": 17.78,
-      "prev": 16.81,
-      "change": 0.97,
-      "changePct": 5.7704,
+      "value": 18.58,
+      "prev": 17.78,
+      "change": 0.8,
+      "changePct": 4.4994,
       "status": "neutral",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Computed from 46 mega caps (proxy)",
       "stale": false
     },
     "erp": {
-      "value": 0.7293,
-      "prev": 1.0538,
-      "change": -0.3245,
-      "changePct": -30.7962,
-      "status": "warning",
-      "asOf": "2026-12-17",
+      "value": 0.4111,
+      "prev": 0.6533,
+      "change": -0.2422,
+      "changePct": -37.0682,
+      "status": "danger",
+      "asOf": "2026-12-18",
       "source": "Derived (1 / forward P/E - 10Y)",
       "stale": false
     },
     "copper-gold": {
-      "value": 0.1422,
-      "prev": 0.1439,
-      "change": -0.0017,
-      "changePct": -1.1673,
+      "value": 0.1468,
+      "prev": 0.1455,
+      "change": 0.0013,
+      "changePct": 0.8955,
       "status": "warning",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "source": "CNBC (@HG.1 / @GC.1)",
       "stale": false
     },
@@ -7340,32 +7340,32 @@
       "stale": true
     },
     "wti-oil": {
-      "value": 76.08,
-      "prev": 77.52,
-      "change": -1.44,
-      "changePct": -1.8576,
+      "value": 81.51,
+      "prev": 78.34,
+      "change": 3.17,
+      "changePct": 4.0465,
       "status": "neutral",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "source": "CNBC (@CL.1)",
       "stale": false
     },
     "gold": {
-      "value": 3738.1,
-      "prev": 3689.6,
-      "change": 48.5,
-      "changePct": 1.3145,
+      "value": 3734.6,
+      "prev": 3638.8,
+      "change": 95.8,
+      "changePct": 2.6327,
       "status": "neutral",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "source": "CNBC (@GC.1)",
       "stale": false
     },
     "btc": {
-      "value": 43927.71,
-      "prev": 45198.97,
-      "change": -1271.26,
-      "changePct": -2.8126,
+      "value": 45931.48,
+      "prev": 43927.71,
+      "change": 2003.77,
+      "changePct": 4.5615,
       "status": "neutral",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (BTC=)",
       "stale": false
     },
@@ -7390,12 +7390,12 @@
       "stale": true
     },
     "gdp-now": {
-      "value": 1.7,
-      "prev": 1.5,
-      "change": 0.2,
-      "changePct": 13.3333,
+      "value": 1.5,
+      "prev": 1.7,
+      "change": -0.2,
+      "changePct": -11.7647,
       "status": "neutral",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "source": "Atlanta Fed GDPNow",
       "stale": false
     },
@@ -7410,32 +7410,32 @@
       "stale": true
     },
     "spx-support": {
-      "value": 6893.46,
-      "prev": 6984.58,
-      "change": -91.12,
-      "changePct": -1.3046,
+      "value": 7196.6,
+      "prev": 6974.08,
+      "change": 222.52,
+      "changePct": 3.1907,
       "status": "neutral",
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-17",
       "source": "CNBC (.SPX)",
       "stale": false
     },
     "ndx-support": {
-      "value": 26252.682,
-      "prev": 25728.479,
-      "change": 524.203,
-      "changePct": 2.0374,
+      "value": 27406.295,
+      "prev": 26252.682,
+      "change": 1153.613,
+      "changePct": 4.3943,
       "status": "neutral",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (.NDX)",
       "stale": false
     },
     "rut-support": {
-      "value": 2606.7711,
-      "prev": 2585.5517,
-      "change": 21.2194,
-      "changePct": 0.8207,
+      "value": 2667.8628,
+      "prev": 2606.7711,
+      "change": 61.0917,
+      "changePct": 2.3436,
       "status": "neutral",
-      "asOf": "2026-12-16",
+      "asOf": "2026-12-17",
       "source": "CNBC (.RUT)",
       "stale": false
     }
