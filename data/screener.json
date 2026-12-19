@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T01:41:56.625Z",
+  "lastUpdated": "2026-12-19T01:34:21.612Z",
   "regime": {
     "quadrant": "recession",
     "label": "Recession",
     "labelZh": "衰退",
-    "confidence": 32.5,
+    "confidence": 31.1,
     "probabilities": [
       {
         "key": "recession",
         "label": "Recession",
         "labelZh": "衰退",
-        "prob": 32.5,
+        "prob": 31.1,
         "stanceZh": "增长收缩 + 通胀回落，超配久期与防御",
         "stanceEn": "Growth contraction, falling inflation — duration and defensives",
         "assetsZh": "长端国债 / 公用事业 / 必需消费 / 黄金",
@@ -20,7 +20,7 @@
         "key": "goldilocks",
         "label": "Goldilocks",
         "labelZh": "金发姑娘",
-        "prob": 25.2,
+        "prob": 26.3,
         "stanceZh": "增长稳健 + 通胀温和，超配成长与信用",
         "stanceEn": "Solid growth, tame inflation — overweight growth and credit",
         "assetsZh": "科技成长 / 可选消费 / 高收益债",
@@ -30,7 +30,7 @@
         "key": "stagflation",
         "label": "Stagflation",
         "labelZh": "滞胀",
-        "prob": 23.9,
+        "prob": 23.1,
         "stanceZh": "增长走弱 + 通胀高企，超配现金与黄金",
         "stanceEn": "Slowing growth with sticky inflation — hold cash and gold",
         "assetsZh": "黄金 / 能源 / 现金 / 防御",
@@ -40,7 +40,7 @@
         "key": "reflation",
         "label": "Reflation",
         "labelZh": "再通胀",
-        "prob": 18.5,
+        "prob": 19.5,
         "stanceZh": "增长加速 + 通胀上行，超配周期与实物资产",
         "stanceEn": "Accelerating growth with rising inflation — own cyclicals and real assets",
         "assetsZh": "能源 / 金融 / 工业 / 铜",
@@ -57,13 +57,13 @@
         "key": "growth",
         "label": "Growth",
         "labelZh": "增长",
-        "value": 43.7
+        "value": 45.8
       },
       {
         "key": "inflation",
         "label": "Inflation",
         "labelZh": "通胀",
-        "value": 42.4
+        "value": 42.6
       },
       {
         "key": "liquidity",
@@ -75,21 +75,21 @@
         "key": "sentiment",
         "label": "Sentiment",
         "labelZh": "情绪",
-        "value": 32
+        "value": 40.4
       }
     ]
   },
   "risk": {
-    "score": 24,
+    "score": 20,
     "state": "low",
-    "suggestedEquity": 80,
-    "maxDrawdown": 8.3,
+    "suggestedEquity": 83,
+    "maxDrawdown": 7.4,
     "rows": [
       {
         "key": "volatility",
         "label": "Volatility",
         "labelZh": "波动率风险",
-        "value": 28
+        "value": 18
       },
       {
         "key": "credit",
@@ -101,18 +101,18 @@
         "key": "breadth",
         "label": "Breadth",
         "labelZh": "广度风险",
-        "value": 53
+        "value": 50
       }
     ],
     "notesZh": [
-      "VIX 20.4 对应波动风险 28/100，对冲成本偏低，可从容管理敞口。",
+      "VIX 17.4 对应波动风险 18/100，对冲成本偏低，可从容管理敞口。",
       "高收益利差 4bp 对应信用风险 0/100，融资环境正常。",
-      "市场广度风险 53/100，上涨集中度高，回调时脆弱性更大。"
+      "市场广度风险 50/100，上涨集中度高，回调时脆弱性更大。"
     ],
     "notesEn": [
-      "VIX at 20.4 maps to a vol-risk read of 28/100 — hedging is cheap, manage exposure calmly.",
+      "VIX at 17.4 maps to a vol-risk read of 18/100 — hedging is cheap, manage exposure calmly.",
       "HY OAS at 4bp implies credit risk of 0/100 — funding conditions are normal.",
-      "Breadth risk is 53/100 — gains are concentrated, raising fragility on pullbacks."
+      "Breadth risk is 50/100 — gains are concentrated, raising fragility on pullbacks."
     ]
   },
   "pairs": [
@@ -122,23 +122,23 @@
       "nameZh": "亚马逊",
       "sector": "Consumer Discretionary",
       "sectorZh": "可选消费",
-      "price": 259.43,
-      "changePct": 3.65,
+      "price": 264.38,
+      "changePct": 1.91,
       "score": 87,
       "trend": "uptrend",
-      "rsi14": 53.3,
+      "rsi14": 57.1,
       "beta": 1.22,
       "expectedMove1w": {
-        "pct": 5.34,
-        "up": 273.28,
-        "down": 245.58
+        "pct": 5.04,
+        "up": 277.69,
+        "down": 251.07
       },
       "expectedMove1m": {
-        "pct": 10.94,
-        "up": 287.81,
-        "down": 231.05
+        "pct": 10.32,
+        "up": 291.67,
+        "down": 237.09
       },
-      "marketCap": 2805000000000
+      "marketCap": 2859000000000
     },
     {
       "symbol": "META",
@@ -146,71 +146,23 @@
       "nameZh": "Meta",
       "sector": "Communication Services",
       "sectorZh": "通信服务",
-      "price": 703.8,
-      "changePct": 3.82,
+      "price": 712.46,
+      "changePct": 1.23,
       "score": 87,
       "trend": "uptrend",
-      "rsi14": 63.4,
+      "rsi14": 64.8,
       "beta": 1.34,
       "expectedMove1w": {
-        "pct": 7.43,
-        "up": 756.09,
-        "down": 651.51
+        "pct": 7.13,
+        "up": 763.25,
+        "down": 661.67
       },
       "expectedMove1m": {
-        "pct": 15.22,
-        "up": 810.95,
-        "down": 596.65
+        "pct": 14.61,
+        "up": 816.54,
+        "down": 608.38
       },
-      "marketCap": 1827000000000
-    },
-    {
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "nameZh": "帕兰提尔",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 194.8,
-      "changePct": 6.47,
-      "score": 87,
-      "trend": "uptrend",
-      "rsi14": 63,
-      "beta": 1.86,
-      "expectedMove1w": {
-        "pct": 9.16,
-        "up": 212.64,
-        "down": 176.96
-      },
-      "expectedMove1m": {
-        "pct": 18.77,
-        "up": 231.36,
-        "down": 158.24
-      },
-      "marketCap": 469370000000
-    },
-    {
-      "symbol": "NET",
-      "name": "Cloudflare",
-      "nameZh": "Cloudflare",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 366.05,
-      "changePct": 5.03,
-      "score": 87,
-      "trend": "uptrend",
-      "rsi14": 59.2,
-      "beta": 1.61,
-      "expectedMove1w": {
-        "pct": 13.79,
-        "up": 416.54,
-        "down": 315.56
-      },
-      "expectedMove1m": {
-        "pct": 28.27,
-        "up": 469.53,
-        "down": 262.57
-      },
-      "marketCap": 131189000000
+      "marketCap": 1850000000000
     },
     {
       "symbol": "V",
@@ -218,119 +170,71 @@
       "nameZh": "Visa",
       "sector": "Financials",
       "sectorZh": "金融",
-      "price": 423.64,
-      "changePct": 1.12,
-      "score": 82,
+      "price": 428.21,
+      "changePct": 1.08,
+      "score": 87,
       "trend": "uptrend",
-      "rsi14": 50.8,
+      "rsi14": 54.3,
       "beta": 0.34,
       "expectedMove1w": {
-        "pct": 3.29,
-        "up": 437.58,
-        "down": 409.7
+        "pct": 2.83,
+        "up": 440.33,
+        "down": 416.09
       },
       "expectedMove1m": {
-        "pct": 6.74,
-        "up": 452.2,
-        "down": 395.08
+        "pct": 5.8,
+        "up": 453.05,
+        "down": 403.37
       },
-      "marketCap": 784957000000
+      "marketCap": 793424000000
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "nameZh": "博通",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "nameZh": "帕兰提尔",
       "sector": "Information Technology",
       "sectorZh": "信息科技",
-      "price": 389.05,
-      "changePct": 7.87,
-      "score": 81,
+      "price": 204.26,
+      "changePct": 4.86,
+      "score": 87,
       "trend": "uptrend",
-      "rsi14": 67,
-      "beta": 1.97,
+      "rsi14": 67.6,
+      "beta": 1.85,
       "expectedMove1w": {
-        "pct": 11.07,
-        "up": 432.13,
-        "down": 345.97
+        "pct": 9.19,
+        "up": 223.02,
+        "down": 185.5
       },
       "expectedMove1m": {
-        "pct": 22.69,
-        "up": 477.34,
-        "down": 300.76
+        "pct": 18.83,
+        "up": 242.72,
+        "down": 165.8
       },
-      "marketCap": 1857000000000
+      "marketCap": 492164000000
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "nameZh": "美光科技",
+      "symbol": "NET",
+      "name": "Cloudflare",
+      "nameZh": "Cloudflare",
       "sector": "Information Technology",
       "sectorZh": "信息科技",
-      "price": 859.81,
-      "changePct": 7.24,
-      "score": 81,
+      "price": 374.83,
+      "changePct": 2.4,
+      "score": 87,
       "trend": "uptrend",
-      "rsi14": 60.2,
-      "beta": 3.34,
+      "rsi14": 60.9,
+      "beta": 1.6,
       "expectedMove1w": {
-        "pct": 17.68,
-        "up": 1011.79,
-        "down": 707.83
+        "pct": 13.81,
+        "up": 426.6,
+        "down": 323.06
       },
       "expectedMove1m": {
-        "pct": 36.23,
-        "up": 1171.28,
-        "down": 548.34
+        "pct": 28.3,
+        "up": 480.92,
+        "down": 268.74
       },
-      "marketCap": 1101000000000
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "nameZh": "超威半导体",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 507.18,
-      "changePct": 11.6,
-      "score": 81,
-      "trend": "uptrend",
-      "rsi14": 56.9,
-      "beta": 3.29,
-      "expectedMove1w": {
-        "pct": 15.61,
-        "up": 586.36,
-        "down": 428
-      },
-      "expectedMove1m": {
-        "pct": 31.99,
-        "up": 669.44,
-        "down": 344.92
-      },
-      "marketCap": 831819000000
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "nameZh": "CrowdStrike",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 241.1,
-      "changePct": 2.54,
-      "score": 81,
-      "trend": "uptrend",
-      "rsi14": 51.7,
-      "beta": 1.22,
-      "expectedMove1w": {
-        "pct": 11.86,
-        "up": 269.69,
-        "down": 212.51
-      },
-      "expectedMove1m": {
-        "pct": 24.3,
-        "up": 299.68,
-        "down": 182.52
-      },
-      "marketCap": 248477000000
+      "marketCap": 134336000000
     },
     {
       "symbol": "MA",
@@ -338,479 +242,47 @@
       "nameZh": "万事达",
       "sector": "Financials",
       "sectorZh": "金融",
-      "price": 645.77,
-      "changePct": 0.49,
-      "score": 70,
+      "price": 654.8,
+      "changePct": 1.4,
+      "score": 82,
       "trend": "uptrend",
-      "rsi14": 46.2,
+      "rsi14": 51.3,
       "beta": 0.3,
       "expectedMove1w": {
-        "pct": 3,
-        "up": 665.16,
-        "down": 626.38
+        "pct": 2.72,
+        "up": 672.62,
+        "down": 636.98
       },
       "expectedMove1m": {
-        "pct": 6.15,
-        "up": 685.5,
-        "down": 606.04
+        "pct": 5.58,
+        "up": 691.32,
+        "down": 618.28
       },
-      "marketCap": 562579000000
+      "marketCap": 570446000000
     },
     {
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "nameZh": "甲骨文",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "nameZh": "博通",
       "sector": "Information Technology",
       "sectorZh": "信息科技",
-      "price": 120.01,
-      "changePct": 6.75,
-      "score": 69,
-      "trend": "downtrend",
-      "rsi14": 59,
-      "beta": 2.21,
+      "price": 391.05,
+      "changePct": 0.51,
+      "score": 81,
+      "trend": "uptrend",
+      "rsi14": 67.5,
+      "beta": 1.95,
       "expectedMove1w": {
-        "pct": 12.12,
-        "up": 134.56,
-        "down": 105.46
+        "pct": 10.99,
+        "up": 434.03,
+        "down": 348.07
       },
       "expectedMove1m": {
-        "pct": 24.85,
-        "up": 149.83,
-        "down": 90.19
+        "pct": 22.52,
+        "up": 479.12,
+        "down": 302.98
       },
-      "marketCap": 376765000000
-    },
-    {
-      "symbol": "PDD",
-      "name": "PDD Holdings",
-      "nameZh": "拼多多",
-      "sector": "Consumer Discretionary",
-      "sectorZh": "可选消费",
-      "price": 86.29,
-      "changePct": -0.28,
-      "score": 64,
-      "trend": "downtrend",
-      "rsi14": 51.7,
-      "beta": 0.48,
-      "expectedMove1w": {
-        "pct": 7.67,
-        "up": 92.91,
-        "down": 79.67
-      },
-      "expectedMove1m": {
-        "pct": 15.71,
-        "up": 99.85,
-        "down": 72.73
-      },
-      "marketCap": 122825000000
-    },
-    {
-      "symbol": "AAPL",
-      "name": "Apple",
-      "nameZh": "苹果",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 328.73,
-      "changePct": 0.66,
-      "score": 62,
-      "trend": "pullback",
-      "rsi14": 35.2,
-      "beta": 0.57,
-      "expectedMove1w": {
-        "pct": 2.89,
-        "up": 338.23,
-        "down": 319.23
-      },
-      "expectedMove1m": {
-        "pct": 5.92,
-        "up": 348.2,
-        "down": 309.26
-      },
-      "marketCap": 4777000000000
-    },
-    {
-      "symbol": "COST",
-      "name": "Costco",
-      "nameZh": "好市多",
-      "sector": "Consumer Staples",
-      "sectorZh": "必选消费",
-      "price": 1019.7,
-      "changePct": 0.61,
-      "score": 62,
-      "trend": "pullback",
-      "rsi14": 39.3,
-      "beta": -0.11,
-      "expectedMove1w": {
-        "pct": 2.57,
-        "up": 1045.95,
-        "down": 993.45
-      },
-      "expectedMove1m": {
-        "pct": 5.28,
-        "up": 1073.5,
-        "down": 965.9
-      },
-      "marketCap": 452544000000
-    },
-    {
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "nameZh": "阿斯麦",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 1396.2,
-      "changePct": 5.02,
-      "score": 61,
-      "trend": "downtrend",
-      "rsi14": 52.5,
-      "beta": 2.15,
-      "expectedMove1w": {
-        "pct": 8.83,
-        "up": 1519.54,
-        "down": 1272.86
-      },
-      "expectedMove1m": {
-        "pct": 18.1,
-        "up": 1648.97,
-        "down": 1143.43
-      },
-      "marketCap": 541932000000
-    },
-    {
-      "symbol": "QQQ",
-      "name": "Invesco QQQ Trust",
-      "nameZh": "纳指100 ETF",
-      "sector": "Broad Market",
-      "sectorZh": "大盘指数",
-      "price": 667.39,
-      "changePct": 4.45,
-      "score": 61,
-      "trend": "downtrend",
-      "rsi14": 53.3,
-      "beta": 1.45,
-      "expectedMove1w": {
-        "pct": 6.29,
-        "up": 709.35,
-        "down": 625.43
-      },
-      "expectedMove1m": {
-        "pct": 12.88,
-        "up": 753.38,
-        "down": 581.4
-      },
-      "marketCap": 317210000000
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "nameZh": "安谋科技",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 192.6,
-      "changePct": 12.77,
-      "score": 61,
-      "trend": "downtrend",
-      "rsi14": 56.9,
-      "beta": 3.56,
-      "expectedMove1w": {
-        "pct": 16.75,
-        "up": 224.86,
-        "down": 160.34
-      },
-      "expectedMove1m": {
-        "pct": 34.32,
-        "up": 258.7,
-        "down": 126.5
-      },
-      "marketCap": 206082000000
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "nameZh": "高通",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 168.01,
-      "changePct": 6.87,
-      "score": 61,
-      "trend": "downtrend",
-      "rsi14": 53.5,
-      "beta": 2.13,
-      "expectedMove1w": {
-        "pct": 10.69,
-        "up": 185.97,
-        "down": 150.05
-      },
-      "expectedMove1m": {
-        "pct": 21.91,
-        "up": 204.82,
-        "down": 131.2
-      },
-      "marketCap": 179771000000
-    },
-    {
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "nameZh": "Snowflake",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 285.05,
-      "changePct": 1.5,
-      "score": 61,
-      "trend": "pullback",
-      "rsi14": 49.2,
-      "beta": 1.38,
-      "expectedMove1w": {
-        "pct": 8.76,
-        "up": 310.02,
-        "down": 260.08
-      },
-      "expectedMove1m": {
-        "pct": 17.95,
-        "up": 336.22,
-        "down": 233.88
-      },
-      "marketCap": 101535000000
-    },
-    {
-      "symbol": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "nameZh": "半导体芯片 ETF",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 468.28,
-      "changePct": 8.33,
-      "score": 61,
-      "trend": "downtrend",
-      "rsi14": 53.4,
-      "beta": 2.54,
-      "expectedMove1w": {
-        "pct": 13.01,
-        "up": 529.19,
-        "down": 407.37
-      },
-      "expectedMove1m": {
-        "pct": 26.66,
-        "up": 593.12,
-        "down": 343.44
-      },
-      "marketCap": null
-    },
-    {
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "nameZh": "礼来",
-      "sector": "Health Care",
-      "sectorZh": "医疗保健",
-      "price": 1325,
-      "changePct": -0.46,
-      "score": 56,
-      "trend": "pullback",
-      "rsi14": 39.7,
-      "beta": 0.28,
-      "expectedMove1w": {
-        "pct": 3.43,
-        "up": 1370.47,
-        "down": 1279.53
-      },
-      "expectedMove1m": {
-        "pct": 7.03,
-        "up": 1418.18,
-        "down": 1231.82
-      },
-      "marketCap": 1246000000000
-    },
-    {
-      "symbol": "WMT",
-      "name": "Walmart",
-      "nameZh": "沃尔玛",
-      "sector": "Consumer Staples",
-      "sectorZh": "必选消费",
-      "price": 120.12,
-      "changePct": 0.58,
-      "score": 56,
-      "trend": "pullback",
-      "rsi14": 36.4,
-      "beta": 0.03,
-      "expectedMove1w": {
-        "pct": 2.71,
-        "up": 123.37,
-        "down": 116.87
-      },
-      "expectedMove1m": {
-        "pct": 5.55,
-        "up": 126.78,
-        "down": 113.46
-      },
-      "marketCap": 951167000000
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "nameZh": "台积电",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 357.07,
-      "changePct": 7.1,
-      "score": 49,
-      "trend": "downtrend",
-      "rsi14": 50,
-      "beta": 2.32,
-      "expectedMove1w": {
-        "pct": 11.5,
-        "up": 398.15,
-        "down": 315.99
-      },
-      "expectedMove1m": {
-        "pct": 23.58,
-        "up": 441.25,
-        "down": 272.89
-      },
-      "marketCap": 1852000000000
-    },
-    {
-      "symbol": "SPY",
-      "name": "SPDR S&P 500 ETF",
-      "nameZh": "标普500 ETF",
-      "sector": "Broad Market",
-      "sectorZh": "大盘指数",
-      "price": 719.14,
-      "changePct": 3.3,
-      "score": 49,
-      "trend": "downtrend",
-      "rsi14": 48,
-      "beta": 1,
-      "expectedMove1w": {
-        "pct": 4.28,
-        "up": 749.94,
-        "down": 688.34
-      },
-      "expectedMove1m": {
-        "pct": 8.78,
-        "up": 782.26,
-        "down": 656.02
-      },
-      "marketCap": 632902000000
-    },
-    {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group",
-      "nameZh": "联合健康",
-      "sector": "Health Care",
-      "sectorZh": "医疗保健",
-      "price": 349.16,
-      "changePct": 3.03,
-      "score": 49,
-      "trend": "downtrend",
-      "rsi14": 43.2,
-      "beta": 0.33,
-      "expectedMove1w": {
-        "pct": 4.77,
-        "up": 365.82,
-        "down": 332.5
-      },
-      "expectedMove1m": {
-        "pct": 9.78,
-        "up": 383.29,
-        "down": 315.03
-      },
-      "marketCap": 312855000000
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "nameZh": "英特尔",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 58.59,
-      "changePct": 9.21,
-      "score": 49,
-      "trend": "downtrend",
-      "rsi14": 48.4,
-      "beta": 3.12,
-      "expectedMove1w": {
-        "pct": 14.1,
-        "up": 66.85,
-        "down": 50.33
-      },
-      "expectedMove1m": {
-        "pct": 28.9,
-        "up": 75.52,
-        "down": 41.66
-      },
-      "marketCap": 311406000000
-    },
-    {
-      "symbol": "NVO",
-      "name": "Novo Nordisk",
-      "nameZh": "诺和诺德",
-      "sector": "Health Care",
-      "sectorZh": "医疗保健",
-      "price": 40.21,
-      "changePct": 1.51,
-      "score": 46,
-      "trend": "downtrend",
-      "rsi14": 48.8,
-      "beta": 0.84,
-      "expectedMove1w": {
-        "pct": 3.89,
-        "up": 41.77,
-        "down": 38.65
-      },
-      "expectedMove1m": {
-        "pct": 7.98,
-        "up": 43.42,
-        "down": 37
-      },
-      "marketCap": 136317000000
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "nameZh": "英伟达",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 137.77,
-      "changePct": 11.75,
-      "score": 44,
-      "trend": "downtrend",
-      "rsi14": 43.8,
-      "beta": 2.5,
-      "expectedMove1w": {
-        "pct": 18.88,
-        "up": 163.78,
-        "down": 111.76
-      },
-      "expectedMove1m": {
-        "pct": 38.7,
-        "up": 191.08,
-        "down": 84.46
-      },
-      "marketCap": 3306000000000
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "nameZh": "微软",
-      "sector": "Information Technology",
-      "sectorZh": "信息科技",
-      "price": 439.2,
-      "changePct": 4,
-      "score": 44,
-      "trend": "downtrend",
-      "rsi14": 37.1,
-      "beta": 0.96,
-      "expectedMove1w": {
-        "pct": 5.25,
-        "up": 462.27,
-        "down": 416.13
-      },
-      "expectedMove1m": {
-        "pct": 10.76,
-        "up": 486.48,
-        "down": 391.92
-      },
-      "marketCap": 3262000000000
+      "marketCap": 1871000000000
     },
     {
       "symbol": "TSLA",
@@ -818,23 +290,551 @@
       "nameZh": "特斯拉",
       "sector": "Consumer Discretionary",
       "sectorZh": "可选消费",
-      "price": 376.03,
-      "changePct": 3.43,
-      "score": 44,
-      "trend": "downtrend",
-      "rsi14": 49.4,
+      "price": 393.33,
+      "changePct": 4.6,
+      "score": 81,
+      "trend": "uptrend",
+      "rsi14": 55.3,
       "beta": 2,
       "expectedMove1w": {
-        "pct": 10.39,
-        "up": 415.11,
-        "down": 336.95
+        "pct": 10.56,
+        "up": 434.86,
+        "down": 351.8
       },
       "expectedMove1m": {
-        "pct": 21.3,
-        "up": 456.12,
-        "down": 295.94
+        "pct": 21.64,
+        "up": 478.44,
+        "down": 308.22
       },
-      "marketCap": 1486000000000
+      "marketCap": 1555000000000
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "nameZh": "美光科技",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 806.37,
+      "changePct": -6.22,
+      "score": 81,
+      "trend": "uptrend",
+      "rsi14": 54.7,
+      "beta": 3.29,
+      "expectedMove1w": {
+        "pct": 18,
+        "up": 951.54,
+        "down": 661.2
+      },
+      "expectedMove1m": {
+        "pct": 36.89,
+        "up": 1103.87,
+        "down": 508.87
+      },
+      "marketCap": 1033000000000
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "nameZh": "超威半导体",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 512.84,
+      "changePct": 1.12,
+      "score": 81,
+      "trend": "uptrend",
+      "rsi14": 57.6,
+      "beta": 3.27,
+      "expectedMove1w": {
+        "pct": 15.07,
+        "up": 590.1,
+        "down": 435.58
+      },
+      "expectedMove1m": {
+        "pct": 30.88,
+        "up": 671.18,
+        "down": 354.5
+      },
+      "marketCap": 841102000000
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "nameZh": "CrowdStrike",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 255.14,
+      "changePct": 5.82,
+      "score": 81,
+      "trend": "uptrend",
+      "rsi14": 57.2,
+      "beta": 1.22,
+      "expectedMove1w": {
+        "pct": 12.12,
+        "up": 286.06,
+        "down": 224.22
+      },
+      "expectedMove1m": {
+        "pct": 24.84,
+        "up": 318.51,
+        "down": 191.77
+      },
+      "marketCap": 262947000000
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "nameZh": "Snowflake",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 294.88,
+      "changePct": 3.45,
+      "score": 73,
+      "trend": "pullback",
+      "rsi14": 53.2,
+      "beta": 1.38,
+      "expectedMove1w": {
+        "pct": 8.62,
+        "up": 320.31,
+        "down": 269.45
+      },
+      "expectedMove1m": {
+        "pct": 17.67,
+        "up": 347,
+        "down": 242.76
+      },
+      "marketCap": 105036000000
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco",
+      "nameZh": "好市多",
+      "sector": "Consumer Staples",
+      "sectorZh": "必选消费",
+      "price": 1041.02,
+      "changePct": 2.09,
+      "score": 70,
+      "trend": "uptrend",
+      "rsi14": 47.4,
+      "beta": -0.1,
+      "expectedMove1w": {
+        "pct": 2.82,
+        "up": 1070.36,
+        "down": 1011.68
+      },
+      "expectedMove1m": {
+        "pct": 5.78,
+        "up": 1101.14,
+        "down": 980.9
+      },
+      "marketCap": 461977000000
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "nameZh": "甲骨文",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 120.46,
+      "changePct": 0.37,
+      "score": 69,
+      "trend": "downtrend",
+      "rsi14": 59.3,
+      "beta": 2.19,
+      "expectedMove1w": {
+        "pct": 12,
+        "up": 134.92,
+        "down": 106
+      },
+      "expectedMove1m": {
+        "pct": 24.6,
+        "up": 150.1,
+        "down": 90.82
+      },
+      "marketCap": 378178000000
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "nameZh": "安谋科技",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 195.25,
+      "changePct": 1.38,
+      "score": 69,
+      "trend": "downtrend",
+      "rsi14": 57.8,
+      "beta": 3.54,
+      "expectedMove1w": {
+        "pct": 16.66,
+        "up": 227.78,
+        "down": 162.72
+      },
+      "expectedMove1m": {
+        "pct": 34.14,
+        "up": 261.91,
+        "down": 128.59
+      },
+      "marketCap": 208918000000
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "nameZh": "高通",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 168.85,
+      "changePct": 0.5,
+      "score": 69,
+      "trend": "downtrend",
+      "rsi14": 54,
+      "beta": 2.12,
+      "expectedMove1w": {
+        "pct": 10.68,
+        "up": 186.88,
+        "down": 150.82
+      },
+      "expectedMove1m": {
+        "pct": 21.88,
+        "up": 205.79,
+        "down": 131.91
+      },
+      "marketCap": 180670000000
+    },
+    {
+      "symbol": "PDD",
+      "name": "PDD Holdings",
+      "nameZh": "拼多多",
+      "sector": "Consumer Discretionary",
+      "sectorZh": "可选消费",
+      "price": 87.51,
+      "changePct": 1.41,
+      "score": 69,
+      "trend": "downtrend",
+      "rsi14": 54.2,
+      "beta": 0.47,
+      "expectedMove1w": {
+        "pct": 5.65,
+        "up": 92.46,
+        "down": 82.56
+      },
+      "expectedMove1m": {
+        "pct": 11.58,
+        "up": 97.64,
+        "down": 77.38
+      },
+      "marketCap": 124561000000
+    },
+    {
+      "symbol": "SPY",
+      "name": "SPDR S&P 500 ETF",
+      "nameZh": "标普500 ETF",
+      "sector": "Broad Market",
+      "sectorZh": "大盘指数",
+      "price": 727.39,
+      "changePct": 1.15,
+      "score": 67,
+      "trend": "downtrend",
+      "rsi14": 51.5,
+      "beta": 1,
+      "expectedMove1w": {
+        "pct": 4.2,
+        "up": 757.95,
+        "down": 696.83
+      },
+      "expectedMove1m": {
+        "pct": 8.61,
+        "up": 790.02,
+        "down": 664.76
+      },
+      "marketCap": 640162000000
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "nameZh": "苹果",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 337.76,
+      "changePct": 2.75,
+      "score": 62,
+      "trend": "pullback",
+      "rsi14": 45.4,
+      "beta": 0.57,
+      "expectedMove1w": {
+        "pct": 3.25,
+        "up": 348.73,
+        "down": 326.79
+      },
+      "expectedMove1m": {
+        "pct": 6.66,
+        "up": 360.25,
+        "down": 315.27
+      },
+      "marketCap": 4908000000000
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart",
+      "nameZh": "沃尔玛",
+      "sector": "Consumer Staples",
+      "sectorZh": "必选消费",
+      "price": 121.78,
+      "changePct": 1.38,
+      "score": 62,
+      "trend": "pullback",
+      "rsi14": 42.4,
+      "beta": 0.04,
+      "expectedMove1w": {
+        "pct": 2.8,
+        "up": 125.19,
+        "down": 118.37
+      },
+      "expectedMove1m": {
+        "pct": 5.73,
+        "up": 128.76,
+        "down": 114.8
+      },
+      "marketCap": 964311000000
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "nameZh": "阿斯麦",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 1434.43,
+      "changePct": 2.74,
+      "score": 61,
+      "trend": "downtrend",
+      "rsi14": 55.7,
+      "beta": 2.14,
+      "expectedMove1w": {
+        "pct": 8.8,
+        "up": 1560.65,
+        "down": 1308.21
+      },
+      "expectedMove1m": {
+        "pct": 18.03,
+        "up": 1693.1,
+        "down": 1175.76
+      },
+      "marketCap": 556771000000
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "nameZh": "纳指100 ETF",
+      "sector": "Broad Market",
+      "sectorZh": "大盘指数",
+      "price": 677.9,
+      "changePct": 1.57,
+      "score": 61,
+      "trend": "downtrend",
+      "rsi14": 56.2,
+      "beta": 1.45,
+      "expectedMove1w": {
+        "pct": 6.21,
+        "up": 720,
+        "down": 635.8
+      },
+      "expectedMove1m": {
+        "pct": 12.73,
+        "up": 764.18,
+        "down": 591.62
+      },
+      "marketCap": 322206000000
+    },
+    {
+      "symbol": "SMH",
+      "name": "VanEck Semiconductor ETF",
+      "nameZh": "半导体芯片 ETF",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 470.61,
+      "changePct": 0.5,
+      "score": 61,
+      "trend": "downtrend",
+      "rsi14": 53.8,
+      "beta": 2.52,
+      "expectedMove1w": {
+        "pct": 12.93,
+        "up": 531.45,
+        "down": 409.77
+      },
+      "expectedMove1m": {
+        "pct": 26.49,
+        "up": 595.29,
+        "down": 345.93
+      },
+      "marketCap": null
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "nameZh": "微软",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 452.15,
+      "changePct": 2.95,
+      "score": 56,
+      "trend": "pullback",
+      "rsi14": 43.2,
+      "beta": 0.98,
+      "expectedMove1w": {
+        "pct": 5.51,
+        "up": 477.05,
+        "down": 427.25
+      },
+      "expectedMove1m": {
+        "pct": 11.29,
+        "up": 503.19,
+        "down": 401.11
+      },
+      "marketCap": 3358000000000
+    },
+    {
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "nameZh": "礼来",
+      "sector": "Health Care",
+      "sectorZh": "医疗保健",
+      "price": 1315,
+      "changePct": -0.75,
+      "score": 56,
+      "trend": "pullback",
+      "rsi14": 38,
+      "beta": 0.27,
+      "expectedMove1w": {
+        "pct": 3.27,
+        "up": 1357.94,
+        "down": 1272.06
+      },
+      "expectedMove1m": {
+        "pct": 6.69,
+        "up": 1402.99,
+        "down": 1227.01
+      },
+      "marketCap": 1237000000000
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "nameZh": "英伟达",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 141.22,
+      "changePct": 2.5,
+      "score": 49,
+      "trend": "downtrend",
+      "rsi14": 46.1,
+      "beta": 2.5,
+      "expectedMove1w": {
+        "pct": 18.87,
+        "up": 167.87,
+        "down": 114.57
+      },
+      "expectedMove1m": {
+        "pct": 38.67,
+        "up": 195.84,
+        "down": 86.6
+      },
+      "marketCap": 3389000000000
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "nameZh": "台积电",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 355.06,
+      "changePct": -0.56,
+      "score": 49,
+      "trend": "downtrend",
+      "rsi14": 49.4,
+      "beta": 2.3,
+      "expectedMove1w": {
+        "pct": 11.41,
+        "up": 395.57,
+        "down": 314.55
+      },
+      "expectedMove1m": {
+        "pct": 23.38,
+        "up": 438.08,
+        "down": 272.04
+      },
+      "marketCap": 1842000000000
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "nameZh": "英特尔",
+      "sector": "Information Technology",
+      "sectorZh": "信息科技",
+      "price": 58.8,
+      "changePct": 0.36,
+      "score": 49,
+      "trend": "downtrend",
+      "rsi14": 48.7,
+      "beta": 3.11,
+      "expectedMove1w": {
+        "pct": 14.08,
+        "up": 67.08,
+        "down": 50.52
+      },
+      "expectedMove1m": {
+        "pct": 28.85,
+        "up": 75.77,
+        "down": 41.83
+      },
+      "marketCap": 312522000000
+    },
+    {
+      "symbol": "NIO",
+      "name": "NIO",
+      "nameZh": "蔚来",
+      "sector": "Consumer Discretionary",
+      "sectorZh": "可选消费",
+      "price": 2.67,
+      "changePct": 5.53,
+      "score": 49,
+      "trend": "downtrend",
+      "rsi14": 48.9,
+      "beta": 1.03,
+      "expectedMove1w": {
+        "pct": 10.88,
+        "up": 2.96,
+        "down": 2.38
+      },
+      "expectedMove1m": {
+        "pct": 22.31,
+        "up": 3.27,
+        "down": 2.07
+      },
+      "marketCap": 6614000000
+    },
+    {
+      "symbol": "XOM",
+      "name": "Exxon Mobil",
+      "nameZh": "埃克森美孚",
+      "sector": "Energy",
+      "sectorZh": "能源",
+      "price": 154.31,
+      "changePct": 2.78,
+      "score": 44,
+      "trend": "downtrend",
+      "rsi14": 41.9,
+      "beta": -0.37,
+      "expectedMove1w": {
+        "pct": 4.07,
+        "up": 160.59,
+        "down": 148.03
+      },
+      "expectedMove1m": {
+        "pct": 8.34,
+        "up": 167.18,
+        "down": 141.44
+      },
+      "marketCap": 629465000000
     }
   ],
   "sectors": [
@@ -844,21 +844,10 @@
       "name": "Communication Services",
       "nameZh": "通信服务",
       "style": "growth",
-      "change1m": 5.57,
-      "change3m": 0.28,
-      "relativeStrength1m": 7.39,
-      "rsi14": 57.1
-    },
-    {
-      "etf": "XLRE",
-      "slug": "real-estate",
-      "name": "Real Estate",
-      "nameZh": "房地产 (REITs)",
-      "style": "defensive",
-      "change1m": 1.42,
-      "change3m": 3.95,
-      "relativeStrength1m": 3.24,
-      "rsi14": 56.7
+      "change1m": 7.97,
+      "change3m": -0.66,
+      "relativeStrength1m": 8.35,
+      "rsi14": 62.8
     },
     {
       "etf": "XLK",
@@ -866,10 +855,21 @@
       "name": "Information Technology",
       "nameZh": "信息科技",
       "style": "growth",
-      "change1m": 1.36,
-      "change3m": -12.72,
-      "relativeStrength1m": 3.18,
-      "rsi14": 52.6
+      "change1m": 2.72,
+      "change3m": -13.64,
+      "relativeStrength1m": 3.1,
+      "rsi14": 55
+    },
+    {
+      "etf": "XLRE",
+      "slug": "real-estate",
+      "name": "Real Estate",
+      "nameZh": "房地产 (REITs)",
+      "style": "defensive",
+      "change1m": 1.56,
+      "change3m": 4.02,
+      "relativeStrength1m": 1.94,
+      "rsi14": 57.7
     },
     {
       "etf": "XLI",
@@ -877,10 +877,10 @@
       "name": "Industrials",
       "nameZh": "工业",
       "style": "cyclical",
-      "change1m": -0.67,
-      "change3m": -3.6,
-      "relativeStrength1m": 1.15,
-      "rsi14": 47.2
+      "change1m": 0.8,
+      "change3m": -2.35,
+      "relativeStrength1m": 1.18,
+      "rsi14": 51.1
     },
     {
       "etf": "XLY",
@@ -888,10 +888,10 @@
       "name": "Consumer Discretionary",
       "nameZh": "可选消费",
       "style": "growth",
-      "change1m": -1.49,
-      "change3m": 3.9,
-      "relativeStrength1m": 0.33,
-      "rsi14": 45.8
+      "change1m": -1.28,
+      "change3m": 4.85,
+      "relativeStrength1m": -0.9,
+      "rsi14": 52.4
     },
     {
       "etf": "XLU",
@@ -899,21 +899,10 @@
       "name": "Utilities",
       "nameZh": "公用事业与AI电力",
       "style": "defensive",
-      "change1m": -1.61,
-      "change3m": 3.94,
-      "relativeStrength1m": 0.21,
-      "rsi14": 46.3
-    },
-    {
-      "etf": "XLP",
-      "slug": "consumer-staples",
-      "name": "Consumer Staples",
-      "nameZh": "必选消费",
-      "style": "defensive",
-      "change1m": -3.76,
-      "change3m": 6.3,
-      "relativeStrength1m": -1.94,
-      "rsi14": 39.1
+      "change1m": -1.33,
+      "change3m": 5.68,
+      "relativeStrength1m": -0.95,
+      "rsi14": 48.9
     },
     {
       "etf": "XLV",
@@ -921,32 +910,10 @@
       "name": "Health Care",
       "nameZh": "医疗保健",
       "style": "defensive",
-      "change1m": -4.02,
-      "change3m": 5.59,
-      "relativeStrength1m": -2.2,
-      "rsi14": 42.5
-    },
-    {
-      "etf": "XLB",
-      "slug": "materials",
-      "name": "Materials",
-      "nameZh": "基础原材料",
-      "style": "cyclical",
-      "change1m": -4.66,
-      "change3m": -3.04,
-      "relativeStrength1m": -2.84,
-      "rsi14": 37.8
-    },
-    {
-      "etf": "XLF",
-      "slug": "financials",
-      "name": "Financials",
-      "nameZh": "金融",
-      "style": "cyclical",
-      "change1m": -4.94,
-      "change3m": -2.88,
-      "relativeStrength1m": -3.12,
-      "rsi14": 41.2
+      "change1m": -1.73,
+      "change3m": 5.34,
+      "relativeStrength1m": -1.35,
+      "rsi14": 43.1
     },
     {
       "etf": "XLE",
@@ -954,10 +921,43 @@
       "name": "Energy",
       "nameZh": "能源",
       "style": "cyclical",
-      "change1m": -7.37,
-      "change3m": -8.74,
-      "relativeStrength1m": -5.55,
-      "rsi14": 37.7
+      "change1m": -2.02,
+      "change3m": -3.86,
+      "relativeStrength1m": -1.64,
+      "rsi14": 44.5
+    },
+    {
+      "etf": "XLP",
+      "slug": "consumer-staples",
+      "name": "Consumer Staples",
+      "nameZh": "必选消费",
+      "style": "defensive",
+      "change1m": -2.24,
+      "change3m": 8.81,
+      "relativeStrength1m": -1.86,
+      "rsi14": 45.8
+    },
+    {
+      "etf": "XLF",
+      "slug": "financials",
+      "name": "Financials",
+      "nameZh": "金融",
+      "style": "cyclical",
+      "change1m": -2.68,
+      "change3m": -1.77,
+      "relativeStrength1m": -2.3,
+      "rsi14": 45.9
+    },
+    {
+      "etf": "XLB",
+      "slug": "materials",
+      "name": "Materials",
+      "nameZh": "基础原材料",
+      "style": "cyclical",
+      "change1m": -2.97,
+      "change3m": -1.51,
+      "relativeStrength1m": -2.59,
+      "rsi14": 41.3
     }
   ],
   "rules": [
