@@ -1,6 +1,16 @@
 {
   "briefings": [
     {
+      "date": "2026-12-23",
+      "title": "每日宏观简报 · 2026-12-23",
+      "summary": "宏观信号分化，仓位宜均衡而非追逐风险。净流动性 $5.77T，10Y 5.01%，VIX 17.35，恐惧贪婪 44。",
+      "titleEn": "Daily Macro Briefing · 2026-12-23",
+      "summaryEn": "Mixed macro signals argue for balance over risk-chasing. Net liquidity $5.77T, 10Y 5.01%, VIX 17.35, Fear & Greed 44.",
+      "headline": "宏观信号分化，仓位宜均衡而非追逐风险",
+      "headlineEn": "Mixed macro signals argue for balance over risk-chasing",
+      "regime": "neutral"
+    },
+    {
       "date": "2026-12-22",
       "title": "每日宏观简报 · 2026-12-22",
       "summary": "宏观信号分化，仓位宜均衡而非追逐风险。净流动性 $5.77T，10Y 5.01%，VIX 17.00，恐惧贪婪 40。",
