@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:46:51.619Z",
+  "lastUpdated": "2026-12-26T02:34:27.713Z",
   "marquee": [
     {
       "symbol": ".SPX",
@@ -84,10 +84,10 @@
       "label": "Bitcoin BTC",
       "labelZh": "比特币 BTC",
       "format": "usd0",
-      "price": 49536.91,
-      "change": 2620.54,
-      "changePct": 5.59,
-      "asOf": "2026-12-24"
+      "price": 50023.5,
+      "change": 1444.7,
+      "changePct": 2.97,
+      "asOf": "2026-12-25"
     }
   ],
   "quotes": {
@@ -101,18 +101,18 @@
       "volume": 109574667,
       "marketCap": "3.404T",
       "pe": 15.24,
-      "forwardPe": 9.82,
+      "forwardPe": 9.8,
       "eps": 9.31,
-      "forwardEps": 14.44,
-      "beta": 2.39,
+      "forwardEps": 14.47,
+      "beta": 2.38,
       "dividendYield": 0.71,
       "yearHigh": 243.37,
       "yearLow": 118.25,
       "yearHighDate": "10/06/26",
       "yearLowDate": "12/16/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -127,15 +127,15 @@
       "forwardPe": 37.13,
       "eps": 8.97,
       "forwardEps": 9.31,
-      "beta": 1.07,
+      "beta": 1.06,
       "dividendYield": 0.31,
       "yearHigh": 360.83,
       "yearLow": 243.42,
       "yearHighDate": "11/13/26",
       "yearLowDate": "01/20/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "MSFT": {
       "symbol": "MSFT",
@@ -150,15 +150,15 @@
       "forwardPe": 22.48,
       "eps": 19.15,
       "forwardEps": 20.76,
-      "beta": 1.07,
+      "beta": 1.06,
       "dividendYield": 0.84,
       "yearHigh": 559.15,
       "yearLow": 349.2,
       "yearHighDate": "11/04/26",
       "yearLowDate": "06/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "GOOGL": {
       "symbol": "GOOGL",
@@ -180,8 +180,8 @@
       "yearHighDate": "05/18/26",
       "yearLowDate": "12/16/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -203,8 +203,8 @@
       "yearHighDate": "08/03/26",
       "yearLowDate": "02/17/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "META": {
       "symbol": "META",
@@ -219,15 +219,15 @@
       "forwardPe": 23.21,
       "eps": 25.46,
       "forwardEps": 31.75,
-      "beta": 1.26,
+      "beta": 1.27,
       "dividendYield": 0.28,
       "yearHigh": 779.82,
       "yearLow": 520.26,
       "yearHighDate": "09/24/26",
       "yearLowDate": "03/27/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -249,8 +249,8 @@
       "yearHighDate": "12/24/25",
       "yearLowDate": "07/29/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "SPY": {
       "symbol": "SPY",
@@ -272,8 +272,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE Arca",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -295,8 +295,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:15:00.000-0500",
-      "lastTime": "1:15 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "IWM": {
       "symbol": "IWM",
@@ -318,8 +318,8 @@
       "yearHighDate": "08/14/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE Arca",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "SMH": {
       "symbol": "SMH",
@@ -341,8 +341,8 @@
       "yearHighDate": "06/22/26",
       "yearLowDate": "03/30/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:15:00.000-0500",
-      "lastTime": "1:15 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "TLT": {
       "symbol": "TLT",
@@ -364,8 +364,8 @@
       "yearHighDate": "02/27/26",
       "yearLowDate": "10/07/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:15:00.000-0500",
-      "lastTime": "1:15 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "TSM": {
       "symbol": "TSM",
@@ -380,15 +380,15 @@
       "forwardPe": 15.59,
       "eps": 15.42,
       "forwardEps": 22.33,
-      "beta": 1.49,
+      "beta": 1.48,
       "dividendYield": 1.28,
       "yearHigh": 487.47,
       "yearLow": 296.23,
       "yearHighDate": "10/05/26",
       "yearLowDate": "12/24/25",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "AVGO": {
       "symbol": "AVGO",
@@ -403,15 +403,15 @@
       "forwardPe": 20.22,
       "eps": 9.31,
       "forwardEps": 19.7,
-      "beta": 1.46,
+      "beta": 1.47,
       "dividendYield": 0.72,
       "yearHigh": 495,
       "yearLow": 278,
       "yearHighDate": "06/03/26",
       "yearLowDate": "11/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "ASML": {
       "symbol": "ASML",
@@ -433,8 +433,8 @@
       "yearHighDate": "06/30/26",
       "yearLowDate": "12/24/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "AMD": {
       "symbol": "AMD",
@@ -449,15 +449,15 @@
       "forwardPe": 32.01,
       "eps": 4.67,
       "forwardEps": 15.03,
-      "beta": 2.63,
+      "beta": 2.64,
       "dividendYield": null,
       "yearHigh": 658.52,
       "yearLow": 188.22,
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/03/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "QCOM": {
       "symbol": "QCOM",
@@ -479,8 +479,8 @@
       "yearHighDate": "05/29/26",
       "yearLowDate": "04/07/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "ARM": {
       "symbol": "ARM",
@@ -502,8 +502,8 @@
       "yearHighDate": "06/18/26",
       "yearLowDate": "02/05/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "MU": {
       "symbol": "MU",
@@ -525,8 +525,8 @@
       "yearHighDate": "06/25/26",
       "yearLowDate": "12/24/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "INTC": {
       "symbol": "INTC",
@@ -541,15 +541,15 @@
       "forwardPe": 41.87,
       "eps": -2.39,
       "forwardEps": 1.36,
-      "beta": 2.46,
+      "beta": 2.45,
       "dividendYield": null,
       "yearHigh": 142.35,
       "yearLow": 34.95,
       "yearHighDate": "06/30/26",
       "yearLowDate": "12/24/25",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "PLTR": {
       "symbol": "PLTR",
@@ -564,15 +564,15 @@
       "forwardPe": 90.74,
       "eps": 1.43,
       "forwardEps": 2.29,
-      "beta": 1.7,
+      "beta": 1.71,
       "dividendYield": null,
       "yearHigh": 212.94,
       "yearLow": 106.37,
       "yearHighDate": "10/12/26",
       "yearLowDate": "06/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "ORCL": {
       "symbol": "ORCL",
@@ -586,16 +586,16 @@
       "pe": 20.53,
       "forwardPe": 13.27,
       "eps": 5.85,
-      "forwardEps": 9.05,
-      "beta": 1.84,
+      "forwardEps": 9.04,
+      "beta": 1.85,
       "dividendYield": 1.67,
       "yearHigh": 250.25,
       "yearLow": 92.27,
       "yearHighDate": "06/01/26",
       "yearLowDate": "12/07/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "CRM": {
       "symbol": "CRM",
@@ -610,15 +610,15 @@
       "forwardPe": 10.27,
       "eps": 11.26,
       "forwardEps": 15.26,
-      "beta": 1.32,
+      "beta": 1.31,
       "dividendYield": 1.12,
       "yearHigh": 269.11,
       "yearLow": 146.32,
       "yearHighDate": "12/29/25",
       "yearLowDate": "06/22/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "ADBE": {
       "symbol": "ADBE",
@@ -640,8 +640,8 @@
       "yearHighDate": "12/29/25",
       "yearLowDate": "06/18/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "NOW": {
       "symbol": "NOW",
@@ -663,8 +663,8 @@
       "yearHighDate": "10/23/26",
       "yearLowDate": "12/16/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "SNOW": {
       "symbol": "SNOW",
@@ -686,8 +686,8 @@
       "yearHighDate": "09/03/26",
       "yearLowDate": "04/10/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "CRWD": {
       "symbol": "CRWD",
@@ -709,8 +709,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "02/23/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "NET": {
       "symbol": "NET",
@@ -725,15 +725,15 @@
       "forwardPe": 214.67,
       "eps": -0.68,
       "forwardEps": 1.85,
-      "beta": 1.4,
+      "beta": 1.41,
       "dividendYield": null,
       "yearHigh": 400.31,
       "yearLow": 158.83,
       "yearHighDate": "12/24/26",
       "yearLowDate": "02/23/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "JPM": {
       "symbol": "JPM",
@@ -755,8 +755,8 @@
       "yearHighDate": "08/13/26",
       "yearLowDate": "03/12/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "V": {
       "symbol": "V",
@@ -771,15 +771,15 @@
       "forwardPe": 29.81,
       "eps": 12.32,
       "forwardEps": 15.01,
-      "beta": 0.74,
+      "beta": 0.75,
       "dividendYield": 0.7,
       "yearHigh": 447.54,
       "yearLow": 293.89,
       "yearHighDate": "12/24/26",
       "yearLowDate": "04/01/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "MA": {
       "symbol": "MA",
@@ -801,8 +801,8 @@
       "yearHighDate": "12/24/26",
       "yearLowDate": "06/03/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "BAC": {
       "symbol": "BAC",
@@ -824,8 +824,8 @@
       "yearHighDate": "08/17/26",
       "yearLowDate": "12/16/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "GS": {
       "symbol": "GS",
@@ -847,8 +847,8 @@
       "yearHighDate": "07/15/26",
       "yearLowDate": "12/15/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "COIN": {
       "symbol": "COIN",
@@ -863,15 +863,15 @@
       "forwardPe": 106.62,
       "eps": -2.84,
       "forwardEps": 0.95,
-      "beta": 3.51,
+      "beta": 3.5,
       "dividendYield": null,
       "yearHigh": 263.07,
       "yearLow": 84.7,
       "yearHighDate": "01/14/26",
       "yearLowDate": "12/16/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "LLY": {
       "symbol": "LLY",
@@ -893,8 +893,8 @@
       "yearHighDate": "11/16/26",
       "yearLowDate": "04/29/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "NVO": {
       "symbol": "NVO",
@@ -909,15 +909,15 @@
       "forwardPe": 12.23,
       "eps": 3.86,
       "forwardEps": 3.24,
-      "beta": 0.69,
+      "beta": 0.68,
       "dividendYield": 4.54,
       "yearHigh": 64.16,
       "yearLow": 35.12,
       "yearHighDate": "01/23/26",
       "yearLowDate": "03/30/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "UNH": {
       "symbol": "UNH",
@@ -932,15 +932,15 @@
       "forwardPe": 15.23,
       "eps": 17.52,
       "forwardEps": 23.01,
-      "beta": 0.53,
+      "beta": 0.52,
       "dividendYield": 2.65,
       "yearHigh": 461.62,
       "yearLow": 255.97,
       "yearHighDate": "07/16/26",
       "yearLowDate": "03/27/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "WMT": {
       "symbol": "WMT",
@@ -962,8 +962,8 @@
       "yearHighDate": "05/19/26",
       "yearLowDate": "08/21/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "COST": {
       "symbol": "COST",
@@ -985,8 +985,8 @@
       "yearHighDate": "12/04/26",
       "yearLowDate": "01/02/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "CAT": {
       "symbol": "CAT",
@@ -1008,8 +1008,8 @@
       "yearHighDate": "06/30/26",
       "yearLowDate": "11/20/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "XOM": {
       "symbol": "XOM",
@@ -1024,15 +1024,15 @@
       "forwardPe": 11.51,
       "eps": 9.75,
       "forwardEps": 13.92,
-      "beta": 0.2,
+      "beta": 0.19,
       "dividendYield": 2.67,
       "yearHigh": 188.5,
       "yearLow": 118.27,
       "yearHighDate": "10/30/26",
       "yearLowDate": "01/07/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "BABA": {
       "symbol": "BABA",
@@ -1054,8 +1054,8 @@
       "yearHighDate": "01/22/26",
       "yearLowDate": "11/20/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "PDD": {
       "symbol": "PDD",
@@ -1077,8 +1077,8 @@
       "yearHighDate": "01/06/26",
       "yearLowDate": "06/26/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "JD": {
       "symbol": "JD",
@@ -1100,8 +1100,8 @@
       "yearHighDate": "05/13/26",
       "yearLowDate": "03/05/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "BIDU": {
       "symbol": "BIDU",
@@ -1111,7 +1111,7 @@
       "changePct": 0.91,
       "previousClose": 62.84,
       "volume": 1508317,
-      "marketCap": "17.519B",
+      "marketCap": "21.672B",
       "pe": 18.3,
       "forwardPe": 16.84,
       "eps": 3.46,
@@ -1123,8 +1123,8 @@
       "yearHighDate": "01/22/26",
       "yearLowDate": "11/25/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T13:00:00.000-0500",
-      "lastTime": "1:00 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "NIO": {
       "symbol": "NIO",
@@ -1146,8 +1146,8 @@
       "yearHighDate": "04/17/26",
       "yearLowDate": "12/09/26",
       "exchange": "NYSE",
-      "asOf": "2026-12-24T13:10:00.000-0500",
-      "lastTime": "1:10 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     ".SPX": {
       "symbol": ".SPX",
@@ -1169,8 +1169,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "INDEX",
-      "asOf": "2026-12-24T13:41:06.000-0500",
-      "lastTime": "1:41 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     ".NDX": {
       "symbol": ".NDX",
@@ -1192,8 +1192,8 @@
       "yearHighDate": "10/06/26",
       "yearLowDate": "03/30/26",
       "exchange": "NASDAQ",
-      "asOf": "2026-12-24T14:15:59.000-0500",
-      "lastTime": "2:15 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "US10Y": {
       "symbol": "US10Y",
@@ -1222,9 +1222,9 @@
       "symbol": ".VIX",
       "name": "CBOE Volatility Index",
       "last": 14.82,
-      "change": -0.86,
-      "changePct": -5.48,
-      "previousClose": 15.68,
+      "change": null,
+      "changePct": null,
+      "previousClose": 14.82,
       "volume": null,
       "marketCap": null,
       "pe": null,
@@ -1238,8 +1238,8 @@
       "yearHighDate": "11/20/2026",
       "yearLowDate": "12/24/25",
       "exchange": "Exchange",
-      "asOf": "2026-12-24T13:15:00.000-0500",
-      "lastTime": "1:15 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     ".DXY": {
       "symbol": ".DXY",
@@ -1284,8 +1284,8 @@
       "yearHighDate": "01/29/26",
       "yearLowDate": "11/25/26",
       "exchange": "CEC:Commodities Exchange Centre",
-      "asOf": "2026-12-24T19:06:47.000-0500",
-      "lastTime": "7:06 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "@CL.1": {
       "symbol": "@CL.1",
@@ -1307,17 +1307,17 @@
       "yearHighDate": "03/09/26",
       "yearLowDate": "01/07/26",
       "exchange": "New York Mercantile Exchange",
-      "asOf": "2026-12-24T19:06:34.000-0500",
-      "lastTime": "7:06 PM EST"
+      "asOf": "2026-12-24",
+      "lastTime": "12/24/26 EST"
     },
     "BTC=": {
       "symbol": "BTC=",
       "name": "Bitcoin/US Dollar FX Spot Rate",
-      "last": 49536.91,
-      "change": 958.11,
-      "changePct": 1.97,
-      "previousClose": 48578.8,
-      "volume": 1120,
+      "last": 50023.5,
+      "change": 238.37,
+      "changePct": 0.48,
+      "previousClose": 49785.13,
+      "volume": 1072,
       "marketCap": null,
       "pe": null,
       "forwardPe": null,
@@ -1330,8 +1330,8 @@
       "yearHighDate": "01/14/26",
       "yearLowDate": "12/05/26",
       "exchange": "Exchange",
-      "asOf": "2026-12-24T21:39:00.000-0500",
-      "lastTime": "9:39 PM EST"
+      "asOf": "2026-12-25T21:28:00.000-0500",
+      "lastTime": "9:28 PM EST"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:46:51.619Z",
+  "lastUpdated": "2026-12-26T02:34:27.713Z",
   "stocks": {
     "NVDA": {
       "symbol": "NVDA",
@@ -14,9 +14,9 @@
       "volume": 109574667,
       "marketCap": 3404000000000,
       "pe": 15.24,
-      "forwardPe": 9.82,
+      "forwardPe": 9.8,
       "eps": 9.31,
-      "forwardEps": 14.44,
+      "forwardEps": 14.47,
       "dividendYield": 0.71,
       "beta": 2.5,
       "ma20": 137.58,
@@ -1150,7 +1150,7 @@
       "pe": 20.53,
       "forwardPe": 13.27,
       "eps": 5.85,
-      "forwardEps": 9.05,
+      "forwardEps": 9.04,
       "dividendYield": 1.67,
       "beta": 2.17,
       "ma20": 108.06,
@@ -2388,7 +2388,7 @@
       "change": 0.57,
       "changePct": 0.91,
       "volume": 1508317,
-      "marketCap": 17519000000,
+      "marketCap": 21672000000,
       "pe": 18.3,
       "forwardPe": 16.84,
       "eps": 3.46,

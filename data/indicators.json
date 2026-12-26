@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:46:51.619Z",
+  "lastUpdated": "2026-12-26T02:34:27.713Z",
   "generatedBy": "scripts/fetch-data.mjs",
   "failures": [
     "net-liquidity (missing FRED WALCL/WTREGEN/RRPONTSYD)",
@@ -94,12 +94,12 @@
       "stale": false
     },
     "usdjpy": {
-      "value": 161.94,
-      "prev": 161.83,
-      "change": 0.11,
-      "changePct": 0.068,
+      "value": 161.92,
+      "prev": 161.94,
+      "change": -0.02,
+      "changePct": -0.0124,
       "status": "danger",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "source": "CNBC (JPY=)",
       "stale": false
     },
@@ -7247,11 +7247,11 @@
     },
     "put-call-ratio": {
       "value": 0.44,
-      "prev": 0.53,
-      "change": -0.09,
-      "changePct": -16.9811,
+      "prev": 0.44,
+      "change": 0,
+      "changePct": 0,
       "status": "success",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "source": "CBOE daily market statistics",
       "stale": false,
       "extra": {
@@ -7300,22 +7300,22 @@
       "stale": false
     },
     "forward-pe": {
-      "value": 19.14,
-      "prev": 19.02,
-      "change": 0.12,
-      "changePct": 0.6309,
+      "value": 19.13,
+      "prev": 19.14,
+      "change": -0.01,
+      "changePct": -0.0522,
       "status": "neutral",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "source": "Computed from 46 mega caps (proxy)",
       "stale": false
     },
     "erp": {
-      "value": 0.1967,
-      "prev": 0.2296,
-      "change": -0.033,
-      "changePct": -14.3553,
+      "value": 0.1994,
+      "prev": 0.1967,
+      "change": 0.0027,
+      "changePct": 1.3888,
       "status": "danger",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "source": "Derived (1 / forward P/E - 10Y)",
       "stale": false
     },
@@ -7360,12 +7360,12 @@
       "stale": false
     },
     "btc": {
-      "value": 48578.8,
-      "prev": 46916.37,
-      "change": 1662.43,
-      "changePct": 3.5434,
+      "value": 49785.13,
+      "prev": 48578.8,
+      "change": 1206.33,
+      "changePct": 2.4832,
       "status": "neutral",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "source": "CNBC (BTC=)",
       "stale": false
     },
@@ -7395,7 +7395,7 @@
       "change": 0,
       "changePct": 0,
       "status": "warning",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "source": "Atlanta Fed GDPNow",
       "stale": false
     },
