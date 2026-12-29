@@ -1,6 +1,16 @@
 {
   "briefings": [
     {
+      "date": "2026-12-29",
+      "title": "每日宏观简报 · 2026-12-29",
+      "summary": "流动性平稳，波动率受抑，市场广度扩散。净流动性 $5.77T，10Y 5.04%，VIX 15.43，恐惧贪婪 52。",
+      "titleEn": "Daily Macro Briefing · 2026-12-29",
+      "summaryEn": "Liquidity stable, volatility compressed as breadth broadens. Net liquidity $5.77T, 10Y 5.04%, VIX 15.43, Fear & Greed 52.",
+      "headline": "流动性平稳，波动率受抑，市场广度扩散",
+      "headlineEn": "Liquidity stable, volatility compressed as breadth broadens",
+      "regime": "risk-on"
+    },
+    {
       "date": "2026-12-26",
       "title": "每日宏观简报 · 2026-12-26",
       "summary": "流动性平稳，波动率受抑，市场广度扩散。净流动性 $5.77T，10Y 5.03%，VIX 14.82，恐惧贪婪 54。",

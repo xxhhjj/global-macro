@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-26T02:38:32.627Z",
-  "from": "2026-12-26",
-  "to": "2027-04-25",
+  "lastUpdated": "2026-12-29T04:27:42.490Z",
+  "from": "2026-12-29",
+  "to": "2027-04-28",
   "events": [
     {
       "id": "eom-2026-12-31",
@@ -116,6 +116,28 @@
     {
       "id": "fomc-2027-03-16",
       "date": "2027-03-16",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-04-27",
+      "date": "2027-04-27",
+      "time": "14:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "FOMC Rate Decision",
+      "titleZh": "美联储 FOMC 利率决议",
+      "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
+      "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "fomc-2027-04-27",
+      "date": "2027-04-27",
       "time": "14:00",
       "type": "macro",
       "importance": "high",
