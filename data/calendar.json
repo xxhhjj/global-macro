@@ -1,19 +1,8 @@
 {
-  "lastUpdated": "2026-12-31T03:02:17.788Z",
-  "from": "2026-12-31",
-  "to": "2027-04-30",
+  "lastUpdated": "2027-01-01T03:07:23.486Z",
+  "from": "2027-01-01",
+  "to": "2027-05-01",
   "events": [
-    {
-      "id": "eom-2026-12-31",
-      "date": "2026-12-31",
-      "time": "16:00",
-      "type": "macro",
-      "importance": "high",
-      "title": "Quarter-End Rebalancing",
-      "titleZh": "季末再平衡",
-      "detail": "Pension and target-vol funds rebalance exposures. Window dressing can distort the close.",
-      "detailZh": "养老金与目标波动率基金调整敞口，窗口粉饰效应可能扭曲收盘价。"
-    },
     {
       "id": "opex-2027-01-15",
       "date": "2027-01-15",
@@ -123,6 +112,39 @@
       "titleZh": "美联储 FOMC 利率决议",
       "detail": "FOMC statement, Summary of Economic Projections and press conference. The single largest scheduled macro volatility window.",
       "detailZh": "FOMC 声明、经济预测摘要（点阵图）与主席记者会，是日程内最大的宏观波动窗口。"
+    },
+    {
+      "id": "opex-2027-03-19",
+      "date": "2027-03-19",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Monthly Options Expiration",
+      "titleZh": "月度期权到期日",
+      "detail": "Monthly equity and index options expire. Pin risk and gamma unwind often amplify late-session moves.",
+      "detailZh": "月度股票与指数期权集中到期，做市商对冲与 gamma 释放常放大尾盘波动。"
+    },
+    {
+      "id": "quad-2027-03-19",
+      "date": "2027-03-19",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Quarterly Quad Witching",
+      "titleZh": "季度四巫日",
+      "detail": "Index futures, index options, stock options and single-stock futures expire together — the heaviest liquidity event of the quarter.",
+      "detailZh": "股指期货、股指期权、股票期权与个股期货同日到期，是当季流动性冲击最大的事件。"
+    },
+    {
+      "id": "eom-2027-03-31",
+      "date": "2027-03-31",
+      "time": "16:00",
+      "type": "macro",
+      "importance": "high",
+      "title": "Quarter-End Rebalancing",
+      "titleZh": "季末再平衡",
+      "detail": "Pension and target-vol funds rebalance exposures. Window dressing can distort the close.",
+      "detailZh": "养老金与目标波动率基金调整敞口，窗口粉饰效应可能扭曲收盘价。"
     },
     {
       "id": "fomc-2027-04-27",
