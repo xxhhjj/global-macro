@@ -1,10 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T03:03:18.587Z",
+  "lastUpdated": "2027-01-02T02:53:07.654Z",
   "generatedBy": "scripts/fetch-data.mjs",
   "failures": [
     "net-liquidity (missing FRED WALCL/WTREGEN/RRPONTSYD)",
     "nfci (missing FRED NFCI)",
-    "copper-gold (no bars for @HG.1/@GC.1)",
     "credit-spread (missing FRED BAMLH0A0HYM2)",
     "initial-claims (missing FRED ICSA)",
     "mortgage-30y (missing FRED MORTGAGE30US)",
@@ -96,11 +95,11 @@
     },
     "usdjpy": {
       "value": 162.97,
-      "prev": 162.44,
-      "change": 0.53,
-      "changePct": 0.3263,
+      "prev": 162.97,
+      "change": 0,
+      "changePct": 0,
       "status": "danger",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "source": "CNBC (JPY=)",
       "stale": false
     },
@@ -125,19 +124,19 @@
       "stale": false
     },
     "fear-greed": {
-      "value": 40.8,
-      "prev": 40.8,
+      "value": 40.7,
+      "prev": 40.7,
       "change": 0,
       "changePct": 0,
       "status": "warning",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "source": "CNN Fear & Greed",
       "stale": false,
       "extra": {
         "rating": "fear",
-        "previousClose": 44.4,
+        "previousClose": 40.8,
         "previousWeek": 52.4,
-        "previousMonth": 30,
+        "previousMonth": 32.5,
         "previousYear": 43.3,
         "components": [
           {
@@ -5216,7 +5215,7 @@
           {
             "key": "junk_bond_demand",
             "label": "Junk Bond Demand (HY vs IG spread)",
-            "score": 16.8,
+            "score": 16.2,
             "rating": "extreme fear",
             "last": 1.2684,
             "history": [
@@ -6225,7 +6224,11 @@
                 "value": 1.2684
               },
               {
-                "date": "2026-12-31",
+                "date": "2027-01-01",
+                "value": 1.2684
+              },
+              {
+                "date": "2027-01-01",
                 "value": 1.2684
               }
             ]
@@ -7248,11 +7251,11 @@
     },
     "put-call-ratio": {
       "value": 0.55,
-      "prev": 0.63,
-      "change": -0.08,
-      "changePct": -12.6984,
+      "prev": 0.55,
+      "change": 0,
+      "changePct": 0,
       "status": "success",
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "source": "CBOE daily market statistics",
       "stale": false,
       "extra": {
@@ -7271,10 +7274,10 @@
       "stale": false
     },
     "above-200d": {
-      "value": 50.2,
+      "value": 50,
       "prev": 53.61,
-      "change": -3.41,
-      "changePct": -6.3608,
+      "change": -3.61,
+      "changePct": -6.7338,
       "status": "neutral",
       "asOf": "2026-12-31",
       "source": "Computed from S&P 500 constituents",
@@ -7302,33 +7305,33 @@
     },
     "forward-pe": {
       "value": 18.62,
-      "prev": 18.77,
-      "change": -0.15,
-      "changePct": -0.7991,
+      "prev": 18.62,
+      "change": 0,
+      "changePct": 0,
       "status": "neutral",
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "source": "Computed from 46 mega caps (proxy)",
       "stale": false
     },
     "erp": {
       "value": 0.1706,
-      "prev": 0.1277,
-      "change": 0.0429,
-      "changePct": 33.6221,
+      "prev": 0.1706,
+      "change": 0,
+      "changePct": 0,
       "status": "danger",
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "source": "Derived (1 / forward P/E - 10Y)",
       "stale": false
     },
     "copper-gold": {
-      "value": 0.1551,
-      "prev": 0.1525,
-      "change": 0.0026,
-      "changePct": 1.6825,
+      "value": 0.1677,
+      "prev": 0.1551,
+      "change": 0.0126,
+      "changePct": 8.1338,
       "status": "neutral",
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "source": "CNBC (@HG.1 / @GC.1)",
-      "stale": true
+      "stale": false
     },
     "credit-spread": {
       "value": 3.6,
@@ -7361,12 +7364,12 @@
       "stale": false
     },
     "btc": {
-      "value": 49352.96,
-      "prev": 48823.11,
-      "change": 529.85,
-      "changePct": 1.0852,
+      "value": 47821.57,
+      "prev": 49352.96,
+      "change": -1531.39,
+      "changePct": -3.1029,
       "status": "neutral",
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "source": "CNBC (BTC=)",
       "stale": false
     },
@@ -7396,7 +7399,7 @@
       "change": 0,
       "changePct": 0,
       "status": "warning",
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "source": "Atlanta Fed GDPNow",
       "stale": false
     },
